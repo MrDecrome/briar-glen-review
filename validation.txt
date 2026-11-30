@@ -68,6 +68,7 @@ PASS At least one wolf telegraphs
 PASS A wolf committed to an authored attack
 PASS Two wolves stagger their attacks
 PASS An authored wolf impact event fires during live combat
+PASS A live wolf attack removes player health
 PASS All three impact frames are exported in all eight directions
 PASS Windup has no early damage
 PASS Impact hits forward wolf only

@@ -36,7 +36,7 @@ VERIFICATION
 Godot 4.3 ran the world test in a headless and graphical process. The
 graphical run passes 57 checks, including actual movement in all eight
 directions, directional animation, collision, both map crossings, camera,
-zoom and woodland animation. The combat run passes 15 checks for attack
+zoom and woodland animation. The combat run passes 16 checks for attack
 timing, buffering, telegraphs, spacing, stamina, immunity, death and respawn.
 SpriteKiln QA reports zero errors and zero warnings on combat frames.
 A 180-frame graphical sample in Alderwood at a 60 fps cap measured a
