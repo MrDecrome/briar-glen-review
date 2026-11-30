@@ -1,0 +1,839 @@
+{
+  "idle": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "walk": {
+    "template": "walk",
+    "loop": true,
+    "frames": 8,
+    "events": {
+      "0": "step_l",
+      "4": "step_r"
+    }
+  },
+  "run": {
+    "template": "run",
+    "loop": true,
+    "frames": 8,
+    "events": {
+      "0": "step_l",
+      "4": "step_r"
+    }
+  },
+  "sprint": {
+    "template": "run",
+    "loop": true,
+    "frames": 8,
+    "events": {
+      "0": "step_l",
+      "4": "step_r"
+    }
+  },
+  "crouch": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "crouch_walk": {
+    "template": "walk",
+    "loop": true,
+    "frames": 8,
+    "events": {
+      "0": "step_l",
+      "4": "step_r"
+    }
+  },
+  "sneak": {
+    "template": "walk",
+    "loop": true,
+    "frames": 8,
+    "events": {
+      "0": "step_l",
+      "4": "step_r"
+    }
+  },
+  "jump": {
+    "template": "jump",
+    "loop": false,
+    "frames": 4,
+    "events": {}
+  },
+  "fall": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "land": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "climb": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "swim_idle": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "swim_forward": {
+    "template": "walk",
+    "loop": true,
+    "frames": 8,
+    "events": {
+      "0": "step_l",
+      "4": "step_r"
+    }
+  },
+  "swim_backward": {
+    "template": "walk",
+    "loop": true,
+    "frames": 8,
+    "events": {
+      "0": "step_l",
+      "4": "step_r"
+    }
+  },
+  "dive": {
+    "template": "jump",
+    "loop": false,
+    "frames": 4,
+    "events": {}
+  },
+  "unarmed_punch": {
+    "template": "sword_slash",
+    "loop": false,
+    "frames": 5,
+    "events": {}
+  },
+  "kick": {
+    "template": "sword_slash",
+    "loop": false,
+    "frames": 5,
+    "events": {}
+  },
+  "sword_slash": {
+    "template": "sword_slash",
+    "loop": false,
+    "frames": 5,
+    "events": {}
+  },
+  "sword_thrust": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "two_handed_slash": {
+    "template": "sword_slash",
+    "loop": false,
+    "frames": 5,
+    "events": {}
+  },
+  "axe_swing": {
+    "template": "sword_slash",
+    "loop": false,
+    "frames": 5,
+    "events": {}
+  },
+  "spear_thrust": {
+    "template": "weapon_thrust",
+    "loop": false,
+    "frames": 4,
+    "events": {}
+  },
+  "bow_draw": {
+    "template": "bow_attack",
+    "loop": false,
+    "frames": 3,
+    "events": {}
+  },
+  "bow_release": {
+    "template": "bow_attack",
+    "loop": false,
+    "frames": 3,
+    "events": {}
+  },
+  "shield_block": {
+    "template": "shield_block",
+    "loop": false,
+    "frames": 3,
+    "events": {}
+  },
+  "parry": {
+    "template": "shield_block",
+    "loop": false,
+    "frames": 3,
+    "events": {}
+  },
+  "dodge": {
+    "template": "jump",
+    "loop": false,
+    "frames": 4,
+    "events": {}
+  },
+  "roll": {
+    "template": "jump",
+    "loop": false,
+    "frames": 4,
+    "events": {}
+  },
+  "staff_casting": {
+    "template": "spellcast",
+    "loop": false,
+    "frames": 3,
+    "events": {}
+  },
+  "magic_casting": {
+    "template": "spellcast",
+    "loop": false,
+    "frames": 3,
+    "events": {}
+  },
+  "hit_reaction": {
+    "template": "damage",
+    "loop": false,
+    "frames": 4,
+    "events": {}
+  },
+  "knockback": {
+    "template": "damage",
+    "loop": false,
+    "frames": 4,
+    "events": {}
+  },
+  "stagger": {
+    "template": "damage",
+    "loop": false,
+    "frames": 4,
+    "events": {}
+  },
+  "knockdown": {
+    "template": "death",
+    "loop": false,
+    "frames": 4,
+    "events": {}
+  },
+  "death": {
+    "template": "death",
+    "loop": false,
+    "frames": 4,
+    "events": {}
+  },
+  "recovery": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "woodcutting": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "mining": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "fishing_cast": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "fishing_wait": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "fishing_reel": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "harvesting": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "digging": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "picking_plants": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "collecting_rocks": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "chopping_logs": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "carrying_resources": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "blacksmith_hammering": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "operating_bellows": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "grinding_metal": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "quenching_metal": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "sawing_wood": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "hammering_nails": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "cooking": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "stirring_pot": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "brewing": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "sewing": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "tanning_leather": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "reading": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "writing": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "mixing_potions": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "building": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "sitting": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "standing_up": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "sleeping": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "eating": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "drinking": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "talking": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "waving": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "pointing": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "kneeling": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "opening_doors": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "opening_containers": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "picking_up_objects": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "dropping_objects": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "carrying_objects": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "pushing": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "pulling": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "sweeping": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "dancing": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "playing_instruments": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "celebrating": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "quadruped:idle": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "quadruped:walk": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "quadruped:run": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "quadruped:sprint": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "quadruped:turn": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "quadruped:sit": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "quadruped:lie_down": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "quadruped:sleep": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "quadruped:attack": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "quadruped:bite": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "quadruped:hit_reaction": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "quadruped:death": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "quadruped:eat": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "quadruped:drink": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "bird:idle": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "bird:walk": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "bird:peck": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "bird:wing_flap": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "bird:takeoff": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "bird:flight": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "bird:landing": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "bird:attack": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "bird:death": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "arthropod:idle": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "arthropod:walk": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "arthropod:run": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "arthropod:attack": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "arthropod:defensive_posture": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "arthropod:death": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "aquatic:idle_swim": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "aquatic:forward_swim": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "aquatic:turn": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "aquatic:fast_swim": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "aquatic:attack": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "aquatic:death": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "amorphous:idle_deform": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "amorphous:movement": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "amorphous:jump": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "amorphous:attack": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "amorphous:split": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "amorphous:merge": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "amorphous:death": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "reptile:idle": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "reptile:crawl": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "reptile:slither": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "reptile:walk": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "reptile:attack": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "reptile:death": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "fantasy:idle": {
+    "template": "idle",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "fantasy:move": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "fantasy:attack": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "fantasy:spell": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "fantasy:special_move": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  },
+  "fantasy:death": {
+    "template": "walk",
+    "loop": true,
+    "frames": 6,
+    "events": {}
+  }
+}

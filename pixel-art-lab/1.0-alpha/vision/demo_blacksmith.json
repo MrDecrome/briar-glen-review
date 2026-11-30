@@ -1,0 +1,21 @@
+{
+  "visible_objects": [],
+  "anatomical_defects": [],
+  "floating_or_disconnected_geometry": [],
+  "incorrect_equipment_placement": [],
+  "duplicate_objects": [],
+  "clipping": [],
+  "incorrect_orientation": [],
+  "differences_from_reference": [],
+  "recommended_corrections": [],
+  "uncertainty": [],
+  "_raw": "{\n  \"visible_objects\": [],\n  \"anatomical_defects\": [],\n  \"floating_or_disconnected_geometry\": [],\n  \"incorrect_equipment_placement\": [],\n  \"duplicate_objects\": [],\n  \"clipping\": [],\n  \"incorrect_orientation\": [],\n  \"differences_from_reference\": [],\n  \"recommended_corrections\": [],\n  \"uncertainty\": []\n}",
+  "_description": "A pixelated, blocky human figure with brown hair, wearing a blue shirt and brown pants, stands facing forward with no visible objects held in either hand.",
+  "_raw_pass2": "{\n  \"visible_objects\": [],\n  \"anatomical_defects\": [],\n  \"floating_or_disconnected_geometry\": [],\n  \"incorrect_equipment_placement\": [],\n  \"duplicate_objects\": [],\n  \"clipping\": [],\n  \"incorrect_orientation\": [],\n  \"recommended_corrections\": [],\n  \"uncertainty\": false\n}",
+  "_meta": {
+    "model": "qwen3-vl:8b-instruct",
+    "image": "foundation/out/sprites/demo_blacksmith/demo_blacksmith_s.png",
+    "reference": null,
+    "raw_chars": 303
+  }
+}

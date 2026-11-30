@@ -1,0 +1,276 @@
+schema: pallab/asset@1
+id: building_mill
+category: building
+geometry:
+  body:
+    material: wood
+    prims:
+    - box:
+        c:
+        - 0
+        - 0.45
+        - 0
+        half:
+        - 0.45
+        - 0.35
+        - 0.35
+  roof:
+    material: red
+    prims:
+    - box:
+        c:
+        - 0
+        - 0.88
+        - 0
+        half:
+        - 0.5
+        - 0.1
+        - 0.4
+  door:
+    material: leather
+    prims:
+    - box:
+        c:
+        - 0
+        - 0.2
+        - 0.36
+        half:
+        - 0.1
+        - 0.18
+        - 0.02
+  window:
+    material: gold
+    prims:
+    - box:
+        c:
+        - 0.25
+        - 0.55
+        - 0.36
+        half:
+        - 0.08
+        - 0.08
+        - 0.02
+materials:
+  skin:
+    ramp: skin
+    finish: matte
+  skin_dark:
+    ramp: skin_dark
+    finish: matte
+  hair:
+    ramp: hair
+    finish: matte
+  cloth:
+    ramp: cloth
+    finish: matte
+  leather:
+    ramp: leather
+    finish: matte
+  steel:
+    ramp: steel
+    finish: metal
+  gold:
+    ramp: gold
+    finish: metal
+  wood:
+    ramp: wood
+    finish: matte
+  leaf:
+    ramp: leaf
+    finish: matte
+  fur:
+    ramp: fur
+    finish: matte
+  red:
+    ramp: red
+    finish: matte
+  blue:
+    ramp: blue
+    finish: matte
+  green:
+    ramp: green
+    finish: matte
+  stone:
+    ramp: stone
+    finish: matte
+  coal:
+    ramp: coal
+    finish: matte
+  flame:
+    ramp: flame
+    finish: matte
+  water:
+    ramp: water
+    finish: matte
+  bread:
+    ramp: bread
+    finish: matte
+  white:
+    ramp: white
+    finish: matte
+  glass:
+    ramp: glass
+    finish: matte
+palette:
+  ramps:
+    skin:
+    - '#2a1610'
+    - '#4a2a1c'
+    - '#6e4228'
+    - '#925c36'
+    - '#b67a48'
+    - '#d89a60'
+    skin_dark:
+    - '#1a1e18'
+    - '#2a3024'
+    - '#3a4430'
+    - '#4a563c'
+    - '#5a684a'
+    - '#6a7a58'
+    hair:
+    - '#1a1208'
+    - '#2a1c0e'
+    - '#3a2814'
+    - '#4a341c'
+    - '#5a4024'
+    - '#6a4c2c'
+    cloth:
+    - '#1a1a24'
+    - '#2a2a38'
+    - '#3a3a4c'
+    - '#4a4a60'
+    - '#5a5a74'
+    - '#6a6a88'
+    leather:
+    - '#1a0e08'
+    - '#2a180e'
+    - '#3a2214'
+    - '#4a2c1a'
+    - '#5a3620'
+    - '#6a4026'
+    steel:
+    - '#1b1e24'
+    - '#2c313a'
+    - '#3d4650'
+    - '#525d68'
+    - '#6b7883'
+    - '#8a97a0'
+    gold:
+    - '#3a2a08'
+    - '#5c4210'
+    - '#7e5c18'
+    - '#a07820'
+    - '#c2942c'
+    - '#e0b440'
+    wood:
+    - '#140c08'
+    - '#2f1d13'
+    - '#4d3120'
+    - '#6d4a2e'
+    - '#91683f'
+    - '#b88f5c'
+    leaf:
+    - '#0a1a08'
+    - '#122a10'
+    - '#1a3a18'
+    - '#244c20'
+    - '#2e5e28'
+    - '#387030'
+    fur:
+    - '#1a120c'
+    - '#2a1e14'
+    - '#3a2a1c'
+    - '#4a3624'
+    - '#5a422c'
+    - '#6a4e34'
+    red:
+    - '#2a0808'
+    - '#4a0e0e'
+    - '#6e1414'
+    - '#921c1c'
+    - '#b62424'
+    - '#d83232'
+    blue:
+    - '#0a1a2a'
+    - '#123048'
+    - '#1a4666'
+    - '#225c84'
+    - '#2a72a2'
+    - '#328ac0'
+    green:
+    - '#0a1a08'
+    - '#122a10'
+    - '#1a3a18'
+    - '#244c20'
+    - '#2e5e28'
+    - '#387030'
+    stone:
+    - '#1a1c27'
+    - '#2b2b3a'
+    - '#3c3b4d'
+    - '#514c62'
+    - '#615d79'
+    - '#716d8e'
+    coal:
+    - '#08090b'
+    - '#111318'
+    - '#1a1d23'
+    - '#24272e'
+    - '#2e323a'
+    - '#383d46'
+    flame:
+    - '#3a1a00'
+    - '#5c2a00'
+    - '#7e3a00'
+    - '#a04a00'
+    - '#c25a00'
+    - '#e86a00'
+    water:
+    - '#0a1a2a'
+    - '#123048'
+    - '#1a4666'
+    - '#225c84'
+    - '#2a72a2'
+    - '#328ac0'
+    bread:
+    - '#2a1a08'
+    - '#4a2e10'
+    - '#6e4418'
+    - '#925c20'
+    - '#b67428'
+    - '#d88c30'
+    white:
+    - '#3a3a3a'
+    - '#5a5a5a'
+    - '#7a7a7a'
+    - '#9a9a9a'
+    - '#bababa'
+    - '#dadada'
+    glass:
+    - '#0a1a1a'
+    - '#123030'
+    - '#1a4646'
+    - '#225c5c'
+    - '#2a7272'
+    - '#328888'
+dimensions:
+- 0.96
+- 0.96
+- 0.96
+origin:
+- 0
+- 0
+- 0
+ground_anchor:
+- 0
+- 0
+- 0
+grips: {}
+support_anchors: {}
+containment_anchor: null
+render:
+  size: 96
+  camera_center:
+  - 0
+  - 0.6
+  - 0

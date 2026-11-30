@@ -1,0 +1,25 @@
+{
+  "visible_objects": [
+    "red hat",
+    "brown body",
+    "gold button"
+  ],
+  "anatomical_defects": [],
+  "floating_or_disconnected_geometry": [],
+  "incorrect_equipment_placement": [],
+  "duplicate_objects": [],
+  "clipping": [],
+  "incorrect_orientation": [],
+  "differences_from_reference": [],
+  "recommended_corrections": [],
+  "uncertainty": [],
+  "_raw": "{\n  \"visible_objects\": [\"red hat\", \"brown body\", \"gold button\"],\n  \"anatomical_defects\": [],\n  \"floating_or_disconnected_geometry\": [],\n  \"incorrect_equipment_placement\": [],\n  \"duplicate_objects\": [],\n  \"clipping\": [],\n  \"incorrect_orientation\": [],\n  \"differences_from_reference\": [],\n  \"recommended_corrections\": [],\n  \"uncertainty\": []\n}",
+  "_description": "A pixelated, blocky character with a red hat and brown body stands centered against a gray background, holding nothing in either hand.",
+  "_raw_pass2": "{\n  \"visible_objects\": [],\n  \"anatomical_defects\": [],\n  \"floating_or_disconnected_geometry\": [],\n  \"incorrect_equipment_placement\": [],\n  \"duplicate_objects\": [],\n  \"clipping\": [],\n  \"incorrect_orientation\": [],\n  \"recommended_corrections\": [],\n  \"uncertainty\": false\n}",
+  "_meta": {
+    "model": "qwen3-vl:8b-instruct",
+    "image": "foundation/out/sprites/demo_cottage/demo_cottage_s.png",
+    "reference": null,
+    "raw_chars": 341
+  }
+}

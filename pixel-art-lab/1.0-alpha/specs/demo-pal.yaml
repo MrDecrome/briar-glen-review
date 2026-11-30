@@ -1,0 +1,5 @@
+asset:
+  schema: pallab/pal@1
+  id: demo_blacksmith
+  type: humanoid
+  profession: blacksmith

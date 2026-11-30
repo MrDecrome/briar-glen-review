@@ -1,0 +1,7 @@
+PIXEL ART LAB 1.0 ALPHA — FOUNDATION
+200 foundation specs / 1600 sprites; 12 humanoid profiles; 18 professions; 55 creatures; 67 objects; 18 buildings; 16 vegetation; 14 terrain biomes; 49 Pixelbolt effects; 29 PXL UI sprites; 10 style profiles; 10 composed scenes; 5 environment maps; 136 animation intents.
+Reuse: pallab environment/world/humanoid/Godot export; no new renderer.
+Validation: 9/9 tests pass; Godot headless export OK; all foundation sprites nonempty.
+Visual: Qwen3-VL advisory; human review required. Known limitations in docs.
+CLI: ~/pixel-art-lab/venv/bin/pallab --help
+Studio: ~/pixel-art-lab/venv/bin/pallab studio
