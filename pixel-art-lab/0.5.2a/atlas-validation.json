@@ -1,0 +1,883 @@
+{
+  "average_human_guard": {
+    "frames": 184,
+    "kinematics": {
+      "static": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 52.62648,
+        "knee_max": 52.62648,
+        "elbow_min": 54.786253,
+        "elbow_max": 54.786253
+      },
+      "idle": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 45.411771,
+        "knee_max": 59.020131,
+        "elbow_min": 48.972582,
+        "elbow_max": 67.172694
+      },
+      "walk": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 35.868483,
+        "knee_max": 67.927938,
+        "elbow_min": 30.86132,
+        "elbow_max": 85.458415
+      },
+      "run": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 19.271649,
+        "knee_max": 75.630997,
+        "elbow_min": 30.86132,
+        "elbow_max": 90.250141
+      }
+    },
+    "separate_pixel_clusters": {},
+    "spritekiln_warnings": [],
+    "impact_fixture": [
+      [
+        100,
+        []
+      ],
+      [
+        70,
+        [
+          "weapon_swing"
+        ]
+      ],
+      [
+        60,
+        [
+          "weapon_impact"
+        ]
+      ],
+      [
+        140,
+        []
+      ]
+    ]
+  },
+  "average_human_trail": {
+    "frames": 184,
+    "kinematics": {
+      "static": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 52.62648,
+        "knee_max": 52.62648,
+        "elbow_min": 54.786253,
+        "elbow_max": 54.786253
+      },
+      "idle": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 45.411771,
+        "knee_max": 59.020131,
+        "elbow_min": 48.972582,
+        "elbow_max": 67.172694
+      },
+      "walk": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 35.868483,
+        "knee_max": 67.927938,
+        "elbow_min": 30.86132,
+        "elbow_max": 85.458415
+      },
+      "run": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 19.271649,
+        "knee_max": 75.630997,
+        "elbow_min": 30.86132,
+        "elbow_max": 90.250141
+      }
+    },
+    "separate_pixel_clusters": {},
+    "spritekiln_warnings": [],
+    "impact_fixture": [
+      [
+        100,
+        []
+      ],
+      [
+        70,
+        [
+          "weapon_swing"
+        ]
+      ],
+      [
+        60,
+        [
+          "weapon_impact"
+        ]
+      ],
+      [
+        140,
+        []
+      ]
+    ]
+  },
+  "dwarf_guard": {
+    "frames": 184,
+    "kinematics": {
+      "static": {
+        "stance_min": 0.0,
+        "stance_max": 0.0,
+        "minimum": 0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 66.234746,
+        "knee_max": 66.234746,
+        "elbow_min": 54.786253,
+        "elbow_max": 54.786253
+      },
+      "idle": {
+        "stance_min": 0.0,
+        "stance_max": 0.0,
+        "minimum": 0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 60.530119,
+        "knee_max": 71.5335,
+        "elbow_min": 49.029915,
+        "elbow_max": 67.146974
+      },
+      "walk": {
+        "stance_min": 0.0,
+        "stance_max": 0.0,
+        "minimum": 0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 53.61316,
+        "knee_max": 79.191233,
+        "elbow_min": 30.86132,
+        "elbow_max": 85.458415
+      },
+      "run": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 33.054123,
+        "knee_max": 84.390446,
+        "elbow_min": 30.86132,
+        "elbow_max": 90.250141
+      }
+    },
+    "separate_pixel_clusters": {},
+    "spritekiln_warnings": [
+      "walk/n: 7% of the inside blinks for one frame while the silhouette barely moves (pixels boil): snap the moving frames to whole pixels (`snap: [root, ...]`) and check again"
+    ],
+    "impact_fixture": [
+      [
+        100,
+        []
+      ],
+      [
+        70,
+        [
+          "weapon_swing"
+        ]
+      ],
+      [
+        60,
+        [
+          "weapon_impact"
+        ]
+      ],
+      [
+        140,
+        []
+      ]
+    ]
+  },
+  "dwarf_trail": {
+    "frames": 184,
+    "kinematics": {
+      "static": {
+        "stance_min": 0.0,
+        "stance_max": 0.0,
+        "minimum": 0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 66.234746,
+        "knee_max": 66.234746,
+        "elbow_min": 54.786253,
+        "elbow_max": 54.786253
+      },
+      "idle": {
+        "stance_min": 0.0,
+        "stance_max": 0.0,
+        "minimum": 0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 60.530119,
+        "knee_max": 71.5335,
+        "elbow_min": 49.029915,
+        "elbow_max": 67.146974
+      },
+      "walk": {
+        "stance_min": 0.0,
+        "stance_max": 0.0,
+        "minimum": 0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 53.61316,
+        "knee_max": 79.191233,
+        "elbow_min": 30.86132,
+        "elbow_max": 85.458415
+      },
+      "run": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 33.054123,
+        "knee_max": 84.390446,
+        "elbow_min": 30.86132,
+        "elbow_max": 90.250141
+      }
+    },
+    "separate_pixel_clusters": {},
+    "spritekiln_warnings": [],
+    "impact_fixture": [
+      [
+        100,
+        []
+      ],
+      [
+        70,
+        [
+          "weapon_swing"
+        ]
+      ],
+      [
+        60,
+        [
+          "weapon_impact"
+        ]
+      ],
+      [
+        140,
+        []
+      ]
+    ]
+  },
+  "elf_guard": {
+    "frames": 184,
+    "kinematics": {
+      "static": {
+        "stance_min": 0.0,
+        "stance_max": 0.0,
+        "minimum": 0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 48.938278,
+        "knee_max": 48.938278,
+        "elbow_min": 54.786253,
+        "elbow_max": 54.786253
+      },
+      "idle": {
+        "stance_min": 0.0,
+        "stance_max": 0.0,
+        "minimum": 0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 41.12376,
+        "knee_max": 55.724154,
+        "elbow_min": 48.888346,
+        "elbow_max": 67.227822
+      },
+      "walk": {
+        "stance_min": 0.0,
+        "stance_max": 0.0,
+        "minimum": 0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 30.31211,
+        "knee_max": 65.042162,
+        "elbow_min": 30.86132,
+        "elbow_max": 85.458415
+      },
+      "run": {
+        "stance_min": 0.0,
+        "stance_max": 0.0,
+        "minimum": 0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 18.589894,
+        "knee_max": 76.690727,
+        "elbow_min": 30.86132,
+        "elbow_max": 90.250141
+      }
+    },
+    "separate_pixel_clusters": {},
+    "spritekiln_warnings": [
+      "idle/se: 5% of the inside blinks for one frame while the silhouette barely moves (pixels boil): snap the moving frames to whole pixels (`snap: [root, ...]`) and check again",
+      "idle/nw: 4% of the inside blinks for one frame while the silhouette barely moves (pixels boil): snap the moving frames to whole pixels (`snap: [root, ...]`) and check again"
+    ],
+    "impact_fixture": [
+      [
+        100,
+        []
+      ],
+      [
+        70,
+        [
+          "weapon_swing"
+        ]
+      ],
+      [
+        60,
+        [
+          "weapon_impact"
+        ]
+      ],
+      [
+        140,
+        []
+      ]
+    ]
+  },
+  "elf_trail": {
+    "frames": 184,
+    "kinematics": {
+      "static": {
+        "stance_min": 0.0,
+        "stance_max": 0.0,
+        "minimum": 0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 48.938278,
+        "knee_max": 48.938278,
+        "elbow_min": 54.786253,
+        "elbow_max": 54.786253
+      },
+      "idle": {
+        "stance_min": 0.0,
+        "stance_max": 0.0,
+        "minimum": 0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 41.12376,
+        "knee_max": 55.724154,
+        "elbow_min": 48.888346,
+        "elbow_max": 67.227822
+      },
+      "walk": {
+        "stance_min": 0.0,
+        "stance_max": 0.0,
+        "minimum": 0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 30.31211,
+        "knee_max": 65.042162,
+        "elbow_min": 30.86132,
+        "elbow_max": 85.458415
+      },
+      "run": {
+        "stance_min": 0.0,
+        "stance_max": 0.0,
+        "minimum": 0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 18.589894,
+        "knee_max": 76.690727,
+        "elbow_min": 30.86132,
+        "elbow_max": 90.250141
+      }
+    },
+    "separate_pixel_clusters": {},
+    "spritekiln_warnings": [],
+    "impact_fixture": [
+      [
+        100,
+        []
+      ],
+      [
+        70,
+        [
+          "weapon_swing"
+        ]
+      ],
+      [
+        60,
+        [
+          "weapon_impact"
+        ]
+      ],
+      [
+        140,
+        []
+      ]
+    ]
+  },
+  "muscular_human_guard": {
+    "frames": 184,
+    "kinematics": {
+      "static": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 51.95203,
+        "knee_max": 51.95203,
+        "elbow_min": 54.786253,
+        "elbow_max": 54.786253
+      },
+      "idle": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 44.634621,
+        "knee_max": 58.414683,
+        "elbow_min": 49.01668,
+        "elbow_max": 67.144267
+      },
+      "walk": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 34.890687,
+        "knee_max": 67.39345,
+        "elbow_min": 30.86132,
+        "elbow_max": 85.458415
+      },
+      "run": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 21.840678,
+        "knee_max": 76.959346,
+        "elbow_min": 30.86132,
+        "elbow_max": 90.250141
+      }
+    },
+    "separate_pixel_clusters": {},
+    "spritekiln_warnings": [],
+    "impact_fixture": [
+      [
+        100,
+        []
+      ],
+      [
+        70,
+        [
+          "weapon_swing"
+        ]
+      ],
+      [
+        60,
+        [
+          "weapon_impact"
+        ]
+      ],
+      [
+        140,
+        []
+      ]
+    ]
+  },
+  "muscular_human_trail": {
+    "frames": 184,
+    "kinematics": {
+      "static": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 51.95203,
+        "knee_max": 51.95203,
+        "elbow_min": 54.786253,
+        "elbow_max": 54.786253
+      },
+      "idle": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 44.634621,
+        "knee_max": 58.414683,
+        "elbow_min": 49.01668,
+        "elbow_max": 67.144267
+      },
+      "walk": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 34.890687,
+        "knee_max": 67.39345,
+        "elbow_min": 30.86132,
+        "elbow_max": 85.458415
+      },
+      "run": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 21.840678,
+        "knee_max": 76.959346,
+        "elbow_min": 30.86132,
+        "elbow_max": 90.250141
+      }
+    },
+    "separate_pixel_clusters": {},
+    "spritekiln_warnings": [],
+    "impact_fixture": [
+      [
+        100,
+        []
+      ],
+      [
+        70,
+        [
+          "weapon_swing"
+        ]
+      ],
+      [
+        60,
+        [
+          "weapon_impact"
+        ]
+      ],
+      [
+        140,
+        []
+      ]
+    ]
+  },
+  "short_stocky_guard": {
+    "frames": 184,
+    "kinematics": {
+      "static": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 58.723749,
+        "knee_max": 58.723749,
+        "elbow_min": 54.786253,
+        "elbow_max": 54.786253
+      },
+      "idle": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 52.293785,
+        "knee_max": 64.567568,
+        "elbow_min": 49.212145,
+        "elbow_max": 67.008259
+      },
+      "walk": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 44.192997,
+        "knee_max": 72.867864,
+        "elbow_min": 30.86132,
+        "elbow_max": 85.458415
+      },
+      "run": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 25.308482,
+        "knee_max": 78.412329,
+        "elbow_min": 30.86132,
+        "elbow_max": 90.250141
+      }
+    },
+    "separate_pixel_clusters": {},
+    "spritekiln_warnings": [],
+    "impact_fixture": [
+      [
+        100,
+        []
+      ],
+      [
+        70,
+        [
+          "weapon_swing"
+        ]
+      ],
+      [
+        60,
+        [
+          "weapon_impact"
+        ]
+      ],
+      [
+        140,
+        []
+      ]
+    ]
+  },
+  "short_stocky_trail": {
+    "frames": 184,
+    "kinematics": {
+      "static": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 58.723749,
+        "knee_max": 58.723749,
+        "elbow_min": 54.786253,
+        "elbow_max": 54.786253
+      },
+      "idle": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 52.293785,
+        "knee_max": 64.567568,
+        "elbow_min": 49.212145,
+        "elbow_max": 67.008259
+      },
+      "walk": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 44.192997,
+        "knee_max": 72.867864,
+        "elbow_min": 30.86132,
+        "elbow_max": 85.458415
+      },
+      "run": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 25.308482,
+        "knee_max": 78.412329,
+        "elbow_min": 30.86132,
+        "elbow_max": 90.250141
+      }
+    },
+    "separate_pixel_clusters": {},
+    "spritekiln_warnings": [],
+    "impact_fixture": [
+      [
+        100,
+        []
+      ],
+      [
+        70,
+        [
+          "weapon_swing"
+        ]
+      ],
+      [
+        60,
+        [
+          "weapon_impact"
+        ]
+      ],
+      [
+        140,
+        []
+      ]
+    ]
+  },
+  "tall_slender_guard": {
+    "frames": 184,
+    "kinematics": {
+      "static": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 47.839613,
+        "knee_max": 47.839613,
+        "elbow_min": 54.786253,
+        "elbow_max": 54.786253
+      },
+      "idle": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 39.822331,
+        "knee_max": 54.752647,
+        "elbow_min": 48.851665,
+        "elbow_max": 67.252984
+      },
+      "walk": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 28.538572,
+        "knee_max": 64.199389,
+        "elbow_min": 30.86132,
+        "elbow_max": 85.458415
+      },
+      "run": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 20.875374,
+        "knee_max": 75.960767,
+        "elbow_min": 30.86132,
+        "elbow_max": 90.250141
+      }
+    },
+    "separate_pixel_clusters": {},
+    "spritekiln_warnings": [],
+    "impact_fixture": [
+      [
+        100,
+        []
+      ],
+      [
+        70,
+        [
+          "weapon_swing"
+        ]
+      ],
+      [
+        60,
+        [
+          "weapon_impact"
+        ]
+      ],
+      [
+        140,
+        []
+      ]
+    ]
+  },
+  "tall_slender_trail": {
+    "frames": 184,
+    "kinematics": {
+      "static": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 47.839613,
+        "knee_max": 47.839613,
+        "elbow_min": 54.786253,
+        "elbow_max": 54.786253
+      },
+      "idle": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 39.822331,
+        "knee_max": 54.752647,
+        "elbow_min": 48.851665,
+        "elbow_max": 67.252984
+      },
+      "walk": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 28.538572,
+        "knee_max": 64.199389,
+        "elbow_min": 30.86132,
+        "elbow_max": 85.458415
+      },
+      "run": {
+        "stance_min": -0.0,
+        "stance_max": 0.0,
+        "minimum": -0.0,
+        "target_error": 0.0,
+        "grip_error": 0.0,
+        "knee_min": 20.875374,
+        "knee_max": 75.960767,
+        "elbow_min": 30.86132,
+        "elbow_max": 90.250141
+      }
+    },
+    "separate_pixel_clusters": {},
+    "spritekiln_warnings": [],
+    "impact_fixture": [
+      [
+        100,
+        []
+      ],
+      [
+        70,
+        [
+          "weapon_swing"
+        ]
+      ],
+      [
+        60,
+        [
+          "weapon_impact"
+        ]
+      ],
+      [
+        140,
+        []
+      ]
+    ]
+  }
+}

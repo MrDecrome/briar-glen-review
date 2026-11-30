@@ -1,0 +1,34 @@
+PIXEL ART LAB • EXPERIMENT 0.5.2a
+
+The humanoid compiler lives in pallab/humanoid in the original Pixel Art Lab.
+Six anatomy profiles each use a trail and guard outfit. The atlas for each
+outfit contains static, idle, walk and run in eight directions. Geometry,
+equipment, materials and attachments resolve before the shared SpriteKiln
+render. The original Briar Glen prototype and assets are preserved.
+
+Start with KILO_GUIDE.md for exact commands, supported fields, source ownership,
+rig conventions and the component contract. AUDIT.md records reusable
+technology. Examples/elf_scout.yaml demonstrates a custom specification.
+Editable Sources contains the compiled skeletons, palettes and fitting
+audits. Generated Assets has the atlases, clips, previews and Godot resources.
+
+VISUAL REVIEW
+All twelve configurations were inspected beside the original road warden at
+the same pixel density. The longer rear-facing strides initially clipped at
+the top. Extra transparent padding in the taller rigs resolved the crop
+while keeping the orthographic scale. The trail kit exposes hair, skin and
+hand tools. Guard adds a fitted breastplate, sword, shield and cloak, with
+an open elf circlet. The review includes separate static and gait sheets.
+
+VALIDATION
+2,208 native frame cells, 384 directional clips and 12 live Godot resources
+passed the technical audit. All 14 unit and regression tests passed. The
+approved prototype is used read-only. See Validation for the measured joint,
+ground, light flicker and grip results.
+
+LIMITS
+The tested motion scope is in-place idle, walk and run. The impact fixture
+exercises event retention without exporting an additional activity. SpriteKiln
+reported three minor temporal pixel changes, in dwarf north-facing guard walk
+and elf diagonal guard idle. The technical validation found no clipped frame
+or detached opaque component in the final benchmark.

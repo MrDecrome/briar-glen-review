@@ -1,0 +1,27 @@
+EXPERIMENT 0.5.2a — AUTOMATED VALIDATION
+
+14 unit and regression tests passed.
+
+average_human_guard 0 {}
+average_human_trail 0 {}
+dwarf_guard 1 {}
+dwarf_trail 0 {}
+elf_guard 2 {}
+elf_trail 0 {}
+muscular_human_guard 0 {}
+muscular_human_trail 0 {}
+short_stocky_guard 0 {}
+short_stocky_trail 0 {}
+tall_slender_guard 0 {}
+tall_slender_trail 0 {}
+Validated 2208 frame cells across 12 configurations
+
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+Godot Engine v4.3.stable.official.77dcf97d8 - https://godotengine.org
+
+Godot 4.3 verified 12 resources, 384 directional clips, 2208 texture frames and live playback.
+
+average_human_trail: 9.91s
+1 configurations in 9.91s
+PNG, JSON and Godot SpriteFrames reproduced byte-for-byte in a new output directory.

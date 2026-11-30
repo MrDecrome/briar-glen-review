@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pixel Art Lab · Modular Humanoids</title>
+  <meta name="description" content="Six body types, two equipment sets, and shared locomotion in eight directions.">
+  <link rel="stylesheet" href="../../gallery.css">
+  <style>.sheet{max-width:860px}.pixel-grid img{aspect-ratio:auto}.jump{margin-top:.9em;font-size:.9rem;color:var(--muted)}.report{font-size:.9rem}</style>
+</head>
+<body>
+<header class="masthead">
+  <div>
+    <a class="edition" href="../../">Briar Glen review</a>
+    <h1>Pixel Art Lab</h1>
+    <p class="jump">Experiment 0.5.2a · Universal modular humanoids</p>
+  </div>
+  <nav aria-label="Experiment sections"><a href="#anatomy">Anatomy</a><a href="#motion">Motion</a><a href="#rig">Rig</a><a href="#reports">Reports</a></nav>
+</header>
+<main>
+  <section id="anatomy">
+    <h2>Six bodies, two outfits</h2>
+    <figure class="sheet"><a href="body-proportions.png"><img src="body-proportions.png" alt="Average, tall slender, short stocky and muscular humans, a dwarf, and an elf in two outfits beside the reference warden."></a><figcaption>Native-scale body and outfit comparison</figcaption></figure>
+    <div class="pair" style="margin-top:14px">
+      <figure><a href="trail-eight-directions.png"><img loading="lazy" src="trail-eight-directions.png" alt="Every body type in eight directions wearing the trail outfit."></a><figcaption>Trail · eight directions</figcaption></figure>
+      <figure><a href="guard-eight-directions.png"><img loading="lazy" src="guard-eight-directions.png" alt="Every body type in eight directions wearing the guard outfit."></a><figcaption>Guard · eight directions</figcaption></figure>
+    </div>
+    <figure class="sheet" style="margin-top:14px"><a href="equipment-swap.gif"><img loading="lazy" src="equipment-swap.gif" alt="Each body swaps from trail gear and hand tools to fitted guard armor, cloak, sword, and shield."></a><figcaption>Equipment swap demonstration</figcaption></figure>
+  </section>
+  <section id="motion">
+    <h2>Shared locomotion</h2>
+    <h3>Trail outfit <span>All six bodies in eight directions</span></h3>
+    <div class="motion pixel-grid">
+      <figure><a href="trail-idle.gif"><img loading="lazy" src="trail-idle.gif" alt="Eight-direction trail idle loops."></a><figcaption>Idle</figcaption></figure>
+      <figure><a href="trail-walk.gif"><img loading="lazy" src="trail-walk.gif" alt="Eight-direction trail walk loops."></a><figcaption>Walk</figcaption></figure>
+      <figure><a href="trail-run.gif"><img loading="lazy" src="trail-run.gif" alt="Eight-direction trail run loops."></a><figcaption>Run</figcaption></figure>
+    </div>
+    <h3>Guard outfit <span>All six bodies in eight directions</span></h3>
+    <div class="motion pixel-grid">
+      <figure><a href="guard-idle.gif"><img loading="lazy" src="guard-idle.gif" alt="Eight-direction guard idle loops."></a><figcaption>Idle</figcaption></figure>
+      <figure><a href="guard-walk.gif"><img loading="lazy" src="guard-walk.gif" alt="Eight-direction guard walk loops."></a><figcaption>Walk</figcaption></figure>
+      <figure><a href="guard-run.gif"><img loading="lazy" src="guard-run.gif" alt="Eight-direction guard run loops."></a><figcaption>Run</figcaption></figure>
+    </div>
+    <p class="jump"><a href="shared-run.gif">Compare the three-quarter run beside the approved warden</a></p>
+  </section>
+  <section id="rig">
+    <h2>Skeleton and attachments</h2>
+    <div class="pair">
+      <figure><a href="skeletons.png"><img loading="lazy" src="skeletons.png" alt="Solved three-quarter skeleton and ground line for each body type."></a><figcaption>Six solved skeletons</figcaption></figure>
+      <figure><a href="attachments.png"><img loading="lazy" src="attachments.png" alt="Numbered grip, equipment and ground sockets on the human guard and elf trail outfits."></a><figcaption>Attachment sockets</figcaption></figure>
+    </div>
+  </section>
+  <section id="reports">
+    <h2>Technical reports</h2>
+    <div class="pair">
+      <a class="report" href="HANDOFF.txt">Development handoff <span>TXT</span></a>
+      <a class="report" href="KILO_GUIDE.md">Kilo’s implementation contract <span>Markdown</span></a>
+      <a class="report" href="validation.txt">Automated validation results <span>TXT</span></a>
+      <a class="report" href="atlas-validation.json">Detailed atlas validation <span>JSON</span></a>
+      <a class="report" href="AUDIT.md">Technology and component audit <span>Markdown</span></a>
+    </div>
+  </section>
+</main>
+</body>
+</html>
