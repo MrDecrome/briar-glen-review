@@ -1,0 +1,1 @@
+{"sprint": "agent-sprint-05", "date": "2026-11-30", "integrated": ["CR-005", "CR-021", "CR-034"], "in_progress": ["CR-016", "CR-019"], "tests": {"main": "9/9", "targeted_regression": "4/4"}, "spend": 0}
