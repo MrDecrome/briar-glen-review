@@ -1,0 +1,15 @@
+schema: pallab/object-state@1
+object_id: lantern
+state_id: lit
+label: Lit
+delta:
+  material_overrides:
+    core:
+      ramp: flame
+      finish: matte
+      emissive: true
+  overlay:
+    type: ember
+    at:
+    - 32
+    - 34

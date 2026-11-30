@@ -1,0 +1,40 @@
+schema: pallab/object-state@1
+object_id: log
+state_id: split
+label: Split
+delta:
+  remove_parts:
+  - body
+  - end
+  add_parts:
+    half_a:
+      material: wood
+      prims:
+      - cylinder:
+          a:
+          - -0.3
+          - 0.12
+          - 0
+          b:
+          - -0.02
+          - 0.14
+          - 0.03
+          r: 0.11
+    half_b:
+      material: wood_dark
+      prims:
+      - cylinder:
+          a:
+          - 0.02
+          - 0.12
+          - 0
+          b:
+          - 0.3
+          - 0.1
+          - -0.03
+          r: 0.1
+  overlay:
+    type: crack
+    at:
+    - 32
+    - 34

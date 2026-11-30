@@ -1,0 +1,10 @@
+schema: pallab/object-state@1
+object_id: lantern
+state_id: unlit
+label: Unlit
+delta:
+  material_overrides:
+    core:
+      ramp: glass
+      finish: matte
+      emissive: false

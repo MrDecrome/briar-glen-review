@@ -1,0 +1,21 @@
+schema: pallab/object-state@1
+object_id: iron_ore
+state_id: ingot
+label: Ingot
+delta:
+  remove_parts:
+  - body
+  - vein
+  add_parts:
+    ingot:
+      material: iron
+      prims:
+      - box:
+          c:
+          - 0
+          - 0.06
+          - 0
+          half:
+          - 0.14
+          - 0.05
+          - 0.07

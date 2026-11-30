@@ -1,0 +1,29 @@
+{
+  "visible_objects": [
+    "sword blade",
+    "sword hilt",
+    "gray background",
+    {
+      "object": "sword",
+      "description": "A pixelated sword with a gray blade and a golden hilt with a brown grip, centered on a gray background."
+    }
+  ],
+  "anatomical_defects": [],
+  "floating_or_disconnected_geometry": [],
+  "incorrect_equipment_placement": [],
+  "duplicate_objects": [],
+  "clipping": [],
+  "incorrect_orientation": [],
+  "differences_from_reference": [],
+  "recommended_corrections": [],
+  "uncertainty": [],
+  "_raw": "{\n  \"visible_objects\": [\"sword blade\", \"sword hilt\", \"gray background\"],\n  \"anatomical_defects\": [],\n  \"floating_or_disconnected_geometry\": [],\n  \"incorrect_equipment_placement\": [],\n  \"duplicate_objects\": [],\n  \"clipping\": [],\n  \"incorrect_orientation\": [],\n  \"differences_from_reference\": [],\n  \"recommended_corrections\": [],\n  \"uncertainty\": []\n}",
+  "_description": "A pixelated sword with a gray blade and gold hilt is centered against a plain gray background, with no hands or other objects visible.",
+  "_raw_pass2": "{\n  \"visible_objects\": [\n    {\n      \"object\": \"sword\",\n      \"description\": \"A pixelated sword with a gray blade and a golden hilt with a brown grip, centered on a gray background.\"\n    }\n  ],\n  \"anatomical_defects\": [],\n  \"floating_or_disconnected_geometry\": [],\n  \"incorrect_equipment_placement\": [],\n  \"duplicate_objects\": [],\n  \"clipping\": [],\n  \"incorrect_orientation\": [],\n  \"recommended_corrections\": [],\n  \"uncertainty\": false\n}",
+  "_meta": {
+    "model": "qwen3-vl:8b-instruct",
+    "image": "/Users/mac/Desktop/Pixel Art Lab/Universal Object States 0.5.4b/Generated Assets/sword/broken/sword_broken_s.png",
+    "reference": null,
+    "raw_chars": 349
+  }
+}

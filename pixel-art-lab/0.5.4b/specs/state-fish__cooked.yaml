@@ -1,0 +1,17 @@
+schema: pallab/object-state@1
+object_id: fish
+state_id: cooked
+label: Cooked
+delta:
+  material_overrides:
+    body:
+      ramp: bread
+      finish: matte
+    tail:
+      ramp: bread
+      finish: matte
+  overlay:
+    type: grill
+    at:
+    - 32
+    - 36

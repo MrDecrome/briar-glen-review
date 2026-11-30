@@ -1,0 +1,14 @@
+schema: pallab/object-state@1
+object_id: meat
+state_id: burnt
+label: Burnt
+delta:
+  material_overrides:
+    body:
+      ramp: coal
+      finish: matte
+  overlay:
+    type: grill
+    at:
+    - 32
+    - 36

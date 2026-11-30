@@ -1,0 +1,91 @@
+schema: pallab/object-state@1
+object_id: barrel
+state_id: broken
+label: Broken
+delta:
+  remove_parts:
+  - body
+  - band
+  - band2
+  add_parts:
+    staves:
+      material: wood
+      prims:
+      - box:
+          c:
+          - 0.12
+          - 0.15
+          - 0
+          half:
+          - 0.02
+          - 0.15
+          - 0.12
+      - box:
+          c:
+          - -0.12
+          - 0.15
+          - 0
+          half:
+          - 0.02
+          - 0.15
+          - 0.12
+      - box:
+          c:
+          - 0
+          - 0.15
+          - 0.12
+          half:
+          - 0.12
+          - 0.15
+          - 0.02
+      - box:
+          c:
+          - 0
+          - 0.15
+          - -0.12
+          half:
+          - 0.12
+          - 0.15
+          - 0.02
+      - box:
+          c:
+          - 0
+          - 0.01
+          - 0
+          half:
+          - 0.12
+          - 0.01
+          - 0.12
+    inner:
+      material: dark
+      prims:
+      - box:
+          c:
+          - 0
+          - 0.02
+          - 0
+          half:
+          - 0.1
+          - 0.01
+          - 0.1
+    broken_stave:
+      material: wood_dark
+      prims:
+      - box:
+          c:
+          - 0.12
+          - 0.05
+          - 0.1
+          half:
+          - 0.02
+          - 0.05
+          - 0.06
+          rot:
+          - 0.4
+          - 0
+          - 0.3
+  overlay:
+    type: crack
+    at:
+    - 32
+    - 34

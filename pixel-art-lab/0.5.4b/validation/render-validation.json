@@ -1,0 +1,4625 @@
+{
+  "states": 36,
+  "directions": [
+    "se",
+    "s",
+    "sw",
+    "w",
+    "nw",
+    "n",
+    "ne",
+    "e"
+  ],
+  "results": [
+    {
+      "object_id": "chest",
+      "state_id": "closed",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "chest_closed_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            30,
+            40,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "chest_closed_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            25,
+            31,
+            39,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "chest_closed_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            30,
+            40,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "chest_closed_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            30,
+            37,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "chest_closed_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            30,
+            40,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "chest_closed_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            25,
+            31,
+            39,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "chest_closed_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            30,
+            40,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "chest_closed_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            30,
+            38,
+            46
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "chest",
+      "state_id": "opening",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "chest_opening_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            30,
+            40,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "chest_opening_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            25,
+            31,
+            39,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "chest_opening_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            30,
+            40,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "chest_opening_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            29,
+            37,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "chest_opening_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            29,
+            40,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "chest_opening_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            25,
+            30,
+            39,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "chest_opening_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            29,
+            40,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "chest_opening_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            29,
+            38,
+            46
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "chest",
+      "state_id": "open",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "chest_open_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            20,
+            25,
+            40,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "chest_open_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            25,
+            25,
+            39,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "chest_open_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            25,
+            44,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "chest_open_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            28,
+            44,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "chest_open_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            31,
+            44,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "chest_open_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            25,
+            32,
+            39,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "chest_open_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            20,
+            31,
+            40,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "chest_open_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            20,
+            28,
+            38,
+            46
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "chest",
+      "state_id": "closing",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "chest_closing_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            30,
+            40,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "chest_closing_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            25,
+            31,
+            39,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "chest_closing_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            30,
+            40,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "chest_closing_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            29,
+            37,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "chest_closing_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            29,
+            40,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "chest_closing_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            25,
+            30,
+            39,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "chest_closing_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            29,
+            40,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "chest_closing_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            29,
+            38,
+            46
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "lantern",
+      "state_id": "unlit",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "lantern_unlit_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "lantern_unlit_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            33,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "lantern_unlit_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "lantern_unlit_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            33,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "lantern_unlit_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "lantern_unlit_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            33,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "lantern_unlit_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "lantern_unlit_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            33,
+            35,
+            43
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "lantern",
+      "state_id": "lit",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "lantern_lit_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "lantern_lit_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            33,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "lantern_lit_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "lantern_lit_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            33,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "lantern_lit_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "lantern_lit_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            33,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "lantern_lit_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "lantern_lit_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            33,
+            35,
+            43
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "lantern",
+      "state_id": "extinguishing",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "lantern_extinguishing_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "lantern_extinguishing_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            33,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "lantern_extinguishing_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "lantern_extinguishing_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            33,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "lantern_extinguishing_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "lantern_extinguishing_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            33,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "lantern_extinguishing_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "lantern_extinguishing_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            33,
+            35,
+            43
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "mug",
+      "state_id": "empty",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "mug_empty_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            35,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "mug_empty_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            34,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "mug_empty_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "mug_empty_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "mug_empty_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "mug_empty_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "mug_empty_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "mug_empty_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            35,
+            35,
+            43
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "mug",
+      "state_id": "half_full",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "mug_half_full_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            35,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "mug_half_full_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            34,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "mug_half_full_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "mug_half_full_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "mug_half_full_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "mug_half_full_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "mug_half_full_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "mug_half_full_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            35,
+            35,
+            43
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "mug",
+      "state_id": "full",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "mug_full_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            35,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "mug_full_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            34,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "mug_full_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "mug_full_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "mug_full_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "mug_full_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "mug_full_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "mug_full_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            35,
+            35,
+            43
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "bucket",
+      "state_id": "empty",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "bucket_empty_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "bucket_empty_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "bucket_empty_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "bucket_empty_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "bucket_empty_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "bucket_empty_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "bucket_empty_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "bucket_empty_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "bucket",
+      "state_id": "water_filled",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "bucket_water_filled_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "bucket_water_filled_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "bucket_water_filled_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "bucket_water_filled_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "bucket_water_filled_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "bucket_water_filled_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "bucket_water_filled_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "bucket_water_filled_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "fish",
+      "state_id": "raw",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "fish_raw_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "fish_raw_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            36,
+            38,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "fish_raw_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            36,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "fish_raw_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "fish_raw_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "fish_raw_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            35,
+            38,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "fish_raw_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            38,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "fish_raw_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            35,
+            36,
+            44
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "fish",
+      "state_id": "cooked",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "fish_cooked_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "fish_cooked_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            36,
+            38,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "fish_cooked_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            36,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "fish_cooked_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "fish_cooked_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "fish_cooked_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            35,
+            38,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "fish_cooked_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            38,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "fish_cooked_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            35,
+            36,
+            44
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "fish",
+      "state_id": "burnt",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "fish_burnt_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "fish_burnt_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            36,
+            38,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "fish_burnt_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            36,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "fish_burnt_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "fish_burnt_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "fish_burnt_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            35,
+            38,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "fish_burnt_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            38,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "fish_burnt_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            35,
+            36,
+            44
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "meat",
+      "state_id": "raw",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "meat_raw_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "meat_raw_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "meat_raw_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "meat_raw_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "meat_raw_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "meat_raw_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "meat_raw_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "meat_raw_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "meat",
+      "state_id": "cooked",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "meat_cooked_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "meat_cooked_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "meat_cooked_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "meat_cooked_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "meat_cooked_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "meat_cooked_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "meat_cooked_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "meat_cooked_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "meat",
+      "state_id": "burnt",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "meat_burnt_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "meat_burnt_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "meat_burnt_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "meat_burnt_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "meat_burnt_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "meat_burnt_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "meat_burnt_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "meat_burnt_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "sword",
+      "state_id": "intact",
+      "size": 96,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "sword_intact_se.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            37,
+            52,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "sword_intact_s.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            43,
+            37,
+            53,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "sword_intact_sw.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            37,
+            52,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "sword_intact_w.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            37,
+            50,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "sword_intact_nw.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            37,
+            52,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "sword_intact_n.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            43,
+            37,
+            53,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "sword_intact_ne.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            37,
+            52,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "sword_intact_e.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            37,
+            50,
+            60
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "sword",
+      "state_id": "damaged",
+      "size": 96,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "sword_damaged_se.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            37,
+            52,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "sword_damaged_s.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            43,
+            37,
+            53,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "sword_damaged_sw.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            37,
+            52,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "sword_damaged_w.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            37,
+            50,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "sword_damaged_nw.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            37,
+            52,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "sword_damaged_n.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            43,
+            37,
+            53,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "sword_damaged_ne.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            37,
+            52,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "sword_damaged_e.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            37,
+            50,
+            60
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "sword",
+      "state_id": "broken",
+      "size": 96,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "sword_broken_se.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            38,
+            52,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "sword_broken_s.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            43,
+            38,
+            53,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "sword_broken_sw.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            38,
+            52,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "sword_broken_w.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            38,
+            50,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "sword_broken_nw.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            38,
+            52,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "sword_broken_n.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            43,
+            38,
+            53,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "sword_broken_ne.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            38,
+            52,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "sword_broken_e.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            38,
+            50,
+            60
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "log",
+      "state_id": "intact",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "log_intact_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            23,
+            31,
+            41,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "log_intact_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            23,
+            34,
+            41,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "log_intact_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            23,
+            31,
+            41,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "log_intact_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            30,
+            36,
+            47
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "log_intact_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            23,
+            31,
+            41,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "log_intact_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            23,
+            34,
+            41,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "log_intact_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            23,
+            31,
+            41,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "log_intact_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            30,
+            36,
+            47
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "log",
+      "state_id": "split",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "log_split_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            32,
+            40,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "log_split_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            23,
+            34,
+            41,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "log_split_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            23,
+            31,
+            41,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "log_split_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            30,
+            36,
+            47
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "log_split_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            31,
+            40,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "log_split_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            23,
+            34,
+            41,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "log_split_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            23,
+            32,
+            41,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "log_split_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            31,
+            37,
+            46
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "log",
+      "state_id": "firewood",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "log_firewood_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            35,
+            39,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "log_firewood_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            37,
+            40,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "log_firewood_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            25,
+            35,
+            37,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "log_firewood_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            34,
+            35,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "log_firewood_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            25,
+            35,
+            38,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "log_firewood_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            37,
+            40,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "log_firewood_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            35,
+            39,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "log_firewood_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            34,
+            35,
+            46
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "apple",
+      "state_id": "whole",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "apple_whole_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "apple_whole_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "apple_whole_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "apple_whole_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "apple_whole_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "apple_whole_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "apple_whole_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "apple_whole_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            43
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "apple",
+      "state_id": "bitten",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "apple_bitten_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "apple_bitten_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "apple_bitten_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "apple_bitten_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "apple_bitten_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            35,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "apple_bitten_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "apple_bitten_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "apple_bitten_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            43
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "apple",
+      "state_id": "core",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "apple_core_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "apple_core_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "apple_core_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "apple_core_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "apple_core_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "apple_core_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "apple_core_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "apple_core_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            42
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "iron_ore",
+      "state_id": "raw_ore",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "iron_ore_raw_ore_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "iron_ore_raw_ore_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            35,
+            38,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "iron_ore_raw_ore_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "iron_ore_raw_ore_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "iron_ore_raw_ore_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "iron_ore_raw_ore_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            34,
+            38,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "iron_ore_raw_ore_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "iron_ore_raw_ore_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            44
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "iron_ore",
+      "state_id": "heated_ore",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "iron_ore_heated_ore_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "iron_ore_heated_ore_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "iron_ore_heated_ore_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "iron_ore_heated_ore_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "iron_ore_heated_ore_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "iron_ore_heated_ore_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            35,
+            37,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "iron_ore_heated_ore_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "iron_ore_heated_ore_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "iron_ore",
+      "state_id": "ingot",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "iron_ore_ingot_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            35,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "iron_ore_ingot_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "iron_ore_ingot_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            35,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "iron_ore_ingot_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            35,
+            35,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "iron_ore_ingot_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            35,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "iron_ore_ingot_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "iron_ore_ingot_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            35,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "iron_ore_ingot_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            35,
+            35,
+            44
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "barrel",
+      "state_id": "closed",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "barrel_closed_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "barrel_closed_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "barrel_closed_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "barrel_closed_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "barrel_closed_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "barrel_closed_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "barrel_closed_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "barrel_closed_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "barrel",
+      "state_id": "open",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "barrel_open_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            31,
+            38,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "barrel_open_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "barrel_open_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            31,
+            38,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "barrel_open_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "barrel_open_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            31,
+            38,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "barrel_open_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "barrel_open_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            31,
+            38,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "barrel_open_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "barrel",
+      "state_id": "broken",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "barrel_broken_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            31,
+            39,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "barrel_broken_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "barrel_broken_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            31,
+            38,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "barrel_broken_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "barrel_broken_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            25,
+            31,
+            38,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "barrel_broken_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "barrel_broken_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            31,
+            38,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "barrel_broken_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            38,
+            44
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "sack",
+      "state_id": "empty",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "sack_empty_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            33,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "sack_empty_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "sack_empty_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            33,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "sack_empty_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "sack_empty_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            33,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "sack_empty_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "sack_empty_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            33,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "sack_empty_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "sack",
+      "state_id": "partially_filled",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "sack_partially_filled_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            33,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "sack_partially_filled_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "sack_partially_filled_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            33,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "sack_partially_filled_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "sack_partially_filled_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            33,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "sack_partially_filled_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "sack_partially_filled_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            33,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "sack_partially_filled_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "object_id": "sack",
+      "state_id": "full",
+      "size": 64,
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "sack_full_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            33,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "sack_full_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "sack_full_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            33,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "sack_full_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "sack_full_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            33,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "sack_full_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "sack_full_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            33,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "sack_full_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "nonempty": true
+        }
+      ]
+    }
+  ],
+  "all_rendered": true,
+  "sprite_count": 288
+}

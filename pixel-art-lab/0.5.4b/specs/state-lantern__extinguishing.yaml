@@ -1,0 +1,15 @@
+schema: pallab/object-state@1
+object_id: lantern
+state_id: extinguishing
+label: Extinguishing
+delta:
+  material_overrides:
+    core:
+      ramp: coal
+      finish: matte
+      emissive: false
+  overlay:
+    type: smoke
+    at:
+    - 32
+    - 30

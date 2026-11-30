@@ -1,0 +1,4670 @@
+{
+  "experiment": "0.5.4b",
+  "all_pass": true,
+  "checks": [
+    {
+      "check": "unique state identifiers",
+      "pass": true,
+      "count": 36,
+      "unique": 36
+    },
+    {
+      "check": "required states chest",
+      "pass": true,
+      "missing": []
+    },
+    {
+      "check": "required states lantern",
+      "pass": true,
+      "missing": []
+    },
+    {
+      "check": "required states mug",
+      "pass": true,
+      "missing": []
+    },
+    {
+      "check": "required states bucket",
+      "pass": true,
+      "missing": []
+    },
+    {
+      "check": "required states fish",
+      "pass": true,
+      "missing": []
+    },
+    {
+      "check": "required states meat",
+      "pass": true,
+      "missing": []
+    },
+    {
+      "check": "required states sword",
+      "pass": true,
+      "missing": []
+    },
+    {
+      "check": "required states log",
+      "pass": true,
+      "missing": []
+    },
+    {
+      "check": "required states apple",
+      "pass": true,
+      "missing": []
+    },
+    {
+      "check": "required states iron_ore",
+      "pass": true,
+      "missing": []
+    },
+    {
+      "check": "required states barrel",
+      "pass": true,
+      "missing": []
+    },
+    {
+      "check": "required states sack",
+      "pass": true,
+      "missing": []
+    },
+    {
+      "id": "chest/closed",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            30,
+            40,
+            46
+          ],
+          "components": 1,
+          "largest": 178
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            25,
+            31,
+            39,
+            45
+          ],
+          "components": 1,
+          "largest": 184
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            30,
+            40,
+            46
+          ],
+          "components": 1,
+          "largest": 178
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            30,
+            37,
+            46
+          ],
+          "components": 1,
+          "largest": 154
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            30,
+            40,
+            46
+          ],
+          "components": 1,
+          "largest": 178
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            25,
+            31,
+            39,
+            45
+          ],
+          "components": 1,
+          "largest": 184
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            30,
+            40,
+            46
+          ],
+          "components": 1,
+          "largest": 178
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            30,
+            38,
+            46
+          ],
+          "components": 1,
+          "largest": 154
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "chest/opening",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            30,
+            40,
+            46
+          ],
+          "components": 1,
+          "largest": 183
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            25,
+            31,
+            39,
+            45
+          ],
+          "components": 1,
+          "largest": 184
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            30,
+            40,
+            46
+          ],
+          "components": 1,
+          "largest": 183
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            29,
+            37,
+            46
+          ],
+          "components": 1,
+          "largest": 157
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            29,
+            40,
+            46
+          ],
+          "components": 1,
+          "largest": 189
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            25,
+            30,
+            39,
+            45
+          ],
+          "components": 1,
+          "largest": 198
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            29,
+            40,
+            46
+          ],
+          "components": 1,
+          "largest": 189
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            29,
+            38,
+            46
+          ],
+          "components": 1,
+          "largest": 157
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "chest/open",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            20,
+            25,
+            40,
+            46
+          ],
+          "components": 1,
+          "largest": 247
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            25,
+            25,
+            39,
+            45
+          ],
+          "components": 1,
+          "largest": 268
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            25,
+            44,
+            46
+          ],
+          "components": 1,
+          "largest": 247
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            28,
+            44,
+            46
+          ],
+          "components": 1,
+          "largest": 212
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            31,
+            44,
+            46
+          ],
+          "components": 1,
+          "largest": 182
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            25,
+            32,
+            39,
+            45
+          ],
+          "components": 1,
+          "largest": 170
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            20,
+            31,
+            40,
+            46
+          ],
+          "components": 1,
+          "largest": 182
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            20,
+            28,
+            38,
+            46
+          ],
+          "components": 1,
+          "largest": 212
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "chest/closing",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            30,
+            40,
+            46
+          ],
+          "components": 1,
+          "largest": 183
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            25,
+            31,
+            39,
+            45
+          ],
+          "components": 1,
+          "largest": 184
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            30,
+            40,
+            46
+          ],
+          "components": 1,
+          "largest": 183
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            29,
+            37,
+            46
+          ],
+          "components": 1,
+          "largest": 157
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            29,
+            40,
+            46
+          ],
+          "components": 1,
+          "largest": 189
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            25,
+            30,
+            39,
+            45
+          ],
+          "components": 1,
+          "largest": 198
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            29,
+            40,
+            46
+          ],
+          "components": 1,
+          "largest": 189
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            29,
+            38,
+            46
+          ],
+          "components": 1,
+          "largest": 157
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "lantern/unlit",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 62
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            33,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 52
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 62
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            33,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 52
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 62
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            33,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 52
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 62
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            33,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 52
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "lantern/lit",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 62
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            33,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 52
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 62
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            33,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 52
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 62
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            33,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 52
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 62
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            33,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 52
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "lantern/extinguishing",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 62
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            33,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 52
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 62
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            33,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 52
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 62
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            33,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 52
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 62
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            33,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 52
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "mug/empty",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            35,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 35
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            34,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 37
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 35
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 32
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 30
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 32
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 36
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            35,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 35
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "mug/half_full",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            35,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 35
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            34,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 37
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 35
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 32
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 30
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 32
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 36
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            35,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 35
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "mug/full",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            35,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 35
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            34,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 37
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 35
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 32
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 30
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 32
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 36
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            35,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 35
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "bucket/empty",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "components": 1,
+          "largest": 56
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "components": 1,
+          "largest": 56
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "components": 1,
+          "largest": 56
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "components": 1,
+          "largest": 56
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "components": 1,
+          "largest": 56
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "components": 1,
+          "largest": 56
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "components": 1,
+          "largest": 56
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "components": 1,
+          "largest": 56
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "bucket/water_filled",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "components": 1,
+          "largest": 56
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "components": 1,
+          "largest": 56
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "components": 1,
+          "largest": 56
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "components": 1,
+          "largest": 56
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "components": 1,
+          "largest": 56
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "components": 1,
+          "largest": 56
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "components": 1,
+          "largest": 56
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "components": 1,
+          "largest": 56
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "fish/raw",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            45
+          ],
+          "components": 1,
+          "largest": 49
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            36,
+            38,
+            43
+          ],
+          "components": 1,
+          "largest": 54
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            36,
+            37,
+            43
+          ],
+          "components": 1,
+          "largest": 52
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 45
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "components": 1,
+          "largest": 50
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            35,
+            38,
+            42
+          ],
+          "components": 1,
+          "largest": 57
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            38,
+            43
+          ],
+          "components": 1,
+          "largest": 53
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            35,
+            36,
+            44
+          ],
+          "components": 1,
+          "largest": 45
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "fish/cooked",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            45
+          ],
+          "components": 1,
+          "largest": 49
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            36,
+            38,
+            43
+          ],
+          "components": 1,
+          "largest": 54
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            36,
+            37,
+            43
+          ],
+          "components": 1,
+          "largest": 52
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 45
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "components": 1,
+          "largest": 50
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            35,
+            38,
+            42
+          ],
+          "components": 1,
+          "largest": 57
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            38,
+            43
+          ],
+          "components": 1,
+          "largest": 53
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            35,
+            36,
+            44
+          ],
+          "components": 1,
+          "largest": 45
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "fish/burnt",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            45
+          ],
+          "components": 1,
+          "largest": 49
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            36,
+            38,
+            43
+          ],
+          "components": 1,
+          "largest": 54
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            36,
+            37,
+            43
+          ],
+          "components": 1,
+          "largest": 52
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            35,
+            43
+          ],
+          "components": 1,
+          "largest": 45
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "components": 1,
+          "largest": 50
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            35,
+            38,
+            42
+          ],
+          "components": 1,
+          "largest": 57
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            38,
+            43
+          ],
+          "components": 1,
+          "largest": 53
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            35,
+            36,
+            44
+          ],
+          "components": 1,
+          "largest": 45
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "meat/raw",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 41
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            42
+          ],
+          "components": 1,
+          "largest": 46
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 41
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 38
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 41
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            42
+          ],
+          "components": 1,
+          "largest": 46
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 41
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 38
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "meat/cooked",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 41
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            42
+          ],
+          "components": 1,
+          "largest": 46
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 41
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 38
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 41
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            42
+          ],
+          "components": 1,
+          "largest": 46
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 41
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 38
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "meat/burnt",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 41
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            42
+          ],
+          "components": 1,
+          "largest": 46
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 41
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 38
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 41
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            42
+          ],
+          "components": 1,
+          "largest": 46
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 41
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 38
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "sword/intact",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            37,
+            52,
+            60
+          ],
+          "components": 1,
+          "largest": 98
+        },
+        {
+          "dir": "s",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            43,
+            37,
+            53,
+            60
+          ],
+          "components": 1,
+          "largest": 104
+        },
+        {
+          "dir": "sw",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            37,
+            52,
+            60
+          ],
+          "components": 1,
+          "largest": 98
+        },
+        {
+          "dir": "w",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            37,
+            50,
+            60
+          ],
+          "components": 1,
+          "largest": 88
+        },
+        {
+          "dir": "nw",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            37,
+            52,
+            60
+          ],
+          "components": 1,
+          "largest": 98
+        },
+        {
+          "dir": "n",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            43,
+            37,
+            53,
+            60
+          ],
+          "components": 1,
+          "largest": 104
+        },
+        {
+          "dir": "ne",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            37,
+            52,
+            60
+          ],
+          "components": 1,
+          "largest": 98
+        },
+        {
+          "dir": "e",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            37,
+            50,
+            60
+          ],
+          "components": 1,
+          "largest": 88
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "sword/damaged",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            37,
+            52,
+            60
+          ],
+          "components": 1,
+          "largest": 98
+        },
+        {
+          "dir": "s",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            43,
+            37,
+            53,
+            60
+          ],
+          "components": 1,
+          "largest": 104
+        },
+        {
+          "dir": "sw",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            37,
+            52,
+            60
+          ],
+          "components": 1,
+          "largest": 98
+        },
+        {
+          "dir": "w",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            37,
+            50,
+            60
+          ],
+          "components": 1,
+          "largest": 88
+        },
+        {
+          "dir": "nw",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            37,
+            52,
+            60
+          ],
+          "components": 1,
+          "largest": 98
+        },
+        {
+          "dir": "n",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            43,
+            37,
+            53,
+            60
+          ],
+          "components": 1,
+          "largest": 104
+        },
+        {
+          "dir": "ne",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            37,
+            52,
+            60
+          ],
+          "components": 1,
+          "largest": 98
+        },
+        {
+          "dir": "e",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            37,
+            50,
+            60
+          ],
+          "components": 1,
+          "largest": 88
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "sword/broken",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            38,
+            52,
+            60
+          ],
+          "components": 1,
+          "largest": 94
+        },
+        {
+          "dir": "s",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            43,
+            38,
+            53,
+            60
+          ],
+          "components": 1,
+          "largest": 100
+        },
+        {
+          "dir": "sw",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            38,
+            52,
+            60
+          ],
+          "components": 1,
+          "largest": 94
+        },
+        {
+          "dir": "w",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            38,
+            50,
+            60
+          ],
+          "components": 1,
+          "largest": 84
+        },
+        {
+          "dir": "nw",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            38,
+            52,
+            60
+          ],
+          "components": 1,
+          "largest": 94
+        },
+        {
+          "dir": "n",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            43,
+            38,
+            53,
+            60
+          ],
+          "components": 1,
+          "largest": 100
+        },
+        {
+          "dir": "ne",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            38,
+            52,
+            60
+          ],
+          "components": 1,
+          "largest": 94
+        },
+        {
+          "dir": "e",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            38,
+            50,
+            60
+          ],
+          "components": 1,
+          "largest": 84
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "log/intact",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            23,
+            31,
+            41,
+            46
+          ],
+          "components": 1,
+          "largest": 137
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            23,
+            34,
+            41,
+            43
+          ],
+          "components": 1,
+          "largest": 154
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            23,
+            31,
+            41,
+            46
+          ],
+          "components": 1,
+          "largest": 135
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            30,
+            36,
+            47
+          ],
+          "components": 1,
+          "largest": 118
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            23,
+            31,
+            41,
+            46
+          ],
+          "components": 1,
+          "largest": 135
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            23,
+            34,
+            41,
+            43
+          ],
+          "components": 1,
+          "largest": 154
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            23,
+            31,
+            41,
+            46
+          ],
+          "components": 1,
+          "largest": 137
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            30,
+            36,
+            47
+          ],
+          "components": 1,
+          "largest": 118
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "log/split",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            32,
+            40,
+            45
+          ],
+          "components": 1,
+          "largest": 112
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            23,
+            34,
+            41,
+            43
+          ],
+          "components": 1,
+          "largest": 131
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            23,
+            31,
+            41,
+            45
+          ],
+          "components": 1,
+          "largest": 123
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            30,
+            36,
+            47
+          ],
+          "components": 1,
+          "largest": 111
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            31,
+            40,
+            46
+          ],
+          "components": 1,
+          "largest": 118
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            23,
+            34,
+            41,
+            43
+          ],
+          "components": 1,
+          "largest": 136
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            23,
+            32,
+            41,
+            45
+          ],
+          "components": 1,
+          "largest": 122
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            31,
+            37,
+            46
+          ],
+          "components": 1,
+          "largest": 104
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "log/firewood",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            35,
+            39,
+            45
+          ],
+          "components": 1,
+          "largest": 61
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            37,
+            40,
+            43
+          ],
+          "components": 1,
+          "largest": 69
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            25,
+            35,
+            37,
+            45
+          ],
+          "components": 1,
+          "largest": 60
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            34,
+            35,
+            45
+          ],
+          "components": 1,
+          "largest": 50
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            25,
+            35,
+            38,
+            44
+          ],
+          "components": 1,
+          "largest": 56
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            37,
+            40,
+            43
+          ],
+          "components": 1,
+          "largest": 68
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            35,
+            39,
+            44
+          ],
+          "components": 1,
+          "largest": 55
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            34,
+            35,
+            46
+          ],
+          "components": 1,
+          "largest": 54
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "apple/whole",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 43
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 42
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 40
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 40
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 40
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 42
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 43
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 44
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "apple/bitten",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            37,
+            43
+          ],
+          "components": 1,
+          "largest": 45
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 42
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 40
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 40
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            35,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 43
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 43
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 43
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 46
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "apple/core",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            42
+          ],
+          "components": 1,
+          "largest": 22
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            42
+          ],
+          "components": 1,
+          "largest": 22
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            42
+          ],
+          "components": 1,
+          "largest": 22
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            42
+          ],
+          "components": 1,
+          "largest": 22
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            42
+          ],
+          "components": 1,
+          "largest": 22
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            42
+          ],
+          "components": 1,
+          "largest": 22
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            42
+          ],
+          "components": 1,
+          "largest": 22
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            42
+          ],
+          "components": 1,
+          "largest": 22
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "iron_ore/raw_ore",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "components": 1,
+          "largest": 63
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            35,
+            38,
+            43
+          ],
+          "components": 1,
+          "largest": 70
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "components": 1,
+          "largest": 63
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            44
+          ],
+          "components": 1,
+          "largest": 64
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "components": 1,
+          "largest": 67
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            34,
+            38,
+            43
+          ],
+          "components": 1,
+          "largest": 73
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "components": 1,
+          "largest": 67
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            44
+          ],
+          "components": 1,
+          "largest": 64
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "iron_ore/heated_ore",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            42
+          ],
+          "components": 1,
+          "largest": 41
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            42
+          ],
+          "components": 1,
+          "largest": 46
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            42
+          ],
+          "components": 1,
+          "largest": 41
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 42
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            42
+          ],
+          "components": 1,
+          "largest": 44
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            35,
+            37,
+            42
+          ],
+          "components": 1,
+          "largest": 49
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            42
+          ],
+          "components": 1,
+          "largest": 44
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 42
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "iron_ore/ingot",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            35,
+            37,
+            44
+          ],
+          "components": 1,
+          "largest": 54
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            43
+          ],
+          "components": 1,
+          "largest": 62
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            35,
+            37,
+            44
+          ],
+          "components": 1,
+          "largest": 54
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            35,
+            35,
+            44
+          ],
+          "components": 1,
+          "largest": 50
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            35,
+            37,
+            44
+          ],
+          "components": 1,
+          "largest": 54
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            43
+          ],
+          "components": 1,
+          "largest": 62
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            35,
+            37,
+            44
+          ],
+          "components": 1,
+          "largest": 54
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            35,
+            35,
+            44
+          ],
+          "components": 1,
+          "largest": 50
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "barrel/closed",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "components": 1,
+          "largest": 102
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "components": 1,
+          "largest": 102
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "components": 1,
+          "largest": 102
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "components": 1,
+          "largest": 102
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "components": 1,
+          "largest": 102
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "components": 1,
+          "largest": 102
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "components": 1,
+          "largest": 102
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "components": 1,
+          "largest": 102
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "barrel/open",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            31,
+            38,
+            45
+          ],
+          "components": 1,
+          "largest": 124
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "components": 1,
+          "largest": 112
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            31,
+            38,
+            45
+          ],
+          "components": 1,
+          "largest": 124
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "components": 1,
+          "largest": 112
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            31,
+            38,
+            45
+          ],
+          "components": 1,
+          "largest": 124
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "components": 1,
+          "largest": 112
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            31,
+            38,
+            45
+          ],
+          "components": 1,
+          "largest": 124
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "components": 1,
+          "largest": 112
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "barrel/broken",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            31,
+            39,
+            45
+          ],
+          "components": 1,
+          "largest": 127
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            45
+          ],
+          "components": 1,
+          "largest": 116
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            31,
+            38,
+            45
+          ],
+          "components": 1,
+          "largest": 124
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "components": 1,
+          "largest": 114
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            25,
+            31,
+            38,
+            45
+          ],
+          "components": 1,
+          "largest": 128
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "components": 1,
+          "largest": 112
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            31,
+            38,
+            45
+          ],
+          "components": 1,
+          "largest": 124
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            38,
+            44
+          ],
+          "components": 1,
+          "largest": 113
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "sack/empty",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            33,
+            37,
+            43
+          ],
+          "components": 1,
+          "largest": 59
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "components": 1,
+          "largest": 58
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            33,
+            37,
+            43
+          ],
+          "components": 1,
+          "largest": 59
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 56
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            33,
+            37,
+            43
+          ],
+          "components": 1,
+          "largest": 59
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "components": 1,
+          "largest": 58
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            33,
+            37,
+            43
+          ],
+          "components": 1,
+          "largest": 59
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 56
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "sack/partially_filled",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            33,
+            37,
+            43
+          ],
+          "components": 1,
+          "largest": 59
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "components": 1,
+          "largest": 58
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            33,
+            37,
+            43
+          ],
+          "components": 1,
+          "largest": 59
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 56
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            33,
+            37,
+            43
+          ],
+          "components": 1,
+          "largest": 59
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "components": 1,
+          "largest": 58
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            33,
+            37,
+            43
+          ],
+          "components": 1,
+          "largest": 59
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 56
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "id": "sack/full",
+      "directions": [
+        {
+          "dir": "se",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            33,
+            37,
+            43
+          ],
+          "components": 1,
+          "largest": 59
+        },
+        {
+          "dir": "s",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "components": 1,
+          "largest": 58
+        },
+        {
+          "dir": "sw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            33,
+            37,
+            43
+          ],
+          "components": 1,
+          "largest": 59
+        },
+        {
+          "dir": "w",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 56
+        },
+        {
+          "dir": "nw",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            33,
+            37,
+            43
+          ],
+          "components": 1,
+          "largest": 59
+        },
+        {
+          "dir": "n",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "components": 1,
+          "largest": 58
+        },
+        {
+          "dir": "ne",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            33,
+            37,
+            43
+          ],
+          "components": 1,
+          "largest": 59
+        },
+        {
+          "dir": "e",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "components": 1,
+          "largest": 56
+        }
+      ],
+      "errors": [],
+      "pass": true
+    },
+    {
+      "check": "transition final chest_opening",
+      "pass": true,
+      "frames": 5,
+      "alpha_iou": 1.0,
+      "target": "chest/open"
+    },
+    {
+      "check": "transition final chest_closing",
+      "pass": true,
+      "frames": 5,
+      "alpha_iou": 1.0,
+      "target": "chest/closed"
+    },
+    {
+      "check": "transition final iron_heating",
+      "pass": true,
+      "frames": 4,
+      "alpha_iou": 1.0,
+      "target": "iron_ore/ingot"
+    }
+  ],
+  "limitations": [
+    "Vision is advisory; unresolved artistic defects are listed for human review.",
+    "Authored dimensions are constant; projected alpha bounds vary by direction.",
+    "GIF final-frame equality is checked against the rendered target state, not a hand-authored image."
+  ]
+}

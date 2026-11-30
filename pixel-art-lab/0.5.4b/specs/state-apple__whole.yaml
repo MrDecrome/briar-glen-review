@@ -1,0 +1,5 @@
+schema: pallab/object-state@1
+object_id: apple
+state_id: whole
+label: Whole
+delta: {}

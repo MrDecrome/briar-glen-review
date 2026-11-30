@@ -1,0 +1,31 @@
+PIXEL ART LAB 0.5.4B — DYNAMIC OBJECT STATES
+
+12 objects, 36 reusable states, 288 transparent directional sprites, 5 GIFs.
+Built as deltas over the unchanged 0.5.4a pallab/object@2 library. No character
+skeleton; the only bone is the chest's object-local lid hinge.
+
+State format: pallab/object-state@1 (delta with part/bone/material/visibility/
+contents/overlay operations). Effective specs are in specs/. State deltas in
+state-specs/. Base 0.5.4a specs are preserved read-only in base-specs/.
+
+Geometry: chest opens on a real hinge with interior and coins; mug/bucket use
+actual liquid cylinders; open barrel uses staves and interior; cooking changes
+materials plus PXL grill overlays; sword/log/barrel damage changes geometry;
+iron processing changes material and ends in an ingot.
+
+Tools: SpriteKiln renderer; PXL surface details (grill/crack/smoke); Pixelbolt
+ember frames for lantern ignition/extinguishing. No other renderer.
+
+Validation: scripts/validate_states.py all_pass true. 36/36 states, 288/288
+directions nonempty, origins/dimensions preserved, unmodified geometry unchanged,
+hinge pivot fixed, liquids inside containers, closed containers conceal contents,
+transition final frames match target alpha (IoU 1.0), no character bones.
+Vision (Qwen3-VL, advisory): no model-flagged defects in 12 representative states.
+Human visual review is still required.
+
+Reproduce:
+  venv/bin/python scripts/render_states.py
+  venv/bin/python scripts/render_anim.py
+  venv/bin/python scripts/compose.py
+  venv/bin/python scripts/validate_states.py
+  venv/bin/python scripts/make_package.py

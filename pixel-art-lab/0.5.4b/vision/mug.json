@@ -1,0 +1,27 @@
+{
+  "visible_objects": [
+    "torch",
+    "handle",
+    "flame"
+  ],
+  "anatomical_defects": [],
+  "floating_or_disconnected_geometry": [],
+  "incorrect_equipment_placement": [],
+  "duplicate_objects": [],
+  "clipping": [],
+  "incorrect_orientation": [],
+  "differences_from_reference": [],
+  "recommended_corrections": [],
+  "uncertainty": [
+    "The image contains only a pixelated object that resembles a torch or similar item, with no visible hands or other objects. Therefore, no corrections are needed for the listed criteria."
+  ],
+  "_raw": "{\n  \"visible_objects\": [\"torch\", \"handle\", \"flame\"],\n  \"anatomical_defects\": [],\n  \"floating_or_disconnected_geometry\": [],\n  \"incorrect_equipment_placement\": [],\n  \"duplicate_objects\": [],\n  \"clipping\": [],\n  \"incorrect_orientation\": [],\n  \"differences_from_reference\": [],\n  \"recommended_corrections\": [],\n  \"uncertainty\": []\n}",
+  "_description": "A single pixelated torch with a brown handle and orange flame is centered against a plain gray background, with no other objects or hands visible.",
+  "_raw_pass2": "{\n  \"visible_objects\": [],\n  \"anatomical_defects\": [],\n  \"floating_or_disconnected_geometry\": [],\n  \"incorrect_equipment_placement\": [],\n  \"duplicate_objects\": [],\n  \"clipping\": [],\n  \"incorrect_orientation\": [],\n  \"recommended_corrections\": [],\n  \"uncertainty\": \"The image contains only a pixelated object that resembles a torch or similar item, with no visible hands or other objects. Therefore, no corrections are needed for the listed criteria.\"\n}",
+  "_meta": {
+    "model": "qwen3-vl:8b-instruct",
+    "image": "/Users/mac/Desktop/Pixel Art Lab/Universal Object States 0.5.4b/Generated Assets/mug/full/mug_full_s.png",
+    "reference": null,
+    "raw_chars": 329
+  }
+}

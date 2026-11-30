@@ -1,0 +1,894 @@
+- schema: pallab/object-state@1
+  object_id: chest
+  state_id: closed
+  label: Closed
+  delta:
+    bones:
+      lid_hinge:
+        pos:
+        - 0
+        - 0.26
+        - -0.14
+        rot:
+        - 0
+        - 0
+        - 0
+    part_overrides:
+      body: &id001
+        material: wood
+        prims:
+        - box:
+            c:
+            - 0
+            - 0.02
+            - 0
+            half:
+            - 0.2
+            - 0.02
+            - 0.14
+        - box:
+            c:
+            - 0
+            - 0.12
+            - 0.14
+            half:
+            - 0.2
+            - 0.12
+            - 0.02
+        - box:
+            c:
+            - 0
+            - 0.12
+            - -0.14
+            half:
+            - 0.2
+            - 0.12
+            - 0.02
+        - box:
+            c:
+            - 0.2
+            - 0.12
+            - 0
+            half:
+            - 0.02
+            - 0.12
+            - 0.14
+        - box:
+            c:
+            - -0.2
+            - 0.12
+            - 0
+            half:
+            - 0.02
+            - 0.12
+            - 0.14
+      inner: &id002
+        material: dark
+        prims:
+        - box:
+            c:
+            - 0
+            - 0.035
+            - 0
+            half:
+            - 0.18
+            - 0.01
+            - 0.12
+      lid: &id003
+        material: wood_dark
+        space: lid_hinge
+        prims:
+        - box:
+            c:
+            - 0
+            - 0.0
+            - 0.14
+            half:
+            - 0.21
+            - 0.04
+            - 0.15
+      lock: &id004
+        material: gold
+        prims:
+        - box:
+            c:
+            - 0
+            - 0.18
+            - 0.15
+            half:
+            - 0.03
+            - 0.04
+            - 0.02
+    remove_parts:
+    - contents
+- schema: pallab/object-state@1
+  object_id: chest
+  state_id: opening
+  label: Opening
+  delta:
+    bones:
+      lid_hinge:
+        pos:
+        - 0
+        - 0.26
+        - -0.14
+        rot:
+        - -38
+        - 0
+        - 0
+    part_overrides:
+      body: *id001
+      inner: *id002
+      lid: *id003
+      lock: *id004
+    remove_parts:
+    - contents
+- schema: pallab/object-state@1
+  object_id: chest
+  state_id: open
+  label: Open
+  delta:
+    bones:
+      lid_hinge:
+        pos:
+        - 0
+        - 0.26
+        - -0.14
+        rot:
+        - -78
+        - 0
+        - 0
+    part_overrides:
+      body: *id001
+      inner: *id002
+      lid: *id003
+      lock: *id004
+    add_parts:
+      contents:
+        material: gold
+        prims:
+        - sphere:
+            c:
+            - -0.08
+            - 0.06
+            - 0.02
+            r: 0.035
+        - sphere:
+            c:
+            - 0.02
+            - 0.06
+            - -0.03
+            r: 0.03
+        - sphere:
+            c:
+            - 0.1
+            - 0.06
+            - 0.04
+            r: 0.032
+    contents:
+    - gold_coins
+- schema: pallab/object-state@1
+  object_id: chest
+  state_id: closing
+  label: Closing
+  delta:
+    bones:
+      lid_hinge:
+        pos:
+        - 0
+        - 0.26
+        - -0.14
+        rot:
+        - -38
+        - 0
+        - 0
+    part_overrides:
+      body: *id001
+      inner: *id002
+      lid: *id003
+      lock: *id004
+    remove_parts:
+    - contents
+- schema: pallab/object-state@1
+  object_id: lantern
+  state_id: unlit
+  label: Unlit
+  delta:
+    material_overrides:
+      core:
+        ramp: glass
+        finish: matte
+        emissive: false
+- schema: pallab/object-state@1
+  object_id: lantern
+  state_id: lit
+  label: Lit
+  delta:
+    material_overrides:
+      core:
+        ramp: flame
+        finish: matte
+        emissive: true
+    overlay:
+      type: ember
+      at:
+      - 32
+      - 34
+- schema: pallab/object-state@1
+  object_id: lantern
+  state_id: extinguishing
+  label: Extinguishing
+  delta:
+    material_overrides:
+      core:
+        ramp: coal
+        finish: matte
+        emissive: false
+    overlay:
+      type: smoke
+      at:
+      - 32
+      - 30
+- schema: pallab/object-state@1
+  object_id: mug
+  state_id: empty
+  label: Empty
+  delta:
+    part_overrides:
+      body: &id005
+        material: clay
+        prims:
+        - cylinder:
+            a:
+            - 0
+            - 0.0
+            - 0
+            b:
+            - 0
+            - 0.14
+            - 0
+            r: 0.06
+        - cylinder:
+            a:
+            - 0
+            - 0.14
+            - 0
+            b:
+            - 0
+            - 0.15
+            - 0
+            r: 0.062
+        - cylinder:
+            a:
+            - 0
+            - 0.145
+            - 0
+            b:
+            - 0
+            - 0.146
+            - 0
+            r: 0.05
+      handle: &id006
+        material: clay
+        prims:
+        - extrude:
+            c:
+            - 0.06
+            - 0.1
+            - 0
+            depth: 0.02
+            profile:
+              polygon:
+              - - 0.0
+                - 0.0
+              - - 0.08
+                - 0.02
+              - - 0.08
+                - 0.1
+              - - 0.0
+                - 0.08
+            rot:
+            - 0
+            - 1.5708
+            - 0
+    remove_parts:
+    - liquid
+- schema: pallab/object-state@1
+  object_id: mug
+  state_id: half_full
+  label: Half Full
+  delta:
+    part_overrides:
+      body: *id005
+      handle: *id006
+    add_parts:
+      liquid:
+        material: water
+        prims:
+        - cylinder:
+            a:
+            - 0
+            - 0.0
+            - 0
+            b:
+            - 0
+            - 0.08
+            - 0
+            r: 0.048
+    contents:
+    - water
+- schema: pallab/object-state@1
+  object_id: mug
+  state_id: full
+  label: Full
+  delta:
+    part_overrides:
+      body: *id005
+      handle: *id006
+    add_parts:
+      liquid:
+        material: water
+        prims:
+        - cylinder:
+            a:
+            - 0
+            - 0.0
+            - 0
+            b:
+            - 0
+            - 0.145
+            - 0
+            r: 0.048
+    contents:
+    - water
+- schema: pallab/object-state@1
+  object_id: bucket
+  state_id: empty
+  label: Empty
+  delta:
+    part_overrides:
+      body: &id007
+        material: steel
+        prims:
+        - cylinder:
+            a:
+            - 0
+            - 0.0
+            - 0
+            b:
+            - 0
+            - 0.18
+            - 0
+            r: 0.1
+        - cylinder:
+            a:
+            - 0
+            - 0.18
+            - 0
+            b:
+            - 0
+            - 0.19
+            - 0
+            r: 0.102
+        - cylinder:
+            a:
+            - 0
+            - 0.185
+            - 0
+            b:
+            - 0
+            - 0.186
+            - 0
+            r: 0.088
+      handle: &id008
+        material: steel_dark
+        prims:
+        - extrude:
+            c:
+            - 0
+            - 0.2
+            - 0
+            depth: 0.01
+            profile:
+              polygon:
+              - - -0.1
+                - 0.0
+              - - 0.1
+                - 0.0
+              - - 0.0
+                - 0.1
+    remove_parts:
+    - water
+- schema: pallab/object-state@1
+  object_id: bucket
+  state_id: water_filled
+  label: Water Filled
+  delta:
+    part_overrides:
+      body: *id007
+      handle: *id008
+    add_parts:
+      water:
+        material: water
+        prims:
+        - cylinder:
+            a:
+            - 0
+            - 0.0
+            - 0
+            b:
+            - 0
+            - 0.17
+            - 0
+            r: 0.086
+    contents:
+    - water
+- schema: pallab/object-state@1
+  object_id: fish
+  state_id: raw
+  label: Raw
+  delta: {}
+- schema: pallab/object-state@1
+  object_id: fish
+  state_id: cooked
+  label: Cooked
+  delta:
+    material_overrides:
+      body:
+        ramp: bread
+        finish: matte
+      tail:
+        ramp: bread
+        finish: matte
+    overlay:
+      type: grill
+      at:
+      - 32
+      - 36
+- schema: pallab/object-state@1
+  object_id: fish
+  state_id: burnt
+  label: Burnt
+  delta:
+    material_overrides:
+      body:
+        ramp: coal
+        finish: matte
+      tail:
+        ramp: coal
+        finish: matte
+    overlay:
+      type: grill
+      at:
+      - 32
+      - 36
+- schema: pallab/object-state@1
+  object_id: meat
+  state_id: raw
+  label: Raw
+  delta: {}
+- schema: pallab/object-state@1
+  object_id: meat
+  state_id: cooked
+  label: Cooked
+  delta:
+    material_overrides:
+      body:
+        ramp: bread
+        finish: matte
+    overlay:
+      type: grill
+      at:
+      - 32
+      - 36
+- schema: pallab/object-state@1
+  object_id: meat
+  state_id: burnt
+  label: Burnt
+  delta:
+    material_overrides:
+      body:
+        ramp: coal
+        finish: matte
+    overlay:
+      type: grill
+      at:
+      - 32
+      - 36
+- schema: pallab/object-state@1
+  object_id: sword
+  state_id: intact
+  label: Intact
+  delta: {}
+- schema: pallab/object-state@1
+  object_id: sword
+  state_id: damaged
+  label: Damaged
+  delta:
+    material_overrides:
+      blade:
+        ramp: steel_dark
+        finish: metal
+    overlay:
+      type: crack
+      at:
+      - 32
+      - 30
+- schema: pallab/object-state@1
+  object_id: sword
+  state_id: broken
+  label: Broken
+  delta:
+    remove_parts:
+    - tip
+    add_parts:
+      broken_edge:
+        material: steel_dark
+        prims:
+        - box:
+            c:
+            - 0
+            - 0.97
+            - 0
+            half:
+            - 0.035
+            - 0.03
+            - 0.012
+    overlay:
+      type: crack
+      at:
+      - 32
+      - 34
+- schema: pallab/object-state@1
+  object_id: log
+  state_id: intact
+  label: Intact
+  delta: {}
+- schema: pallab/object-state@1
+  object_id: log
+  state_id: split
+  label: Split
+  delta:
+    remove_parts:
+    - body
+    - end
+    add_parts:
+      half_a:
+        material: wood
+        prims:
+        - cylinder:
+            a:
+            - -0.3
+            - 0.12
+            - 0
+            b:
+            - -0.02
+            - 0.14
+            - 0.03
+            r: 0.11
+      half_b:
+        material: wood_dark
+        prims:
+        - cylinder:
+            a:
+            - 0.02
+            - 0.12
+            - 0
+            b:
+            - 0.3
+            - 0.1
+            - -0.03
+            r: 0.1
+    overlay:
+      type: crack
+      at:
+      - 32
+      - 34
+- schema: pallab/object-state@1
+  object_id: log
+  state_id: firewood
+  label: Firewood
+  delta:
+    remove_parts:
+    - body
+    - end
+    add_parts:
+      stick_a:
+        material: wood
+        prims:
+        - cylinder:
+            a:
+            - -0.25
+            - 0.05
+            - 0.05
+            b:
+            - 0.22
+            - 0.08
+            - 0.02
+            r: 0.035
+      stick_b:
+        material: wood_dark
+        prims:
+        - cylinder:
+            a:
+            - -0.2
+            - 0.05
+            - -0.05
+            b:
+            - 0.25
+            - 0.06
+            - 0.04
+            r: 0.03
+      stick_c:
+        material: wood
+        prims:
+        - cylinder:
+            a:
+            - -0.15
+            - 0.1
+            - 0
+            b:
+            - 0.18
+            - 0.12
+            - 0
+            r: 0.028
+- schema: pallab/object-state@1
+  object_id: apple
+  state_id: whole
+  label: Whole
+  delta: {}
+- schema: pallab/object-state@1
+  object_id: apple
+  state_id: bitten
+  label: Bitten
+  delta:
+    material_overrides:
+      body:
+        ramp: red
+        finish: matte
+    add_parts:
+      bite:
+        material: bread
+        prims:
+        - sphere:
+            c:
+            - 0.07
+            - 0.13
+            - 0.06
+            r: 0.045
+- schema: pallab/object-state@1
+  object_id: apple
+  state_id: core
+  label: Core
+  delta:
+    remove_parts:
+    - body
+    - leaf
+    add_parts:
+      core:
+        material: bread
+        prims:
+        - ellipsoid:
+            c:
+            - 0
+            - 0.08
+            - 0
+            r:
+            - 0.055
+            - 0.1
+            - 0.055
+      stem:
+        material: wood_dark
+        prims:
+        - cylinder:
+            a:
+            - 0
+            - 0.14
+            - 0
+            b:
+            - 0
+            - 0.2
+            - 0
+            r: 0.008
+- schema: pallab/object-state@1
+  object_id: iron_ore
+  state_id: raw_ore
+  label: Raw Ore
+  delta: {}
+- schema: pallab/object-state@1
+  object_id: iron_ore
+  state_id: heated_ore
+  label: Heated Ore
+  delta:
+    material_overrides:
+      body:
+        ramp: orange
+        finish: matte
+        emissive: true
+      vein:
+        ramp: gold
+        finish: metal
+        emissive: true
+- schema: pallab/object-state@1
+  object_id: iron_ore
+  state_id: ingot
+  label: Ingot
+  delta:
+    remove_parts:
+    - body
+    - vein
+    add_parts:
+      ingot:
+        material: iron
+        prims:
+        - box:
+            c:
+            - 0
+            - 0.06
+            - 0
+            half:
+            - 0.14
+            - 0.05
+            - 0.07
+- schema: pallab/object-state@1
+  object_id: barrel
+  state_id: closed
+  label: Closed
+  delta: {}
+- schema: pallab/object-state@1
+  object_id: barrel
+  state_id: open
+  label: Open
+  delta:
+    remove_parts:
+    - body
+    - band
+    - band2
+    part_overrides:
+      staves: &id009
+        material: wood
+        prims:
+        - box:
+            c:
+            - 0.12
+            - 0.15
+            - 0
+            half:
+            - 0.02
+            - 0.15
+            - 0.12
+        - box:
+            c:
+            - -0.12
+            - 0.15
+            - 0
+            half:
+            - 0.02
+            - 0.15
+            - 0.12
+        - box:
+            c:
+            - 0
+            - 0.15
+            - 0.12
+            half:
+            - 0.12
+            - 0.15
+            - 0.02
+        - box:
+            c:
+            - 0
+            - 0.15
+            - -0.12
+            half:
+            - 0.12
+            - 0.15
+            - 0.02
+        - box:
+            c:
+            - 0
+            - 0.01
+            - 0
+            half:
+            - 0.12
+            - 0.01
+            - 0.12
+      inner: &id010
+        material: dark
+        prims:
+        - box:
+            c:
+            - 0
+            - 0.02
+            - 0
+            half:
+            - 0.1
+            - 0.01
+            - 0.1
+    add_parts:
+      staves: *id009
+      inner: *id010
+    contents:
+    - interior
+- schema: pallab/object-state@1
+  object_id: barrel
+  state_id: broken
+  label: Broken
+  delta:
+    remove_parts:
+    - body
+    - band
+    - band2
+    add_parts:
+      staves: *id009
+      inner: *id010
+      broken_stave:
+        material: wood_dark
+        prims:
+        - box:
+            c:
+            - 0.12
+            - 0.05
+            - 0.1
+            half:
+            - 0.02
+            - 0.05
+            - 0.06
+            rot:
+            - 0.4
+            - 0
+            - 0.3
+    overlay:
+      type: crack
+      at:
+      - 32
+      - 34
+- schema: pallab/object-state@1
+  object_id: sack
+  state_id: empty
+  label: Empty
+  delta: {}
+- schema: pallab/object-state@1
+  object_id: sack
+  state_id: partially_filled
+  label: Partially Filled
+  delta:
+    add_parts:
+      grain:
+        material: bread
+        prims:
+        - sphere:
+            c:
+            - 0
+            - 0.1
+            - 0
+            r: 0.06
+    contents:
+    - grain
+- schema: pallab/object-state@1
+  object_id: sack
+  state_id: full
+  label: Full
+  delta:
+    material_overrides:
+      body:
+        ramp: cloth
+        finish: matte
+    add_parts:
+      grain:
+        material: bread
+        prims:
+        - sphere:
+            c:
+            - -0.05
+            - 0.12
+            - 0.02
+            r: 0.07
+        - sphere:
+            c:
+            - 0.05
+            - 0.12
+            - -0.02
+            r: 0.07
+    contents:
+    - grain

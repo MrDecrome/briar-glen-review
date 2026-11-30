@@ -1,0 +1,25 @@
+schema: pallab/object-state@1
+object_id: sword
+state_id: broken
+label: Broken
+delta:
+  remove_parts:
+  - tip
+  add_parts:
+    broken_edge:
+      material: steel_dark
+      prims:
+      - box:
+          c:
+          - 0
+          - 0.97
+          - 0
+          half:
+          - 0.035
+          - 0.03
+          - 0.012
+  overlay:
+    type: crack
+    at:
+    - 32
+    - 34

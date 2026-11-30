@@ -1,0 +1,5 @@
+schema: pallab/object-state@1
+object_id: fish
+state_id: raw
+label: Raw
+delta: {}

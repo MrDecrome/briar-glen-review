@@ -1,0 +1,27 @@
+schema: pallab/object-state@1
+object_id: sack
+state_id: full
+label: Full
+delta:
+  material_overrides:
+    body:
+      ramp: cloth
+      finish: matte
+  add_parts:
+    grain:
+      material: bread
+      prims:
+      - sphere:
+          c:
+          - -0.05
+          - 0.12
+          - 0.02
+          r: 0.07
+      - sphere:
+          c:
+          - 0.05
+          - 0.12
+          - -0.02
+          r: 0.07
+  contents:
+  - grain

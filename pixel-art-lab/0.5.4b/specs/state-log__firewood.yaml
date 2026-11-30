@@ -1,0 +1,48 @@
+schema: pallab/object-state@1
+object_id: log
+state_id: firewood
+label: Firewood
+delta:
+  remove_parts:
+  - body
+  - end
+  add_parts:
+    stick_a:
+      material: wood
+      prims:
+      - cylinder:
+          a:
+          - -0.25
+          - 0.05
+          - 0.05
+          b:
+          - 0.22
+          - 0.08
+          - 0.02
+          r: 0.035
+    stick_b:
+      material: wood_dark
+      prims:
+      - cylinder:
+          a:
+          - -0.2
+          - 0.05
+          - -0.05
+          b:
+          - 0.25
+          - 0.06
+          - 0.04
+          r: 0.03
+    stick_c:
+      material: wood
+      prims:
+      - cylinder:
+          a:
+          - -0.15
+          - 0.1
+          - 0
+          b:
+          - 0.18
+          - 0.12
+          - 0
+          r: 0.028

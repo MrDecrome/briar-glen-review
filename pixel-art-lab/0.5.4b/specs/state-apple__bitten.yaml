@@ -1,0 +1,19 @@
+schema: pallab/object-state@1
+object_id: apple
+state_id: bitten
+label: Bitten
+delta:
+  material_overrides:
+    body:
+      ramp: red
+      finish: matte
+  add_parts:
+    bite:
+      material: bread
+      prims:
+      - sphere:
+          c:
+          - 0.07
+          - 0.13
+          - 0.06
+          r: 0.045

@@ -1,0 +1,591 @@
+{
+  "schema": "pixel-art-lab/object-states@1",
+  "experiment": "0.5.4b",
+  "base_experiment": "0.5.4a",
+  "objects": 12,
+  "states": 36,
+  "directions": [
+    "se",
+    "s",
+    "sw",
+    "w",
+    "nw",
+    "n",
+    "ne",
+    "e"
+  ],
+  "sprites": 288,
+  "gifs": [
+    "chest_opening",
+    "chest_closing",
+    "lantern_ignition",
+    "lantern_extinguishing",
+    "iron_heating"
+  ],
+  "items": [
+    {
+      "object_id": "chest",
+      "states": [
+        {
+          "state_id": "closed",
+          "label": "Closed",
+          "sprites": [
+            "Generated Assets/chest/closed/chest_closed_se.png",
+            "Generated Assets/chest/closed/chest_closed_s.png",
+            "Generated Assets/chest/closed/chest_closed_sw.png",
+            "Generated Assets/chest/closed/chest_closed_w.png",
+            "Generated Assets/chest/closed/chest_closed_nw.png",
+            "Generated Assets/chest/closed/chest_closed_n.png",
+            "Generated Assets/chest/closed/chest_closed_ne.png",
+            "Generated Assets/chest/closed/chest_closed_e.png"
+          ]
+        },
+        {
+          "state_id": "opening",
+          "label": "Opening",
+          "sprites": [
+            "Generated Assets/chest/opening/chest_opening_se.png",
+            "Generated Assets/chest/opening/chest_opening_s.png",
+            "Generated Assets/chest/opening/chest_opening_sw.png",
+            "Generated Assets/chest/opening/chest_opening_w.png",
+            "Generated Assets/chest/opening/chest_opening_nw.png",
+            "Generated Assets/chest/opening/chest_opening_n.png",
+            "Generated Assets/chest/opening/chest_opening_ne.png",
+            "Generated Assets/chest/opening/chest_opening_e.png"
+          ]
+        },
+        {
+          "state_id": "open",
+          "label": "Open",
+          "sprites": [
+            "Generated Assets/chest/open/chest_open_se.png",
+            "Generated Assets/chest/open/chest_open_s.png",
+            "Generated Assets/chest/open/chest_open_sw.png",
+            "Generated Assets/chest/open/chest_open_w.png",
+            "Generated Assets/chest/open/chest_open_nw.png",
+            "Generated Assets/chest/open/chest_open_n.png",
+            "Generated Assets/chest/open/chest_open_ne.png",
+            "Generated Assets/chest/open/chest_open_e.png"
+          ]
+        },
+        {
+          "state_id": "closing",
+          "label": "Closing",
+          "sprites": [
+            "Generated Assets/chest/closing/chest_closing_se.png",
+            "Generated Assets/chest/closing/chest_closing_s.png",
+            "Generated Assets/chest/closing/chest_closing_sw.png",
+            "Generated Assets/chest/closing/chest_closing_w.png",
+            "Generated Assets/chest/closing/chest_closing_nw.png",
+            "Generated Assets/chest/closing/chest_closing_n.png",
+            "Generated Assets/chest/closing/chest_closing_ne.png",
+            "Generated Assets/chest/closing/chest_closing_e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "object_id": "lantern",
+      "states": [
+        {
+          "state_id": "unlit",
+          "label": "Unlit",
+          "sprites": [
+            "Generated Assets/lantern/unlit/lantern_unlit_se.png",
+            "Generated Assets/lantern/unlit/lantern_unlit_s.png",
+            "Generated Assets/lantern/unlit/lantern_unlit_sw.png",
+            "Generated Assets/lantern/unlit/lantern_unlit_w.png",
+            "Generated Assets/lantern/unlit/lantern_unlit_nw.png",
+            "Generated Assets/lantern/unlit/lantern_unlit_n.png",
+            "Generated Assets/lantern/unlit/lantern_unlit_ne.png",
+            "Generated Assets/lantern/unlit/lantern_unlit_e.png"
+          ]
+        },
+        {
+          "state_id": "lit",
+          "label": "Lit",
+          "sprites": [
+            "Generated Assets/lantern/lit/lantern_lit_se.png",
+            "Generated Assets/lantern/lit/lantern_lit_s.png",
+            "Generated Assets/lantern/lit/lantern_lit_sw.png",
+            "Generated Assets/lantern/lit/lantern_lit_w.png",
+            "Generated Assets/lantern/lit/lantern_lit_nw.png",
+            "Generated Assets/lantern/lit/lantern_lit_n.png",
+            "Generated Assets/lantern/lit/lantern_lit_ne.png",
+            "Generated Assets/lantern/lit/lantern_lit_e.png"
+          ]
+        },
+        {
+          "state_id": "extinguishing",
+          "label": "Extinguishing",
+          "sprites": [
+            "Generated Assets/lantern/extinguishing/lantern_extinguishing_se.png",
+            "Generated Assets/lantern/extinguishing/lantern_extinguishing_s.png",
+            "Generated Assets/lantern/extinguishing/lantern_extinguishing_sw.png",
+            "Generated Assets/lantern/extinguishing/lantern_extinguishing_w.png",
+            "Generated Assets/lantern/extinguishing/lantern_extinguishing_nw.png",
+            "Generated Assets/lantern/extinguishing/lantern_extinguishing_n.png",
+            "Generated Assets/lantern/extinguishing/lantern_extinguishing_ne.png",
+            "Generated Assets/lantern/extinguishing/lantern_extinguishing_e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "object_id": "mug",
+      "states": [
+        {
+          "state_id": "empty",
+          "label": "Empty",
+          "sprites": [
+            "Generated Assets/mug/empty/mug_empty_se.png",
+            "Generated Assets/mug/empty/mug_empty_s.png",
+            "Generated Assets/mug/empty/mug_empty_sw.png",
+            "Generated Assets/mug/empty/mug_empty_w.png",
+            "Generated Assets/mug/empty/mug_empty_nw.png",
+            "Generated Assets/mug/empty/mug_empty_n.png",
+            "Generated Assets/mug/empty/mug_empty_ne.png",
+            "Generated Assets/mug/empty/mug_empty_e.png"
+          ]
+        },
+        {
+          "state_id": "half_full",
+          "label": "Half Full",
+          "sprites": [
+            "Generated Assets/mug/half_full/mug_half_full_se.png",
+            "Generated Assets/mug/half_full/mug_half_full_s.png",
+            "Generated Assets/mug/half_full/mug_half_full_sw.png",
+            "Generated Assets/mug/half_full/mug_half_full_w.png",
+            "Generated Assets/mug/half_full/mug_half_full_nw.png",
+            "Generated Assets/mug/half_full/mug_half_full_n.png",
+            "Generated Assets/mug/half_full/mug_half_full_ne.png",
+            "Generated Assets/mug/half_full/mug_half_full_e.png"
+          ]
+        },
+        {
+          "state_id": "full",
+          "label": "Full",
+          "sprites": [
+            "Generated Assets/mug/full/mug_full_se.png",
+            "Generated Assets/mug/full/mug_full_s.png",
+            "Generated Assets/mug/full/mug_full_sw.png",
+            "Generated Assets/mug/full/mug_full_w.png",
+            "Generated Assets/mug/full/mug_full_nw.png",
+            "Generated Assets/mug/full/mug_full_n.png",
+            "Generated Assets/mug/full/mug_full_ne.png",
+            "Generated Assets/mug/full/mug_full_e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "object_id": "bucket",
+      "states": [
+        {
+          "state_id": "empty",
+          "label": "Empty",
+          "sprites": [
+            "Generated Assets/bucket/empty/bucket_empty_se.png",
+            "Generated Assets/bucket/empty/bucket_empty_s.png",
+            "Generated Assets/bucket/empty/bucket_empty_sw.png",
+            "Generated Assets/bucket/empty/bucket_empty_w.png",
+            "Generated Assets/bucket/empty/bucket_empty_nw.png",
+            "Generated Assets/bucket/empty/bucket_empty_n.png",
+            "Generated Assets/bucket/empty/bucket_empty_ne.png",
+            "Generated Assets/bucket/empty/bucket_empty_e.png"
+          ]
+        },
+        {
+          "state_id": "water_filled",
+          "label": "Water Filled",
+          "sprites": [
+            "Generated Assets/bucket/water_filled/bucket_water_filled_se.png",
+            "Generated Assets/bucket/water_filled/bucket_water_filled_s.png",
+            "Generated Assets/bucket/water_filled/bucket_water_filled_sw.png",
+            "Generated Assets/bucket/water_filled/bucket_water_filled_w.png",
+            "Generated Assets/bucket/water_filled/bucket_water_filled_nw.png",
+            "Generated Assets/bucket/water_filled/bucket_water_filled_n.png",
+            "Generated Assets/bucket/water_filled/bucket_water_filled_ne.png",
+            "Generated Assets/bucket/water_filled/bucket_water_filled_e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "object_id": "fish",
+      "states": [
+        {
+          "state_id": "raw",
+          "label": "Raw",
+          "sprites": [
+            "Generated Assets/fish/raw/fish_raw_se.png",
+            "Generated Assets/fish/raw/fish_raw_s.png",
+            "Generated Assets/fish/raw/fish_raw_sw.png",
+            "Generated Assets/fish/raw/fish_raw_w.png",
+            "Generated Assets/fish/raw/fish_raw_nw.png",
+            "Generated Assets/fish/raw/fish_raw_n.png",
+            "Generated Assets/fish/raw/fish_raw_ne.png",
+            "Generated Assets/fish/raw/fish_raw_e.png"
+          ]
+        },
+        {
+          "state_id": "cooked",
+          "label": "Cooked",
+          "sprites": [
+            "Generated Assets/fish/cooked/fish_cooked_se.png",
+            "Generated Assets/fish/cooked/fish_cooked_s.png",
+            "Generated Assets/fish/cooked/fish_cooked_sw.png",
+            "Generated Assets/fish/cooked/fish_cooked_w.png",
+            "Generated Assets/fish/cooked/fish_cooked_nw.png",
+            "Generated Assets/fish/cooked/fish_cooked_n.png",
+            "Generated Assets/fish/cooked/fish_cooked_ne.png",
+            "Generated Assets/fish/cooked/fish_cooked_e.png"
+          ]
+        },
+        {
+          "state_id": "burnt",
+          "label": "Burnt",
+          "sprites": [
+            "Generated Assets/fish/burnt/fish_burnt_se.png",
+            "Generated Assets/fish/burnt/fish_burnt_s.png",
+            "Generated Assets/fish/burnt/fish_burnt_sw.png",
+            "Generated Assets/fish/burnt/fish_burnt_w.png",
+            "Generated Assets/fish/burnt/fish_burnt_nw.png",
+            "Generated Assets/fish/burnt/fish_burnt_n.png",
+            "Generated Assets/fish/burnt/fish_burnt_ne.png",
+            "Generated Assets/fish/burnt/fish_burnt_e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "object_id": "meat",
+      "states": [
+        {
+          "state_id": "raw",
+          "label": "Raw",
+          "sprites": [
+            "Generated Assets/meat/raw/meat_raw_se.png",
+            "Generated Assets/meat/raw/meat_raw_s.png",
+            "Generated Assets/meat/raw/meat_raw_sw.png",
+            "Generated Assets/meat/raw/meat_raw_w.png",
+            "Generated Assets/meat/raw/meat_raw_nw.png",
+            "Generated Assets/meat/raw/meat_raw_n.png",
+            "Generated Assets/meat/raw/meat_raw_ne.png",
+            "Generated Assets/meat/raw/meat_raw_e.png"
+          ]
+        },
+        {
+          "state_id": "cooked",
+          "label": "Cooked",
+          "sprites": [
+            "Generated Assets/meat/cooked/meat_cooked_se.png",
+            "Generated Assets/meat/cooked/meat_cooked_s.png",
+            "Generated Assets/meat/cooked/meat_cooked_sw.png",
+            "Generated Assets/meat/cooked/meat_cooked_w.png",
+            "Generated Assets/meat/cooked/meat_cooked_nw.png",
+            "Generated Assets/meat/cooked/meat_cooked_n.png",
+            "Generated Assets/meat/cooked/meat_cooked_ne.png",
+            "Generated Assets/meat/cooked/meat_cooked_e.png"
+          ]
+        },
+        {
+          "state_id": "burnt",
+          "label": "Burnt",
+          "sprites": [
+            "Generated Assets/meat/burnt/meat_burnt_se.png",
+            "Generated Assets/meat/burnt/meat_burnt_s.png",
+            "Generated Assets/meat/burnt/meat_burnt_sw.png",
+            "Generated Assets/meat/burnt/meat_burnt_w.png",
+            "Generated Assets/meat/burnt/meat_burnt_nw.png",
+            "Generated Assets/meat/burnt/meat_burnt_n.png",
+            "Generated Assets/meat/burnt/meat_burnt_ne.png",
+            "Generated Assets/meat/burnt/meat_burnt_e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "object_id": "sword",
+      "states": [
+        {
+          "state_id": "intact",
+          "label": "Intact",
+          "sprites": [
+            "Generated Assets/sword/intact/sword_intact_se.png",
+            "Generated Assets/sword/intact/sword_intact_s.png",
+            "Generated Assets/sword/intact/sword_intact_sw.png",
+            "Generated Assets/sword/intact/sword_intact_w.png",
+            "Generated Assets/sword/intact/sword_intact_nw.png",
+            "Generated Assets/sword/intact/sword_intact_n.png",
+            "Generated Assets/sword/intact/sword_intact_ne.png",
+            "Generated Assets/sword/intact/sword_intact_e.png"
+          ]
+        },
+        {
+          "state_id": "damaged",
+          "label": "Damaged",
+          "sprites": [
+            "Generated Assets/sword/damaged/sword_damaged_se.png",
+            "Generated Assets/sword/damaged/sword_damaged_s.png",
+            "Generated Assets/sword/damaged/sword_damaged_sw.png",
+            "Generated Assets/sword/damaged/sword_damaged_w.png",
+            "Generated Assets/sword/damaged/sword_damaged_nw.png",
+            "Generated Assets/sword/damaged/sword_damaged_n.png",
+            "Generated Assets/sword/damaged/sword_damaged_ne.png",
+            "Generated Assets/sword/damaged/sword_damaged_e.png"
+          ]
+        },
+        {
+          "state_id": "broken",
+          "label": "Broken",
+          "sprites": [
+            "Generated Assets/sword/broken/sword_broken_se.png",
+            "Generated Assets/sword/broken/sword_broken_s.png",
+            "Generated Assets/sword/broken/sword_broken_sw.png",
+            "Generated Assets/sword/broken/sword_broken_w.png",
+            "Generated Assets/sword/broken/sword_broken_nw.png",
+            "Generated Assets/sword/broken/sword_broken_n.png",
+            "Generated Assets/sword/broken/sword_broken_ne.png",
+            "Generated Assets/sword/broken/sword_broken_e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "object_id": "log",
+      "states": [
+        {
+          "state_id": "intact",
+          "label": "Intact",
+          "sprites": [
+            "Generated Assets/log/intact/log_intact_se.png",
+            "Generated Assets/log/intact/log_intact_s.png",
+            "Generated Assets/log/intact/log_intact_sw.png",
+            "Generated Assets/log/intact/log_intact_w.png",
+            "Generated Assets/log/intact/log_intact_nw.png",
+            "Generated Assets/log/intact/log_intact_n.png",
+            "Generated Assets/log/intact/log_intact_ne.png",
+            "Generated Assets/log/intact/log_intact_e.png"
+          ]
+        },
+        {
+          "state_id": "split",
+          "label": "Split",
+          "sprites": [
+            "Generated Assets/log/split/log_split_se.png",
+            "Generated Assets/log/split/log_split_s.png",
+            "Generated Assets/log/split/log_split_sw.png",
+            "Generated Assets/log/split/log_split_w.png",
+            "Generated Assets/log/split/log_split_nw.png",
+            "Generated Assets/log/split/log_split_n.png",
+            "Generated Assets/log/split/log_split_ne.png",
+            "Generated Assets/log/split/log_split_e.png"
+          ]
+        },
+        {
+          "state_id": "firewood",
+          "label": "Firewood",
+          "sprites": [
+            "Generated Assets/log/firewood/log_firewood_se.png",
+            "Generated Assets/log/firewood/log_firewood_s.png",
+            "Generated Assets/log/firewood/log_firewood_sw.png",
+            "Generated Assets/log/firewood/log_firewood_w.png",
+            "Generated Assets/log/firewood/log_firewood_nw.png",
+            "Generated Assets/log/firewood/log_firewood_n.png",
+            "Generated Assets/log/firewood/log_firewood_ne.png",
+            "Generated Assets/log/firewood/log_firewood_e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "object_id": "apple",
+      "states": [
+        {
+          "state_id": "whole",
+          "label": "Whole",
+          "sprites": [
+            "Generated Assets/apple/whole/apple_whole_se.png",
+            "Generated Assets/apple/whole/apple_whole_s.png",
+            "Generated Assets/apple/whole/apple_whole_sw.png",
+            "Generated Assets/apple/whole/apple_whole_w.png",
+            "Generated Assets/apple/whole/apple_whole_nw.png",
+            "Generated Assets/apple/whole/apple_whole_n.png",
+            "Generated Assets/apple/whole/apple_whole_ne.png",
+            "Generated Assets/apple/whole/apple_whole_e.png"
+          ]
+        },
+        {
+          "state_id": "bitten",
+          "label": "Bitten",
+          "sprites": [
+            "Generated Assets/apple/bitten/apple_bitten_se.png",
+            "Generated Assets/apple/bitten/apple_bitten_s.png",
+            "Generated Assets/apple/bitten/apple_bitten_sw.png",
+            "Generated Assets/apple/bitten/apple_bitten_w.png",
+            "Generated Assets/apple/bitten/apple_bitten_nw.png",
+            "Generated Assets/apple/bitten/apple_bitten_n.png",
+            "Generated Assets/apple/bitten/apple_bitten_ne.png",
+            "Generated Assets/apple/bitten/apple_bitten_e.png"
+          ]
+        },
+        {
+          "state_id": "core",
+          "label": "Core",
+          "sprites": [
+            "Generated Assets/apple/core/apple_core_se.png",
+            "Generated Assets/apple/core/apple_core_s.png",
+            "Generated Assets/apple/core/apple_core_sw.png",
+            "Generated Assets/apple/core/apple_core_w.png",
+            "Generated Assets/apple/core/apple_core_nw.png",
+            "Generated Assets/apple/core/apple_core_n.png",
+            "Generated Assets/apple/core/apple_core_ne.png",
+            "Generated Assets/apple/core/apple_core_e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "object_id": "iron_ore",
+      "states": [
+        {
+          "state_id": "raw_ore",
+          "label": "Raw Ore",
+          "sprites": [
+            "Generated Assets/iron_ore/raw_ore/iron_ore_raw_ore_se.png",
+            "Generated Assets/iron_ore/raw_ore/iron_ore_raw_ore_s.png",
+            "Generated Assets/iron_ore/raw_ore/iron_ore_raw_ore_sw.png",
+            "Generated Assets/iron_ore/raw_ore/iron_ore_raw_ore_w.png",
+            "Generated Assets/iron_ore/raw_ore/iron_ore_raw_ore_nw.png",
+            "Generated Assets/iron_ore/raw_ore/iron_ore_raw_ore_n.png",
+            "Generated Assets/iron_ore/raw_ore/iron_ore_raw_ore_ne.png",
+            "Generated Assets/iron_ore/raw_ore/iron_ore_raw_ore_e.png"
+          ]
+        },
+        {
+          "state_id": "heated_ore",
+          "label": "Heated Ore",
+          "sprites": [
+            "Generated Assets/iron_ore/heated_ore/iron_ore_heated_ore_se.png",
+            "Generated Assets/iron_ore/heated_ore/iron_ore_heated_ore_s.png",
+            "Generated Assets/iron_ore/heated_ore/iron_ore_heated_ore_sw.png",
+            "Generated Assets/iron_ore/heated_ore/iron_ore_heated_ore_w.png",
+            "Generated Assets/iron_ore/heated_ore/iron_ore_heated_ore_nw.png",
+            "Generated Assets/iron_ore/heated_ore/iron_ore_heated_ore_n.png",
+            "Generated Assets/iron_ore/heated_ore/iron_ore_heated_ore_ne.png",
+            "Generated Assets/iron_ore/heated_ore/iron_ore_heated_ore_e.png"
+          ]
+        },
+        {
+          "state_id": "ingot",
+          "label": "Ingot",
+          "sprites": [
+            "Generated Assets/iron_ore/ingot/iron_ore_ingot_se.png",
+            "Generated Assets/iron_ore/ingot/iron_ore_ingot_s.png",
+            "Generated Assets/iron_ore/ingot/iron_ore_ingot_sw.png",
+            "Generated Assets/iron_ore/ingot/iron_ore_ingot_w.png",
+            "Generated Assets/iron_ore/ingot/iron_ore_ingot_nw.png",
+            "Generated Assets/iron_ore/ingot/iron_ore_ingot_n.png",
+            "Generated Assets/iron_ore/ingot/iron_ore_ingot_ne.png",
+            "Generated Assets/iron_ore/ingot/iron_ore_ingot_e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "object_id": "barrel",
+      "states": [
+        {
+          "state_id": "closed",
+          "label": "Closed",
+          "sprites": [
+            "Generated Assets/barrel/closed/barrel_closed_se.png",
+            "Generated Assets/barrel/closed/barrel_closed_s.png",
+            "Generated Assets/barrel/closed/barrel_closed_sw.png",
+            "Generated Assets/barrel/closed/barrel_closed_w.png",
+            "Generated Assets/barrel/closed/barrel_closed_nw.png",
+            "Generated Assets/barrel/closed/barrel_closed_n.png",
+            "Generated Assets/barrel/closed/barrel_closed_ne.png",
+            "Generated Assets/barrel/closed/barrel_closed_e.png"
+          ]
+        },
+        {
+          "state_id": "open",
+          "label": "Open",
+          "sprites": [
+            "Generated Assets/barrel/open/barrel_open_se.png",
+            "Generated Assets/barrel/open/barrel_open_s.png",
+            "Generated Assets/barrel/open/barrel_open_sw.png",
+            "Generated Assets/barrel/open/barrel_open_w.png",
+            "Generated Assets/barrel/open/barrel_open_nw.png",
+            "Generated Assets/barrel/open/barrel_open_n.png",
+            "Generated Assets/barrel/open/barrel_open_ne.png",
+            "Generated Assets/barrel/open/barrel_open_e.png"
+          ]
+        },
+        {
+          "state_id": "broken",
+          "label": "Broken",
+          "sprites": [
+            "Generated Assets/barrel/broken/barrel_broken_se.png",
+            "Generated Assets/barrel/broken/barrel_broken_s.png",
+            "Generated Assets/barrel/broken/barrel_broken_sw.png",
+            "Generated Assets/barrel/broken/barrel_broken_w.png",
+            "Generated Assets/barrel/broken/barrel_broken_nw.png",
+            "Generated Assets/barrel/broken/barrel_broken_n.png",
+            "Generated Assets/barrel/broken/barrel_broken_ne.png",
+            "Generated Assets/barrel/broken/barrel_broken_e.png"
+          ]
+        }
+      ]
+    },
+    {
+      "object_id": "sack",
+      "states": [
+        {
+          "state_id": "empty",
+          "label": "Empty",
+          "sprites": [
+            "Generated Assets/sack/empty/sack_empty_se.png",
+            "Generated Assets/sack/empty/sack_empty_s.png",
+            "Generated Assets/sack/empty/sack_empty_sw.png",
+            "Generated Assets/sack/empty/sack_empty_w.png",
+            "Generated Assets/sack/empty/sack_empty_nw.png",
+            "Generated Assets/sack/empty/sack_empty_n.png",
+            "Generated Assets/sack/empty/sack_empty_ne.png",
+            "Generated Assets/sack/empty/sack_empty_e.png"
+          ]
+        },
+        {
+          "state_id": "partially_filled",
+          "label": "Partially Filled",
+          "sprites": [
+            "Generated Assets/sack/partially_filled/sack_partially_filled_se.png",
+            "Generated Assets/sack/partially_filled/sack_partially_filled_s.png",
+            "Generated Assets/sack/partially_filled/sack_partially_filled_sw.png",
+            "Generated Assets/sack/partially_filled/sack_partially_filled_w.png",
+            "Generated Assets/sack/partially_filled/sack_partially_filled_nw.png",
+            "Generated Assets/sack/partially_filled/sack_partially_filled_n.png",
+            "Generated Assets/sack/partially_filled/sack_partially_filled_ne.png",
+            "Generated Assets/sack/partially_filled/sack_partially_filled_e.png"
+          ]
+        },
+        {
+          "state_id": "full",
+          "label": "Full",
+          "sprites": [
+            "Generated Assets/sack/full/sack_full_se.png",
+            "Generated Assets/sack/full/sack_full_s.png",
+            "Generated Assets/sack/full/sack_full_sw.png",
+            "Generated Assets/sack/full/sack_full_w.png",
+            "Generated Assets/sack/full/sack_full_nw.png",
+            "Generated Assets/sack/full/sack_full_n.png",
+            "Generated Assets/sack/full/sack_full_ne.png",
+            "Generated Assets/sack/full/sack_full_e.png"
+          ]
+        }
+      ]
+    }
+  ]
+}

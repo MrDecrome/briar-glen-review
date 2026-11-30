@@ -1,0 +1,23 @@
+{
+  "visible_objects": [],
+  "anatomical_defects": [],
+  "floating_or_disconnected_geometry": [],
+  "incorrect_equipment_placement": [],
+  "duplicate_objects": [],
+  "clipping": [],
+  "incorrect_orientation": [],
+  "differences_from_reference": [],
+  "recommended_corrections": [],
+  "uncertainty": [
+    "The image contains only a single pixelated object centered on a gray background. There are no hands or other objects visible to evaluate. Therefore, no defects or corrections can be assessed."
+  ],
+  "_raw": "{\n  \"visible_objects\": [],\n  \"anatomical_defects\": [],\n  \"floating_or_disconnected_geometry\": [],\n  \"incorrect_equipment_placement\": [],\n  \"duplicate_objects\": [],\n  \"clipping\": [],\n  \"incorrect_orientation\": [],\n  \"differences_from_reference\": [],\n  \"recommended_corrections\": [],\n  \"uncertainty\": []\n}",
+  "_description": "A small, pixelated, dark gray object with a brown top sits centered on a plain gray background, holding nothing.",
+  "_raw_pass2": "{\n  \"visible_objects\": [],\n  \"anatomical_defects\": [],\n  \"floating_or_disconnected_geometry\": [],\n  \"incorrect_equipment_placement\": [],\n  \"duplicate_objects\": [],\n  \"clipping\": [],\n  \"incorrect_orientation\": [],\n  \"recommended_corrections\": [],\n  \"uncertainty\": \"The image contains only a single pixelated object centered on a gray background. There are no hands or other objects visible to evaluate. Therefore, no defects or corrections can be assessed.\"\n}",
+  "_meta": {
+    "model": "qwen3-vl:8b-instruct",
+    "image": "/Users/mac/Desktop/Pixel Art Lab/Universal Object States 0.5.4b/Generated Assets/sack/full/sack_full_s.png",
+    "reference": null,
+    "raw_chars": 303
+  }
+}

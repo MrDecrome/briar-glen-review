@@ -1,0 +1,27 @@
+{
+  "visible_objects": [
+    "pixelated brown rectangular object",
+    "lighter band",
+    "small yellow detail"
+  ],
+  "anatomical_defects": [],
+  "floating_or_disconnected_geometry": [],
+  "incorrect_equipment_placement": [],
+  "duplicate_objects": [],
+  "clipping": [],
+  "incorrect_orientation": [],
+  "differences_from_reference": [],
+  "recommended_corrections": [],
+  "uncertainty": [
+    "The image shows a pixelated object that appears to be a book or a container, but there is no visible hand or body to hold it. Therefore, no objects are being held, and no defects related to holding or placement can be assessed."
+  ],
+  "_raw": "{\n  \"visible_objects\": [\"pixelated brown rectangular object\", \"lighter band\", \"small yellow detail\"],\n  \"anatomical_defects\": [],\n  \"floating_or_disconnected_geometry\": [],\n  \"incorrect_equipment_placement\": [],\n  \"duplicate_objects\": [],\n  \"clipping\": [],\n  \"incorrect_orientation\": [],\n  \"differences_from_reference\": [],\n  \"recommended_corrections\": [],\n  \"uncertainty\": []\n}",
+  "_description": "A pixelated, brown, rectangular object with a lighter band and a small yellow detail, resembling a book or a container, is centered against a gray background with no hands or other items visible.",
+  "_raw_pass2": "{\n  \"visible_objects\": [],\n  \"anatomical_defects\": [],\n  \"floating_or_disconnected_geometry\": [],\n  \"incorrect_equipment_placement\": [],\n  \"duplicate_objects\": [],\n  \"clipping\": [],\n  \"incorrect_orientation\": [],\n  \"recommended_corrections\": [],\n  \"uncertainty\": \"The image shows a pixelated object that appears to be a book or a container, but there is no visible hand or body to hold it. Therefore, no objects are being held, and no defects related to holding or placement can be assessed.\"\n}",
+  "_meta": {
+    "model": "qwen3-vl:8b-instruct",
+    "image": "/Users/mac/Desktop/Pixel Art Lab/Universal Object States 0.5.4b/Generated Assets/chest/open/chest_open_s.png",
+    "reference": null,
+    "raw_chars": 378
+  }
+}

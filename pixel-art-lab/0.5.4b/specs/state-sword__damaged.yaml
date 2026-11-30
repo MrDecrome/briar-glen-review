@@ -1,0 +1,14 @@
+schema: pallab/object-state@1
+object_id: sword
+state_id: damaged
+label: Damaged
+delta:
+  material_overrides:
+    blade:
+      ramp: steel_dark
+      finish: metal
+  overlay:
+    type: crack
+    at:
+    - 32
+    - 30

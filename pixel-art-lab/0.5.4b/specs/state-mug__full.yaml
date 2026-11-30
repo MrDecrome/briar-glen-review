@@ -1,0 +1,78 @@
+schema: pallab/object-state@1
+object_id: mug
+state_id: full
+label: Full
+delta:
+  part_overrides:
+    body:
+      material: clay
+      prims:
+      - cylinder:
+          a:
+          - 0
+          - 0.0
+          - 0
+          b:
+          - 0
+          - 0.14
+          - 0
+          r: 0.06
+      - cylinder:
+          a:
+          - 0
+          - 0.14
+          - 0
+          b:
+          - 0
+          - 0.15
+          - 0
+          r: 0.062
+      - cylinder:
+          a:
+          - 0
+          - 0.145
+          - 0
+          b:
+          - 0
+          - 0.146
+          - 0
+          r: 0.05
+    handle:
+      material: clay
+      prims:
+      - extrude:
+          c:
+          - 0.06
+          - 0.1
+          - 0
+          depth: 0.02
+          profile:
+            polygon:
+            - - 0.0
+              - 0.0
+            - - 0.08
+              - 0.02
+            - - 0.08
+              - 0.1
+            - - 0.0
+              - 0.08
+          rot:
+          - 0
+          - 1.5708
+          - 0
+  add_parts:
+    liquid:
+      material: water
+      prims:
+      - cylinder:
+          a:
+          - 0
+          - 0.0
+          - 0
+          b:
+          - 0
+          - 0.145
+          - 0
+          r: 0.048
+  contents:
+  - water

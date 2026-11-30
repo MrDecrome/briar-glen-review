@@ -1,0 +1,5 @@
+schema: pallab/object-state@1
+object_id: iron_ore
+state_id: raw_ore
+label: Raw Ore
+delta: {}

@@ -1,0 +1,17 @@
+schema: pallab/object-state@1
+object_id: sack
+state_id: partially_filled
+label: Partially Filled
+delta:
+  add_parts:
+    grain:
+      material: bread
+      prims:
+      - sphere:
+          c:
+          - 0
+          - 0.1
+          - 0
+          r: 0.06
+  contents:
+  - grain

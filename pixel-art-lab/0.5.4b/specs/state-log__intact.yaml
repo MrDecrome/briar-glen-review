@@ -1,0 +1,5 @@
+schema: pallab/object-state@1
+object_id: log
+state_id: intact
+label: Intact
+delta: {}

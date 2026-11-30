@@ -1,0 +1,14 @@
+schema: pallab/object-state@1
+object_id: iron_ore
+state_id: heated_ore
+label: Heated Ore
+delta:
+  material_overrides:
+    body:
+      ramp: orange
+      finish: matte
+      emissive: true
+    vein:
+      ramp: gold
+      finish: metal
+      emissive: true

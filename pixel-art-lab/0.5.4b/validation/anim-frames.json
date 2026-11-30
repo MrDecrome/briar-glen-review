@@ -1,0 +1,31 @@
+{
+  "chest_open": [
+    "/Users/mac/Desktop/Pixel Art Lab/Universal Object States 0.5.4b/Generated Assets/_anim/chest_open_0/chest_open_0_se.png",
+    "/Users/mac/Desktop/Pixel Art Lab/Universal Object States 0.5.4b/Generated Assets/_anim/chest_open_1/chest_open_1_se.png",
+    "/Users/mac/Desktop/Pixel Art Lab/Universal Object States 0.5.4b/Generated Assets/_anim/chest_open_2/chest_open_2_se.png",
+    "/Users/mac/Desktop/Pixel Art Lab/Universal Object States 0.5.4b/Generated Assets/_anim/chest_open_3/chest_open_3_se.png",
+    "/Users/mac/Desktop/Pixel Art Lab/Universal Object States 0.5.4b/Generated Assets/_anim/chest_open_4/chest_open_4_se.png"
+  ],
+  "chest_close": [
+    "/Users/mac/Desktop/Pixel Art Lab/Universal Object States 0.5.4b/Generated Assets/_anim/chest_close_0/chest_close_0_se.png",
+    "/Users/mac/Desktop/Pixel Art Lab/Universal Object States 0.5.4b/Generated Assets/_anim/chest_close_1/chest_close_1_se.png",
+    "/Users/mac/Desktop/Pixel Art Lab/Universal Object States 0.5.4b/Generated Assets/_anim/chest_close_2/chest_close_2_se.png",
+    "/Users/mac/Desktop/Pixel Art Lab/Universal Object States 0.5.4b/Generated Assets/_anim/chest_close_3/chest_close_3_se.png",
+    "/Users/mac/Desktop/Pixel Art Lab/Universal Object States 0.5.4b/Generated Assets/_anim/chest_close_4/chest_close_4_se.png"
+  ],
+  "iron_heat": [
+    "/Users/mac/Desktop/Pixel Art Lab/Universal Object States 0.5.4b/Generated Assets/_anim/iron_raw/iron_raw_se.png",
+    "/Users/mac/Desktop/Pixel Art Lab/Universal Object States 0.5.4b/Generated Assets/_anim/iron_warm/iron_warm_se.png",
+    "/Users/mac/Desktop/Pixel Art Lab/Universal Object States 0.5.4b/Generated Assets/_anim/iron_hot/iron_hot_se.png",
+    "/Users/mac/Desktop/Pixel Art Lab/Universal Object States 0.5.4b/Generated Assets/_anim/iron_ingot/iron_ingot_se.png"
+  ],
+  "chest_open_target": [
+    "/Users/mac/Desktop/Pixel Art Lab/Universal Object States 0.5.4b/Generated Assets/_anim/chest_open_target/chest_open_target_se.png"
+  ],
+  "chest_close_target": [
+    "/Users/mac/Desktop/Pixel Art Lab/Universal Object States 0.5.4b/Generated Assets/_anim/chest_close_target/chest_close_target_se.png"
+  ],
+  "iron_heat_target": [
+    "/Users/mac/Desktop/Pixel Art Lab/Universal Object States 0.5.4b/Generated Assets/_anim/iron_heat_target/iron_heat_target_se.png"
+  ]
+}
