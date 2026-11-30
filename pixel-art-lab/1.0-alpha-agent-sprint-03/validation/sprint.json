@@ -1,0 +1,39 @@
+{
+  "sprint": "agent-sprint-03",
+  "date": "2026-11-30",
+  "integrated": [
+    "CR-020",
+    "CR-032",
+    "CR-034"
+  ],
+  "in_progress": [
+    "CR-016",
+    "CR-019",
+    "CR-021",
+    "CR-029",
+    "CR-033"
+  ],
+  "manual": [
+    "CR-001"
+  ],
+  "providers_local": [
+    "opencode",
+    "cline",
+    "copilot",
+    "aider",
+    "goose",
+    "qwen"
+  ],
+  "providers_auth_required": [
+    "antigravity",
+    "openrouter",
+    "githubmodels",
+    "groq",
+    "cerebras",
+    "nvidia",
+    "gemini",
+    "huggingface"
+  ],
+  "main_tests": "9/9 pass",
+  "spend": 0
+}

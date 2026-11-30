@@ -1,0 +1,4 @@
+Pixel Art Lab multi-agent sprint 03.
+Read docs/SPRINT_03.md for the provider matrix and exact manual auth.
+CR-020, CR-032 and CR-034 are integrated; main tests pass 9/9.
+No paid fallback is configured.
