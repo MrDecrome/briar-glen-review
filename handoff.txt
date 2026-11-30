@@ -1,53 +1,45 @@
-BRIAR GLEN • PROTOTYPE 0.2
+BRIAR GLEN • PROTOTYPE 0.2.1 • VILLAGE ART REBUILD
 
-Play the village square, follow the east trail into Alderwood, and try a
-wolf encounter. Prototype 0.1 remains an independent working project.
+Open project.godot in Godot 4.3 and run the project. Start in the village
+square. The east road still leads to Alderwood. Prototype 0.2 is separate.
 
-CONTROLS
-WASD or arrows move. Shift runs. J or left-click attacks. K or right-click
-holds the shield. Space rolls. Z zooms. Escape opens the menu. Press attack
-again near the end of each cut to chain three hits. Use the respawn prompt
-to return to the village after death.
+What changed
+- Four new native-scale SpriteKiln buildings: Crosskeys inn, Reedforge,
+  Reedcloth merchant, and Alder cottage. Distinct roof profiles, dark framing,
+  stone courses, inset openings, and warm glass features replace the previous
+  six building sprites. The cottage has a low pantry annex.
+- Ten rebuilt prop families share the building materials: ring well, rails,
+  produce stall, yard supplies, hewn bench, hooded lamp, border flowers,
+  road marker, split firewood, and smith rack. The approved anvil and the
+  blacksmith's work loop remain in the forge.
+- A worn west approach leads to the square and the inn frontage. The forge
+  uses an open bay and the animated fire now sits inside the hearth. The
+  market and residential plots branch away from the gate road. The village
+  uses hand-placed footprints and a mix of compacted earth and inset stones.
+- The village camera stays within the map at the garden edge. Alderwood art,
+  map layout, wolf and warden assets, and combat rules are preserved.
 
-COMBAT
-The approved warden now has 240 combat frames across 56 directional clips
-for three cuts, guard, dodge, damage and death. SpriteKiln's authored frames
-drive sword impacts. The wolves use the original growl, bite, lunge, damage,
-stagger and death animations. They watch, pursue, circle, take turns
-committing to an attack, and return to their territory. A directional reach
-query with collision occlusion resolves melee. Guard costs stamina and
-reduces frontal damage. Dodge immunity covers only part of the roll.
-Health, stamina, enemy health, hitstop and small impact pixels provide
-feedback. Combat tuning is editable in scripts/combat_rules.gd and
-combat_rules.tres.
+Visual review
+I inspected the prior buildings at 1× and captured the new village in Godot
+beside the existing woodland benchmark. Three passes addressed architecture
+and layout, broken roof courses and the cottage annex, then the blocked market
+lane and village camera edge. The forge remains an exterior scene. Artists
+can still revisit roof-material variation and fine joinery after human review.
 
-VILLAGE
-The previous village used five yaw-zero architecture exports from the
-0.4.4c Reusable Assets folder. Those sprites differ from the angled
-Architectural Rebuild. See ARCHITECTURE.md for the source audit. The square
-now uses a slate inn derived from the rebuild, the angled forge and merchant,
-and three cottages with different rooflines. Fenced garden beds, a well,
-a market table and the blacksmith's work animation give the spaces a purpose.
-The routes, footprints and placement coordinates were authored for this map.
-Alderwood, its ground, the two wolf libraries, original warden locomotion,
-movement speeds, camera and zoom were preserved.
+Validation
+20 village checks in graphical Godot, including six saved gameplay views
+and a continuous west-to-east route that visits the market and enters
+Alderwood. The graphical world test passed 57 checks. The combat regression
+passed 16 checks and the headless world test passed 52. The native gameplay
+walkthrough runs for 25.8 seconds and ends just inside Alderwood.
 
-VERIFICATION
-Godot 4.3 ran the world test in a headless and graphical process. The
-graphical run passes 57 checks, including actual movement in all eight
-directions, directional animation, collision, both map crossings, camera,
-zoom and woodland animation. The combat run passes 16 checks for attack
-timing, buffering, telegraphs, spacing, stamina, immunity, death and respawn.
-SpriteKiln QA reports zero errors and zero warnings on combat frames.
-A 180-frame graphical sample in Alderwood at a 60 fps cap measured a
-16.66 ms median and 17.16 ms p95. This is frame pacing on the test Mac.
-Screenshots, before-and-after village comparison, MP4s and logs are included.
+Editable sources
+tools/settlement/models.py and props.py define the geometry. render_set.py
+bakes through SpriteKiln and reconstructs surface positions for PXL roof,
+stone and plaster accents. tools/settlement/baked contains the resolved YAML,
+unpainted geometry and PXL recipes. ground.py rebuilds only village ground
+from maps/village.json, local terrain atlases and the approved path functions.
 
-The forge and merchant are exterior landmarks. The blacksmith visibly works.
-Trading, interiors and combat audio are outside this prototype.
-
-MACOS BUILD
-The Godot 4.3 release export is an ad-hoc signed universal macOS app.
-Extract the build ZIP and open Briar Glen.app. The exported app passed
-52 headless world checks, 16 combat checks, and 57 graphical world checks.
-The app is a local playtest build and has not been notarized.
+Existing controls
+WASD or arrows move; Shift runs; J or left-click attacks; K or right-click
+guards; Space rolls; Z zooms; Escape opens the menu.

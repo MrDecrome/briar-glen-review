@@ -1,6 +1,29 @@
-Briar Glen — Prototype 0.2
+Briar Glen - Prototype 0.2.1
 
-Graphical world checks
+Village graphical route and captures
+
+PASS Graphical capture Village
+PASS Graphical capture Village Forge
+PASS Graphical capture Village Market
+PASS Graphical capture Village Entrance
+PASS Graphical capture Village Gardens
+PASS Graphical capture Village Forest Edge
+PASS Western entrance to lane
+PASS Lane to inn frontage
+PASS Inn frontage to gathering square
+PASS Square to forge apron
+PASS Forge courtyard
+PASS Fork to market lane
+PASS Market approach
+PASS Market frontage
+PASS Market return
+PASS Village east road
+PASS Oak-lined trail
+PASS Forest approach
+PASS Forest gate via the main road
+PASS Walkthrough enters Alderwood
+
+Graphical world regression
 
 PASS  Title and paused player on launch
 PASS  Start and quit menu actions
@@ -60,7 +83,7 @@ PASS  Rendered Woodland
 PASS  Live gate crossing to village
 PASS  Return spawn clears the entrance trigger
 
-Combat checks
+Combat regression
 
 PASS A wolf detects the player and alerts
 PASS The wolf pursues under live physics
@@ -79,11 +102,22 @@ PASS Outside dodge window, hit causes damage and knockback
 PASS Death animation leads to respawn interface
 PASS Respawn restores vitals and village checkpoint
 
-Frame pacing
+Walkthrough recording
 
-Graphical frame pacing, Alderwood encounter, 60 fps cap, 180 samples
-Median 16.66 ms | p95 17.16 ms | max 17.82 ms
+PASS Western entrance to lane
+PASS Lane to inn frontage
+PASS Inn frontage to gathering square
+PASS Square to forge apron
+PASS Forge courtyard
+PASS Fork to market lane
+PASS Market approach
+PASS Market frontage
+PASS Market return
+PASS Village east road
+PASS Oak-lined trail
+PASS Forest approach
+PASS Forest gate via the main road
+PASS Walkthrough enters Alderwood
+775 frames at 30 FPS (movie length: 00:00:25), recorded in 00:00:11 (227% of real-time speed).
 
-Exported macOS app
-
-PASS 52 headless world checks, 16 combat checks, and 57 graphical world checks
+Alderwood layout and ground, original warden atlas, both wolf libraries and combat scripts match 0.2 byte for byte.
