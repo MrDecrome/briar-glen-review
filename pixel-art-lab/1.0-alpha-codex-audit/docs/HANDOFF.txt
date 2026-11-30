@@ -1,0 +1,4 @@
+Pixel Art Lab 1.0 Alpha — Codex audit handoff.
+Read docs/CODEX_START_HERE.md first.
+Status: feature-frozen, not production-ready.
+No artistic corrections attempted.

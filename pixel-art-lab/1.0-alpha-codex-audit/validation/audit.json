@@ -1,0 +1,14 @@
+{
+  "audit": "1.0-alpha-codex",
+  "date": "2026-11-30",
+  "specs": 200,
+  "sprites": 1600,
+  "unique_geometry": 25,
+  "animation_intents": 136,
+  "animation_templates": 11,
+  "alias_to_idle_or_walk": 113,
+  "pal_types": 12,
+  "pal_rendered": 5,
+  "repair_items": 34,
+  "status": "handoff"
+}
