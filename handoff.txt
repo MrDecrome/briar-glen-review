@@ -1,53 +1,47 @@
-BRIAR GLEN • RPG PROTOTYPE 0.1
+BRIAR GLEN • PROTOTYPE 0.2
 
-Open project.godot in Godot 4.3 and press F5. See README.md for command-line
-launch, controls and map editing. All runtime textures and SpriteFrames are
-local. The wider Pixel Art Lab and prior RPG projects were left untouched.
+Play the village square, follow the east trail into Alderwood, and try a
+wolf encounter. Prototype 0.1 remains an independent working project.
 
-PLAYABLE
-  Start, resume and quit through the title menu. Explore a hand-authored
-  village square and an adjoining woodland. Follow the eastern village road
-  to Alderwood and return through its west trail. The eight-direction knight
-  has idle, walk and run animation, physical movement, depth sorting and a
-  smoothing camera with two native integer zoom levels. Two wolves roam
-  limited territories around the pond, with directional walks and pauses.
-  The village torches use the existing animated effect and warm point lights.
-  The pond uses 16 approved current frames and its own collision shoreline.
+CONTROLS
+WASD or arrows move. Shift runs. J or left-click attacks. K or right-click
+holds the shield. Space rolls. Z zooms. Escape opens the menu. Press attack
+again near the end of each cut to chain three hits. Use the respawn prompt
+to return to the village after death.
 
-ASSETS
-  Knight and wolf exports came from Experiments 0.2–0.3 and 0.5.1a. The
-  upstream 0.5.1a Godot verification passed for all 480 directional
-  animations. The two local coats each retain their complete 120-animation
-  SpriteFrames libraries and metadata. No missing upstream wolf resource was
-  found. The game uses walk, idle and alert idle. Other clips remain available.
-  Architecture came from 0.4.4c, props and foliage from 0.4.2, grass and
-  routes from 0.4.3a/b, pond and current frames from 0.4.3c, and torch art
-  and effects from 0.4. The project follows 0.4.6 for native rendering,
-  ground anchors, collision and Y sorting.
+COMBAT
+The approved warden now has 240 combat frames across 56 directional clips
+for three cuts, guard, dodge, damage and death. SpriteKiln's authored frames
+drive sword impacts. The wolves use the original growl, bite, lunge, damage,
+stagger and death animations. They watch, pursue, circle, take turns
+committing to an attack, and return to their territory. A directional reach
+query with collision occlusion resolves melee. Guard costs stamina and
+reduces frontal damage. Dodge immunity covers only part of the roll.
+Health, stamina, enemy health, hitstop and small impact pixels provide
+feedback. Combat tuning is editable in scripts/combat_rules.gd and
+combat_rules.tres.
 
-VALIDATION
-  Godot 4.3 ran with and without a graphical renderer. The runtime check
-  drives movement actions through live physics and exercises both map
-  crossings, player animation changes, wolf movement and playback, façade
-  and bank collisions, the camera and zoom. Graphical captures were inspected
-  for scale, texture filtering, terrain joins, presentation and depth.
-  A fresh extraction passed the runtime check with its own local assets.
-  Test logs and screenshots are included. Visual revisions moved a tree
-  out of the pond, restored roof framing, trimmed torches to the live
-  flame portion of the existing atlas and capped paths that lead to edges.
+VILLAGE
+The previous village used five yaw-zero architecture exports from the
+0.4.4c Reusable Assets folder. Those sprites differ from the angled
+Architectural Rebuild. See ARCHITECTURE.md for the source audit. The square
+now uses a slate inn derived from the rebuild, the angled forge and merchant,
+and three cottages with different rooflines. Fenced garden beds, a well,
+a market table and the blacksmith's work animation give the spaces a purpose.
+The routes, footprints and placement coordinates were authored for this map.
+Alderwood, its ground, the two wolf libraries, original warden locomotion,
+movement speeds, camera and zoom were preserved.
 
-SCOPE AND LIMITS
-  This prototype has exterior areas only. Wolves use a simple leash and
-  choose another point when blocked. No suitable local village or woodland
-  audio was found, so this build is silent. Collision uses editable
-  ground-plane footprints. No combat, inventory, quests or progression.
+VERIFICATION
+Godot 4.3 ran the world test in a headless and graphical process. The
+graphical run passes 57 checks, including actual movement in all eight
+directions, directional animation, collision, both map crossings, camera,
+zoom and woodland animation. The combat run passes 15 checks for attack
+timing, buffering, telegraphs, spacing, stamina, immunity, death and respawn.
+SpriteKiln QA reports zero errors and zero warnings on combat frames.
+A 180-frame graphical sample in Alderwood at a 60 fps cap measured a
+16.66 ms median and 17.16 ms p95. This is frame pacing on the test Mac.
+Screenshots, before-and-after village comparison, MP4s and logs are included.
 
-PLAYTEST REVISION
-  Walk pace fell from 62 to 36 native px/s on the horizontal axis and run
-  pace fell from 109 to 66. Animation playback follows the new movement pace.
-  The new road warden has a closed helm, weathered metal and moss cloak.
-  SpriteKiln generated 176 frames across 24 directional animations. The
-  editable spec and palette are in tools/warden. The original knight is
-  retained separately. The oak templates used a directional trunk sweep and
-  similar camera headings. Five prototype-local oaks have subtler trunk
-  sweeps and varied viewpoints. The original bent oak provides contrast.
+The forge and merchant are exterior landmarks. The blacksmith visibly works.
+Trading, interiors and combat audio are outside this prototype.
