@@ -45,3 +45,9 @@ Screenshots, before-and-after village comparison, MP4s and logs are included.
 
 The forge and merchant are exterior landmarks. The blacksmith visibly works.
 Trading, interiors and combat audio are outside this prototype.
+
+MACOS BUILD
+The Godot 4.3 release export is an ad-hoc signed universal macOS app.
+Extract the build ZIP and open Briar Glen.app. The exported app passed
+52 headless world checks, 16 combat checks, and 57 graphical world checks.
+The app is a local playtest build and has not been notarized.

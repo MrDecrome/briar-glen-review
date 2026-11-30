@@ -83,3 +83,7 @@ Frame pacing
 
 Graphical frame pacing, Alderwood encounter, 60 fps cap, 180 samples
 Median 16.66 ms | p95 17.16 ms | max 17.82 ms
+
+Exported macOS app
+
+PASS 52 headless world checks, 16 combat checks, and 57 graphical world checks
