@@ -1,0 +1,4 @@
+Pixel Art Lab multi-agent sprint 02.
+Read docs/SPRINT_02.md for provider status and assignments.
+CR-020 and CR-032 are integrated; main tests pass 9/9.
+No paid fallback is configured.

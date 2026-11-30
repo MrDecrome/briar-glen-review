@@ -1,0 +1,6 @@
+Task CR-005 (BLOCKER): Four incompatible asset schemas (`pallab/asset@1`, `object@2`, `environment-asset@1`, `humanoid@1`)
+Area: schema
+Files: ["pallab/pal.py", "pallab/world_assets.py"]
+
+Work only in the assigned git worktree. Preserve approved assets. Run technical validation. Do not claim production readiness. Record changes, tests and errors in the shared queue.
+Assigned agent: manual

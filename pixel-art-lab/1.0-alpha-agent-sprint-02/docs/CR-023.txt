@@ -1,0 +1,6 @@
+Task CR-023 (MEDIUM): All quadrupeds share one body; birds/arthropods/aquatic/reptiles/fantasy are one template/family
+Area: creatures
+Files: ["foundation/generators.py", "foundation/specs"]
+
+Work only in the assigned git worktree. Preserve approved assets. Run technical validation. Do not claim production readiness. Record changes, tests and errors in the shared queue.
+Assigned agent: manual
