@@ -1,0 +1,35 @@
+{
+  "visible_objects": [
+    "tree",
+    "character",
+    "axe",
+    {
+      "object": "axe",
+      "hand": "right",
+      "description": "A pixelated axe with a wooden handle and metal head, held in the character's right hand."
+    },
+    {
+      "object": "white object",
+      "hand": "left",
+      "description": "A small, white, pixelated object held in the character's left hand, possibly a tool or item."
+    }
+  ],
+  "anatomical_defects": [],
+  "floating_or_disconnected_geometry": [],
+  "incorrect_equipment_placement": [],
+  "duplicate_objects": [],
+  "clipping": [],
+  "incorrect_orientation": [],
+  "differences_from_reference": [],
+  "recommended_corrections": [],
+  "uncertainty": [],
+  "_raw": "{\n  \"visible_objects\": [\"tree\", \"character\", \"axe\"],\n  \"anatomical_defects\": [],\n  \"floating_or_disconnected_geometry\": [],\n  \"incorrect_equipment_placement\": [],\n  \"duplicate_objects\": [],\n  \"clipping\": [],\n  \"incorrect_orientation\": [],\n  \"differences_from_reference\": [],\n  \"recommended_corrections\": [],\n  \"uncertainty\": []\n}",
+  "_description": "A pixel-art character with a backpack and a small axe is crouching at the base of a stylized green tree against a dark background.",
+  "_raw_pass2": "{\n  \"visible_objects\": [\n    {\n      \"object\": \"axe\",\n      \"hand\": \"right\",\n      \"description\": \"A pixelated axe with a wooden handle and metal head, held in the character's right hand.\"\n    },\n    {\n      \"object\": \"white object\",\n      \"hand\": \"left\",\n      \"description\": \"A small, white, pixelated object held in the character's left hand, possibly a tool or item.\"\n    }\n  ],\n  \"anatomical_defects\": [],\n  \"floating_or_disconnected_geometry\": [],\n  \"incorrect_equipment_placement\": [],\n  \"duplicate_objects\": [],\n  \"clipping\": [],\n  \"incorrect_orientation\": [],\n  \"recommended_corrections\": [],\n  \"uncertainty\": false\n}",
+  "_meta": {
+    "model": "qwen3-vl:8b-instruct",
+    "image": "/Users/mac/Desktop/Pixel Art Lab/Kilo Woodcutting Benchmark/Revision 05/woodcut_impact_rev05.png",
+    "reference": null,
+    "raw_chars": 329
+  }
+}

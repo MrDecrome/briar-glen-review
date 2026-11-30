@@ -1,0 +1,20 @@
+schema: pallab/humanoid-interaction@1
+id: average_human_woodcut_rev05
+species: human
+anatomy:
+  height: 1.0
+  body_width: 1.0
+  shoulders: 1.0
+  torso: 1.0
+  arms: 1.0
+  legs: 1.0
+  muscularity: 1.0
+  mass: 1.0
+  head_shape: balanced
+  ears: round
+  skin: warm
+activity: woodcut
+tool: axe
+tool_length: 1.0
+components: []
+phases: 16

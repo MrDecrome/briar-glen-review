@@ -1,0 +1,39 @@
+{
+  "name": "Pixel Art Lab - Woodcutting Revision 05 Review",
+  "revision": "woodcutting-rev05",
+  "date": "2026-11-30",
+  "status": "draft",
+  "categories": {
+    "Reports": [
+      "HANDOFF.txt",
+      "index.html"
+    ],
+    "Contact sheets": [
+      "woodcut_contact_sheet_rev05.png"
+    ],
+    "Animation": [
+      "woodcut_chopping_rev05.gif"
+    ],
+    "Enlarged previews": [
+      "frame_00_x8.png",
+      "frame_04_x8.png",
+      "frame_08_x8.png",
+      "frame_13_x8.png",
+      "woodcut_impact_rev05.png"
+    ],
+    "Editable source": [
+      "bench_woodcut_rev05.py"
+    ],
+    "Specifications": [
+      "input.yaml",
+      "palette.yaml",
+      "spec.yaml"
+    ],
+    "Validation": [
+      "woodcut-validation.json"
+    ],
+    "Vision reports": [
+      "impact_rev05.json"
+    ]
+  }
+}

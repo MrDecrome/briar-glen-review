@@ -1,0 +1,1619 @@
+spritekiln: 1
+name: average_human_woodcut_rev05
+kind: character
+size: 88
+directions:
+- se
+palette: palette.yaml
+camera:
+  pitch: 38
+  scale: 0.04
+  center:
+  - 0
+  - 1.18
+  - 0
+  supersample: 2
+  coverage: 2
+shadow:
+  rx: 10
+  ry: 3.5
+  alpha: 120
+brief:
+  summary: "human \u2022 woodcut \u2022 empty base + independent axe (rev04)"
+  must_keep: []
+  simplify: []
+materials:
+  skin:
+    ramp: skin
+    gamma: 0.92
+  cloth:
+    ramp: cloth
+  steel:
+    ramp: steel
+    finish: metal
+  leather:
+    ramp: bone
+    bands:
+    - 1
+    - 3
+  ink:
+    ramp: cloth
+    emissive: true
+    band: 0
+    outline: false
+  fx_tail:
+    ramp: fx_tail
+    emissive: true
+  fx_mid:
+    ramp: fx_mid
+    emissive: true
+  fx_core:
+    ramp: fx_core
+    emissive: true
+  pants:
+    ramp: pants
+    finish: matte
+    line: false
+  trim:
+    ramp: trim
+    finish: matte
+    line: false
+  hardware:
+    ramp: hardware
+    finish: matte
+    line: false
+  hair:
+    ramp: hair
+    finish: matte
+    line: false
+  lining:
+    ramp: lining
+    finish: matte
+    line: false
+  wood:
+    ramp: wood
+    finish: matte
+    bands:
+    - 2
+    - 5
+  steel_dark:
+    ramp: steel_dark
+    finish: metal
+  edge:
+    ramp: edge
+    finish: metal
+channels:
+  root:
+  - 0
+  - 0
+  - 0
+  bob: 0
+  lean: 0.05
+  twist: 0
+  roll: 0
+  squash: 1
+  head_pitch: 0
+  head_yaw: 0
+  hand_L:
+  - 0.33
+  - 0.06
+  - 0.06
+  foot_L:
+  - 0.13
+  - 0
+  - 0.02
+  pitch_foot_L: 0
+  coat: 0
+  smear_w: 0
+  smear_a0: 0
+  smear_a1: 0
+  smear_r: 0.75
+  smear_y: 0.9
+  smear_z: 0.15
+  smear_fade: 1
+  tool_pos:
+  - 0.0
+  - 0.26
+  - 0.42
+  tool_rot:
+  - 0.0
+  - 0.0
+  - 0.0
+bones:
+  torso_rot:
+    parent: root
+    pos: '[0, 0.840000000 + bob, 0]'
+    rot: '[lean, twist, roll]'
+  pelvis:
+    parent: torso_rot
+    scale: '[1/sqrt(squash), squash, 1/sqrt(squash)]'
+  headbase:
+    parent: neck_joint
+    pos:
+    - 0
+    - 0.115
+    - 0.02
+    inherit_rot: false
+    inherit_scale: false
+    rot: '[lean*0.5, twist, roll]'
+  head:
+    parent: headbase
+    rot: '[head_pitch, head_yaw, 0]'
+    scale: 1.25
+  shoulder_L:
+    parent: chest
+    pos:
+    - 0.27
+    - 0.06
+    - 0
+  hip_L:
+    parent: pelvis
+    pos:
+    - 0.12
+    - -0.02
+    - 0
+  legyaw:
+    parent: root
+    rot: '[0, twist*0.5, 0]'
+  footyaw:
+    parent: root
+    rot: '[0, twist*0.4, 0]'
+  sole_L:
+    parent: footyaw
+    at: ankle_L
+    rot: '[pitch_foot_L, 0.08, 0]'
+  coatbase:
+    parent: pelvis
+    rot: '[-coat*0.25, 0, 0]'
+  fxspace:
+    parent: root
+    rot: '[0, twist*0.3, 0]'
+  spine:
+    parent: pelvis
+    pos:
+    - 0
+    - 0.21
+    - 0
+  chest:
+    parent: spine
+    pos:
+    - 0
+    - 0.28
+    - 0
+  neck_joint:
+    parent: chest
+    pos:
+    - 0
+    - 0.095
+    - 0
+  back:
+    parent: chest
+    pos:
+    - 0
+    - -0.1
+    - -0.164
+  grip_L:
+    parent: wrist_L
+    pos:
+    - 0
+    - 0
+    - 0
+  hand_L:
+    parent: wrist_L
+    pos:
+    - 0
+    - 0
+    - 0
+  forearm_L:
+    parent: elbow_L
+    pos:
+    - 0
+    - 0
+    - 0
+  upper_arm_L:
+    parent: shoulder_L
+    pos:
+    - 0
+    - 0
+    - 0
+  thigh_L:
+    parent: hip_L
+    pos:
+    - 0
+    - 0
+    - 0
+  lower_leg_L:
+    parent: knee_L
+    pos:
+    - 0
+    - 0
+    - 0
+  foot_mount_L:
+    parent: sole_L
+    pos:
+    - 0
+    - 0
+    - 0
+  tool_root:
+    parent: torso_rot
+    pos: tool_pos
+    rot: tool_rot
+use:
+- kit: head
+  at: head
+  with:
+    width: 1.0
+    jaw: 0.4
+    chin: 0.5
+    nose: 0.45
+    ears: 1
+- kit: hair
+  as: crop
+  at: head
+  with:
+    length: 0.22
+    fringe: 0.42
+    part: 0.37
+    locks: 0.7
+    volume: 0.96
+- kit: pouch
+  as: hip_pouch
+  at: pelvis
+  with:
+    width: 0.17
+    stud: true
+    radius: 0.2
+    y: 0.115
+ik:
+  arm_L:
+    start: shoulder_L
+    space: torso_rot
+    target: hand_L
+    lengths:
+    - 0.29
+    - 0.27
+    pole:
+    - 0.3
+    - 0.0
+    - -1.0
+    pole_space: torso_rot
+    up:
+    - 0
+    - 0
+    - 1
+    joint: elbow_L
+    end: wrist_L
+  leg_L:
+    start: hip_L
+    space: root
+    target: foot_L + [0, 0.085000000, -0.020000000]
+    lengths:
+    - 0.42
+    - 0.4
+    pole:
+    - 0.1
+    - 0
+    - 1.0
+    pole_space: legyaw
+    joint: knee_L
+    end: ankle_L
+parts:
+  torso:
+    material: cloth
+    space: pelvis
+    blend: 0.06
+    prims:
+    - ellipsoid:
+        c:
+        - 0.0
+        - 0.04
+        - 0.0
+        r:
+        - 0.19
+        - 0.13
+        - 0.14
+    - ellipsoid:
+        c:
+        - 0.0
+        - 0.25
+        - 0.0
+        r:
+        - 0.18
+        - 0.16
+        - 0.13
+    - ellipsoid:
+        c:
+        - 0.0
+        - 0.45
+        - 0.0
+        r:
+        - 0.25
+        - 0.16
+        - 0.15
+  coat:
+    material: cloth
+    space: coatbase
+    blend: 0.03
+    prims:
+    - cone:
+        a:
+        - 0.0
+        - 0.05
+        - -0.01
+        b:
+        - 0.0
+        - -0.32
+        - -0.04
+        r:
+        - 0.2
+        - 0.25
+    cut:
+    - cone:
+        a:
+        - 0.0
+        - -0.1
+        - 0.2
+        b:
+        - 0.0
+        - -0.45
+        - 0.3
+        r:
+        - 0.06
+        - 0.16
+  belt:
+    material: leather
+    space: pelvis
+    prims:
+    - cylinder:
+        a:
+        - 0.0
+        - 0.1
+        - 0.0
+        b:
+        - 0.0
+        - 0.155
+        - 0.0
+        r: 0.195
+  neck:
+    material: skin
+    space: pelvis
+    prims:
+    - cone:
+        a:
+        - 0.0
+        - 0.56
+        - 0.0
+        b:
+        - 0.0
+        - 0.7
+        - 0.02
+        r:
+        - 0.07
+        - 0.065
+  eye_L:
+    material: ink
+    space: head
+    prims:
+    - extrude:
+        c:
+        - 0.078
+        - 0.115
+        - 0.09
+        rot:
+        - 0
+        - 0.7
+        - 0
+        depth: 0.04
+        profile:
+          rect:
+          - 0.017
+          - 0.04
+          round: 0.008
+  arm_L:
+    material: cloth
+    blend: 0.03
+    prims:
+    - sphere:
+        c: '@shoulder_L'
+        r: 0.085
+    - cone:
+        a: '@shoulder_L'
+        b: '@elbow_L'
+        r:
+        - 0.075
+        - 0.06
+    - cone:
+        a: '@elbow_L'
+        b: '@wrist_L'
+        r:
+        - 0.06
+        - 0.05
+  hand_L:
+    material: skin
+    space: wrist_L
+    prims:
+    - sphere:
+        c:
+        - 0.0
+        - 0
+        - 0.04
+        r: 0.055
+  leg_L:
+    material: pants
+    blend: 0.03
+    prims:
+    - cone:
+        a: '@hip_L'
+        b: '@knee_L'
+        r:
+        - 0.095
+        - 0.07
+    - cone:
+        a: '@knee_L'
+        b: '@ankle_L'
+        r:
+        - 0.07
+        - 0.055
+  boot_L:
+    material: leather
+    space: sole_L
+    blend: 0.03
+    prims:
+    - cone:
+        a:
+        - 0.0
+        - 0.1
+        - 0.0
+        b:
+        - 0.0
+        - -0.02
+        - 0.0
+        r:
+        - 0.065
+        - 0.065
+    - ellipsoid:
+        c:
+        - 0.0
+        - -0.04
+        - 0.05
+        r:
+        - 0.065
+        - 0.045
+        - 0.11
+  smear:
+    when: smear_w > 0
+    materials:
+    - fx_tail
+    - fx_mid
+    - fx_core
+    space: fxspace
+    prims:
+    - arc:
+        c: '[0, smear_y, smear_z]'
+        r: smear_r
+        a0: smear_a0
+        a1: smear_a1
+        width: smear_w
+        fade: smear_fade
+        dip: 0.1
+  coat_lapels:
+    material: lining
+    space: pelvis
+    prims:
+    - cone:
+        a:
+        - -0.13
+        - 0.49
+        - 0.137
+        b:
+        - -0.025
+        - 0.21
+        - 0.139
+        r:
+        - 0.047
+        - 0.023
+    - cone:
+        a:
+        - 0.13
+        - 0.49
+        - 0.137
+        b:
+        - 0.01
+        - 0.21
+        - 0.14
+        r:
+        - 0.042
+        - 0.029
+    blend: 0
+  coat_fasteners:
+    material: hardware
+    space: pelvis
+    prims:
+    - ellipsoid:
+        c:
+        - 0.026
+        - 0.13
+        - 0.146
+        r:
+        - 0.025
+        - 0.026
+        - 0.022
+    - ellipsoid:
+        c:
+        - 0.026
+        - 0.253
+        - 0.146
+        r:
+        - 0.025
+        - 0.026
+        - 0.022
+    - ellipsoid:
+        c:
+        - 0.026
+        - 0.376
+        - 0.146
+        r:
+        - 0.025
+        - 0.026
+        - 0.022
+    blend: 0
+  cuff_L:
+    material: lining
+    space: sole_L
+    prims:
+    - cone:
+        a:
+        - 0
+        - 0.077
+        - 0
+        b:
+        - 0
+        - 0.121
+        - 0
+        r:
+        - 0.067
+        - 0.073
+    blend: 0
+  pack_bag:
+    material: leather
+    space: back
+    prims:
+    - box:
+        c:
+        - 0
+        - -0.144
+        - -0.082
+        half:
+        - 0.148
+        - 0.17
+        - 0.092
+        round: 0.042
+    blend: 0
+  pack_flap:
+    material: lining
+    space: back
+    prims:
+    - box:
+        c:
+        - 0
+        - -0.048
+        - -0.135
+        half:
+        - 0.145
+        - 0.104
+        - 0.048
+        round: 0.026
+    blend: 0
+  pack_roll:
+    material: trim
+    space: back
+    prims:
+    - cone:
+        a:
+        - -0.156
+        - 0.079
+        - -0.089
+        b:
+        - 0.156
+        - 0.079
+        - -0.089
+        r:
+        - 0.058
+        - 0.058
+    blend: 0
+  pack_strap:
+    material: lining
+    space: chest
+    prims:
+    - cone:
+        a:
+        - -0.132
+        - 0.096
+        - 0.136
+        b:
+        - -0.111
+        - -0.34
+        - 0.139
+        r:
+        - 0.035
+        - 0.033
+    - cone:
+        a:
+        - 0.132
+        - 0.096
+        - 0.136
+        b:
+        - 0.111
+        - -0.34
+        - 0.139
+        r:
+        - 0.035
+        - 0.033
+    blend: 0
+  axe_haft:
+    material: wood
+    space: tool_root
+    priority: 2
+    blend: 0.02
+    prims:
+    - cylinder:
+        a:
+        - 0
+        - -0.16
+        - 0
+        b:
+        - 0
+        - 1.0
+        - 0
+        r: 0.024
+    - sphere:
+        c:
+        - 0
+        - -0.17
+        - 0
+        r: 0.028
+    - cylinder:
+        a:
+        - 0
+        - 0.07
+        - 0
+        b:
+        - 0
+        - 0.13
+        - 0
+        r: 0.03
+    - cylinder:
+        a:
+        - 0
+        - 0.31000000000000005
+        - 0
+        b:
+        - 0
+        - 0.37
+        - 0
+        r: 0.03
+  axe_head:
+    material: steel
+    space: tool_root
+    blend:
+      mode: chamfer
+      k: 0.01
+    prims:
+    - cylinder:
+        a:
+        - 0
+        - 0.84
+        - 0
+        b:
+        - 0
+        - 1.0
+        - 0
+        r: 0.042
+    - box:
+        c:
+        - 0
+        - 0.94
+        - -0.075
+        half:
+        - 0.032
+        - 0.05
+        - 0.045
+        round: 0.008
+    - extrude:
+        c:
+        - 0
+        - 0.94
+        - 0.03
+        rot:
+        - 0
+        - 1.5708
+        - 0
+        depth: 0.055
+        round: 0.006
+        profile:
+          polygon:
+          - - -0.06
+            - 0.03
+          - - 0.03
+            - 0.13
+          - - 0.13
+            - 0.22
+          - - 0.21
+            - 0.15
+          - - 0.2
+            - -0.09
+          - - 0.11
+            - -0.14
+          - - 0.0
+            - -0.08
+          - - -0.06
+            - -0.03
+  axe_edge:
+    material: edge
+    space: tool_root
+    blend:
+      mode: chamfer
+      k: 0.006
+    prims:
+    - extrude:
+        c:
+        - 0
+        - 0.94
+        - 0.235
+        rot:
+        - 0
+        - 1.5708
+        - 0
+        depth: 0.058
+        round: 0.004
+        profile:
+          polygon:
+          - - 0.1
+            - 0.2
+          - - 0.16
+            - 0.14
+          - - 0.155
+            - -0.07
+          - - 0.1
+            - -0.11
+animations:
+  woodcut:
+    loop: true
+    keys:
+    - ms: 130
+      set:
+        tool_pos:
+        - 0.0
+        - 0.37339317174915665
+        - 0.25577540643225577
+        tool_rot:
+        - 0.35
+        - 0.0
+        - 0.0
+        hand_R:
+        - -0.0
+        - 0.4673304430338946
+        - 0.29006518717780094
+        hand_L:
+        - 0.0
+        - 0.6927798941172656
+        - 0.37236066096710924
+        foot_L:
+        - 0.13
+        - 0.0
+        - 0.11
+        foot_R:
+        - -0.13
+        - 0.0
+        - -0.11
+        lean: 0.04
+        twist: 0.0
+        bob: 0.0
+        head_pitch: -0.02
+        head_yaw: 0.0
+        roll: 0.0
+        squash: 1.0
+        pitch_foot_L: 0.0
+        pitch_foot_R: 0.0
+        coat: 0.0
+        root:
+        - 0.0
+        - 0.0
+        - 0.0
+        smear_w: 0.0
+        smear_a0: 0.0
+        smear_a1: 0.0
+        smear_r: 0.75
+        smear_y: 0.9
+        smear_z: 0.15
+        smear_fade: 1.0
+      tween: 0
+    - ms: 110
+      set:
+        tool_pos:
+        - 0.0
+        - 0.39425570853791486
+        - 0.23917873331677353
+        tool_rot:
+        - 0.38
+        - 0.0
+        - 0.0
+        hand_R:
+        - -0.0
+        - 0.4871221720955659
+        - 0.27627078025807184
+        hand_L:
+        - 0.0
+        - 0.7100016846339283
+        - 0.36529169291718766
+        foot_L:
+        - 0.13
+        - 0.0
+        - 0.11
+        foot_R:
+        - -0.13
+        - 0.0
+        - -0.11
+        lean: 0.04
+        twist: 0.0
+        bob: 0.0
+        head_pitch: -0.02
+        head_yaw: 0.0
+        roll: 0.0
+        squash: 1.0
+        pitch_foot_L: 0.0
+        pitch_foot_R: 0.0
+        coat: 0.0
+        root:
+        - 0.0
+        - 0.0
+        - 0.0
+        smear_w: 0.0
+        smear_a0: 0.0
+        smear_a1: 0.0
+        smear_r: 0.75
+        smear_y: 0.9
+        smear_z: 0.15
+        smear_fade: 1.0
+      tween: 0
+    - ms: 110
+      set:
+        tool_pos:
+        - 0.0
+        - 0.4421830120066057
+        - 0.3593899599779805
+        tool_rot:
+        - -0.1
+        - 0.0
+        - 0.0
+        hand_R:
+        - -1.1454809010385212e-17
+        - 0.5416834285344082
+        - 0.3494066183132978
+        hand_L:
+        - 7.031806397633656e-18
+        - 0.7804844282011344
+        - 0.325446598318059
+        foot_L:
+        - 0.13
+        - 0.0
+        - 0.11
+        foot_R:
+        - -0.13
+        - 0.0
+        - -0.11
+        lean: -0.04
+        twist: -0.18
+        bob: 0.01
+        head_pitch: -0.05
+        head_yaw: 0.0
+        roll: 0.0
+        squash: 1.0
+        pitch_foot_L: 0.0
+        pitch_foot_R: 0.0
+        coat: 0.0
+        root:
+        - 0.0
+        - 0.0
+        - 0.0
+        smear_w: 0.0
+        smear_a0: 0.0
+        smear_a1: 0.0
+        smear_r: 0.75
+        smear_y: 0.9
+        smear_z: 0.15
+        smear_fade: 1.0
+      tween: 0
+    - ms: 120
+      set:
+        tool_pos:
+        - 0.0
+        - 0.5072417120620463
+        - 0.46178950972989896
+        tool_rot:
+        - -0.7
+        - 0.0
+        - 0.0
+        hand_R:
+        - -2.7973321091114097e-18
+        - 0.5837259307904952
+        - 0.3973677410061299
+        hand_L:
+        - 2.4640820670417445e-17
+        - 0.7672880557387726
+        - 0.2427554960690841
+        foot_L:
+        - 0.13
+        - 0.0
+        - 0.11
+        foot_R:
+        - -0.13
+        - 0.0
+        - -0.11
+        lean: -0.1
+        twist: -0.38
+        bob: -0.02
+        head_pitch: -0.09
+        head_yaw: 0.0
+        roll: 0.0
+        squash: 1.0
+        pitch_foot_L: 0.0
+        pitch_foot_R: 0.0
+        coat: 0.0
+        root:
+        - 0.0
+        - 0.0
+        - 0.0
+        smear_w: 0.0
+        smear_a0: 0.0
+        smear_a1: 0.0
+        smear_r: 0.75
+        smear_y: 0.9
+        smear_z: 0.15
+        smear_fade: 1.0
+      tween: 0
+    - ms: 110
+      set:
+        tool_pos:
+        - 0.0
+        - 0.5406483039545408
+        - 0.48628819436387993
+        tool_rot:
+        - -1.1
+        - 0.0
+        - 0.0
+        hand_R:
+        - 2.6674531769128378e-17
+        - 0.5860079160970983
+        - 0.3971674583577363
+        hand_L:
+        - -6.40124714386183e-18
+        - 0.6948709852392371
+        - 0.18327769194299182
+        foot_L:
+        - 0.13
+        - 0.0
+        - 0.11
+        foot_R:
+        - -0.13
+        - 0.0
+        - -0.11
+        lean: -0.14
+        twist: -0.5
+        bob: -0.05
+        head_pitch: -0.1
+        head_yaw: 0.0
+        roll: 0.0
+        squash: 1.0
+        pitch_foot_L: 0.0
+        pitch_foot_R: 0.0
+        coat: 0.0
+        root:
+        - 0.0
+        - 0.0
+        - 0.0
+        smear_w: 0.0
+        smear_a0: 0.0
+        smear_a1: 0.0
+        smear_r: 0.75
+        smear_y: 0.9
+        smear_z: 0.15
+        smear_fade: 1.0
+      tween: 0
+    - ms: 70
+      set:
+        tool_pos:
+        - 0.0
+        - 0.5076651855581548
+        - 0.44874903308355835
+        tool_rot:
+        - -0.55
+        - 0.0
+        - 0.0
+        hand_R:
+        - 8.936644302515037e-18
+        - 0.5929176377641053
+        - 0.3964803101904924
+        hand_L:
+        - -2.1409524383154842e-18
+        - 0.7975235230583866
+        - 0.27103537524713417
+        foot_L:
+        - 0.13
+        - 0.0
+        - 0.11
+        foot_R:
+        - -0.13
+        - 0.0
+        - -0.11
+        lean: 0.02
+        twist: -0.22
+        bob: -0.03
+        head_pitch: -0.02
+        head_yaw: 0.0
+        roll: 0.0
+        squash: 1.0
+        pitch_foot_L: 0.0
+        pitch_foot_R: 0.0
+        coat: 0.0
+        root:
+        - 0.0
+        - 0.0
+        - 0.0
+        smear_w: 0.0
+        smear_a0: 0.0
+        smear_a1: 0.0
+        smear_r: 0.75
+        smear_y: 0.9
+        smear_z: 0.15
+        smear_fade: 1.0
+      tween: 0
+    - ms: 60
+      set:
+        tool_pos:
+        - 0.0
+        - 0.513194729951297
+        - 0.2126526713925083
+        tool_rot:
+        - 0.15
+        - 0.0
+        - 0.0
+        hand_R:
+        - 2.5213476140708574e-18
+        - 0.612071837744901
+        - 0.22759648463986823
+        hand_L:
+        - -3.946088330695865e-18
+        - 0.849376896449551
+        - 0.2634616364335321
+        foot_L:
+        - 0.13
+        - 0.0
+        - 0.11
+        foot_R:
+        - -0.13
+        - 0.0
+        - -0.11
+        lean: 0.16
+        twist: 0.12
+        bob: -0.04
+        head_pitch: 0.04
+        head_yaw: 0.0
+        roll: 0.0
+        squash: 1.0
+        pitch_foot_L: 0.0
+        pitch_foot_R: 0.0
+        coat: 0.0
+        root:
+        - 0.0
+        - 0.0
+        - 0.0
+        smear_w: 0.0
+        smear_a0: 0.0
+        smear_a1: 0.0
+        smear_r: 0.75
+        smear_y: 0.9
+        smear_z: 0.15
+        smear_fade: 1.0
+      tween: 0
+    - ms: 55
+      set:
+        tool_pos:
+        - 0.0
+        - 0.5311883195814343
+        - 0.09405840209282817
+        tool_rot:
+        - 0.75
+        - 0.0
+        - 0.0
+        hand_R:
+        - 1.7349584073581698e-17
+        - 0.6043572064688165
+        - 0.1622222780951616
+        hand_L:
+        - -1.6066021632282392e-17
+        - 0.7799625349985334
+        - 0.32581558050076176
+        foot_L:
+        - 0.13
+        - 0.0
+        - 0.11
+        foot_R:
+        - -0.13
+        - 0.0
+        - -0.11
+        lean: 0.26
+        twist: 0.32
+        bob: -0.05
+        head_pitch: 0.06
+        head_yaw: 0.0
+        roll: 0.0
+        squash: 1.0
+        pitch_foot_L: 0.0
+        pitch_foot_R: 0.0
+        coat: 0.0
+        root:
+        - 0.0
+        - 0.0
+        - 0.0
+        smear_w: 0.0
+        smear_a0: 0.0
+        smear_a1: 0.0
+        smear_r: 0.75
+        smear_y: 0.9
+        smear_z: 0.15
+        smear_fade: 1.0
+      tween: 0
+    - ms: 80
+      set:
+        tool_pos:
+        - 0.005856750409409417
+        - 0.08222403945187268
+        - -0.056839900281880296
+        tool_rot:
+        - 1.05
+        - 0.0
+        - 0.0
+        hand_R:
+        - -0.0058567504094094135
+        - 0.1319811442410454
+        - 0.029902422277521393
+        hand_L:
+        - 0.005856750409409408
+        - 0.25139819573505984
+        - 0.23808399642008546
+        foot_L:
+        - 0.13
+        - 0.0
+        - 0.11
+        foot_R:
+        - -0.13
+        - 0.0
+        - -0.11
+        lean: 0.45
+        twist: 0.3
+        bob: -0.06
+        head_pitch: 0.05
+        head_yaw: 0.0
+        roll: 0.0
+        squash: 1.0
+        pitch_foot_L: 0.0
+        pitch_foot_R: 0.0
+        coat: 0.0
+        root:
+        - 0.0
+        - 0.0
+        - 0.0
+        smear_w: 0.0
+        smear_a0: 0.0
+        smear_a1: 0.0
+        smear_r: 0.75
+        smear_y: 0.9
+        smear_z: 0.15
+        smear_fade: 1.0
+      tween: 0
+      event:
+      - axe_impact
+    - ms: 110
+      set:
+        tool_pos:
+        - 0.0
+        - 0.5321595348696491
+        - 0.07263617945928763
+        tool_rot:
+        - 1.08
+        - 0.0
+        - 0.0
+        hand_R:
+        - -4.6052505587303045e-18
+        - 0.579292371287023
+        - 0.16083196014778234
+        hand_L:
+        - 3.3303764094760868e-18
+        - 0.6924111786887207
+        - 0.37250183380016966
+        foot_L:
+        - 0.13
+        - 0.0
+        - 0.11
+        foot_R:
+        - -0.13
+        - 0.0
+        - -0.11
+        lean: 0.31
+        twist: 0.28
+        bob: -0.06
+        head_pitch: 0.05
+        head_yaw: 0.0
+        roll: 0.0
+        squash: 1.0
+        pitch_foot_L: 0.0
+        pitch_foot_R: 0.0
+        coat: 0.0
+        root:
+        - 0.0
+        - 0.0
+        - 0.0
+        smear_w: 0.0
+        smear_a0: 0.0
+        smear_a1: 0.0
+        smear_r: 0.75
+        smear_y: 0.9
+        smear_z: 0.15
+        smear_fade: 1.0
+      tween: 0
+    - ms: 80
+      set:
+        tool_pos:
+        - 0.0
+        - 0.5246297792637455
+        - 0.06765392196334476
+        tool_rot:
+        - 1.25
+        - 0.0
+        - 0.0
+        hand_R:
+        - 4.726379095621706e-18
+        - 0.5561620155032724
+        - 0.1625523838989034
+        hand_L:
+        - -1.0577245080112446e-17
+        - 0.6318393824781369
+        - 0.3903086925442441
+        foot_L:
+        - 0.13
+        - 0.0
+        - 0.11
+        foot_R:
+        - -0.13
+        - 0.0
+        - -0.11
+        lean: 0.3
+        twist: 0.16
+        bob: -0.05
+        head_pitch: 0.07
+        head_yaw: 0.0
+        roll: 0.0
+        squash: 1.0
+        pitch_foot_L: 0.0
+        pitch_foot_R: 0.0
+        coat: 0.0
+        root:
+        - 0.0
+        - 0.0
+        - 0.0
+        smear_w: 0.0
+        smear_a0: 0.0
+        smear_a1: 0.0
+        smear_r: 0.75
+        smear_y: 0.9
+        smear_z: 0.15
+        smear_fade: 1.0
+      tween: 0
+    - ms: 90
+      set:
+        tool_pos:
+        - 0.0
+        - 0.5178376450929628
+        - 0.0723652985408334
+        tool_rot:
+        - 1.18
+        - 0.0
+        - 0.0
+        hand_R:
+        - -1.3293072870871309e-18
+        - 0.555930127529651
+        - 0.16482589978163545
+        hand_L:
+        - 6.545556463881298e-19
+        - 0.6473520853777027
+        - 0.38673134275956034
+        foot_L:
+        - 0.13
+        - 0.0
+        - 0.11
+        foot_R:
+        - -0.13
+        - 0.0
+        - -0.11
+        lean: 0.26
+        twist: 0.06
+        bob: -0.03
+        head_pitch: 0.05
+        head_yaw: 0.0
+        roll: 0.0
+        squash: 1.0
+        pitch_foot_L: 0.0
+        pitch_foot_R: 0.0
+        coat: 0.0
+        root:
+        - 0.0
+        - 0.0
+        - 0.0
+        smear_w: 0.0
+        smear_a0: 0.0
+        smear_a1: 0.0
+        smear_r: 0.75
+        smear_y: 0.9
+        smear_z: 0.15
+        smear_fade: 1.0
+      tween: 0
+    - ms: 100
+      set:
+        tool_pos:
+        - 0.0
+        - 0.49432511081363384
+        - 0.1113497783727322
+        tool_rot:
+        - 0.8
+        - 0.0
+        - 0.0
+        hand_R:
+        - -0.0
+        - 0.5639957817483504
+        - 0.18308538746268446
+        hand_L:
+        - 0.0
+        - 0.73120539199167
+        - 0.3552508492785699
+        foot_L:
+        - 0.13
+        - 0.0
+        - 0.11
+        foot_R:
+        - -0.13
+        - 0.0
+        - -0.11
+        lean: 0.16
+        twist: 0.0
+        bob: -0.01
+        head_pitch: 0.02
+        head_yaw: 0.0
+        roll: 0.0
+        squash: 1.0
+        pitch_foot_L: 0.0
+        pitch_foot_R: 0.0
+        coat: 0.0
+        root:
+        - 0.0
+        - 0.0
+        - 0.0
+        smear_w: 0.0
+        smear_a0: 0.0
+        smear_a1: 0.0
+        smear_r: 0.75
+        smear_y: 0.9
+        smear_z: 0.15
+        smear_fade: 1.0
+      tween: 0
+    - ms: 100
+      set:
+        tool_pos:
+        - 0.0
+        - 0.43906973313982356
+        - 0.18899230650252255
+        tool_rot:
+        - 0.5
+        - 0.0
+        - 0.0
+        hand_R:
+        - -0.0
+        - 0.5268279893288609
+        - 0.2369348603629429
+        hand_L:
+        - 0.0
+        - 0.7374478041825505
+        - 0.3519969896279516
+        foot_L:
+        - 0.13
+        - 0.0
+        - 0.11
+        foot_R:
+        - -0.13
+        - 0.0
+        - -0.11
+        lean: 0.08
+        twist: 0.0
+        bob: 0.0
+        head_pitch: 0.0
+        head_yaw: 0.0
+        roll: 0.0
+        squash: 1.0
+        pitch_foot_L: 0.0
+        pitch_foot_R: 0.0
+        coat: 0.0
+        root:
+        - 0.0
+        - 0.0
+        - 0.0
+        smear_w: 0.0
+        smear_a0: 0.0
+        smear_a1: 0.0
+        smear_r: 0.75
+        smear_y: 0.9
+        smear_z: 0.15
+        smear_fade: 1.0
+      tween: 0
+    - ms: 90
+      set:
+        tool_pos:
+        - 0.0
+        - 0.3991986292068465
+        - 0.23697358267495544
+        tool_rot:
+        - 0.38
+        - 0.0
+        - 0.0
+        hand_R:
+        - -0.0
+        - 0.49206509276449756
+        - 0.2740656296162537
+        hand_L:
+        - 0.0
+        - 0.71494460530286
+        - 0.3630865422753696
+        foot_L:
+        - 0.13
+        - 0.0
+        - 0.11
+        foot_R:
+        - -0.13
+        - 0.0
+        - -0.11
+        lean: 0.05
+        twist: 0.0
+        bob: 0.0
+        head_pitch: -0.01
+        head_yaw: 0.0
+        roll: 0.0
+        squash: 1.0
+        pitch_foot_L: 0.0
+        pitch_foot_R: 0.0
+        coat: 0.0
+        root:
+        - 0.0
+        - 0.0
+        - 0.0
+        smear_w: 0.0
+        smear_a0: 0.0
+        smear_a1: 0.0
+        smear_r: 0.75
+        smear_y: 0.9
+        smear_z: 0.15
+        smear_fade: 1.0
+      tween: 0
+    - ms: 130
+      set:
+        tool_pos:
+        - 0.0
+        - 0.37339317174915665
+        - 0.25577540643225577
+        tool_rot:
+        - 0.35
+        - 0.0
+        - 0.0
+        hand_R:
+        - -0.0
+        - 0.4673304430338946
+        - 0.29006518717780094
+        hand_L:
+        - 0.0
+        - 0.6927798941172656
+        - 0.37236066096710924
+        foot_L:
+        - 0.13
+        - 0.0
+        - 0.11
+        foot_R:
+        - -0.13
+        - 0.0
+        - -0.11
+        lean: 0.04
+        twist: 0.0
+        bob: 0.0
+        head_pitch: -0.02
+        head_yaw: 0.0
+        roll: 0.0
+        squash: 1.0
+        pitch_foot_L: 0.0
+        pitch_foot_R: 0.0
+        coat: 0.0
+        root:
+        - 0.0
+        - 0.0
+        - 0.0
+        smear_w: 0.0
+        smear_a0: 0.0
+        smear_a1: 0.0
+        smear_r: 0.75
+        smear_y: 0.9
+        smear_z: 0.15
+        smear_fade: 1.0
+      tween: 0
+sockets:
+  grip_L:
+    bone: grip_L
+    offset:
+    - 0
+    - 0
+    - 0
+  grip_R:
+    bone: grip_R
+    offset:
+    - 0
+    - 0
+    - 0
+  back:
+    bone: back
+    offset:
+    - 0
+    - 0
+    - 0
+  head:
+    bone: head
+    offset:
+    - 0
+    - 0.28
+    - 0
+  chest:
+    bone: chest
+    offset:
+    - 0
+    - 0
+    - 0.15
+  hip:
+    bone: pelvis
+    offset:
+    - 0
+    - 0.11
+    - 0.12
+  ground:
+    bone: root
+    offset:
+    - 0
+    - 0
+    - 0
+  plant_L:
+    bone: sole_L
+    offset:
+    - 0
+    - -0.085
+    - 0
+  grip_low:
+    bone: tool_root
+    offset:
+    - 0
+    - 0.1
+    - 0
+  grip_up:
+    bone: tool_root
+    offset:
+    - 0
+    - 0.34
+    - 0
+  tool_hit:
+    bone: tool_root
+    offset:
+    - 0.0
+    - 1.0
+    - 0.2

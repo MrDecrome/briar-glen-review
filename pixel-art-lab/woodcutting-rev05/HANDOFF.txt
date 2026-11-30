@@ -1,0 +1,29 @@
+PIXEL ART LAB — WOODCUTTING REVISION 05 — FIXED TREE
+==================================================
+Location: ~/Desktop/Pixel Art Lab/Kilo Woodcutting Benchmark/Revision 05/
+Revision 04 preserved. Production files untouched.
+
+FIX
+- tree_scene() no longer derives tree position from the current axe.
+- Tree position is computed ONCE from a fixed trunk target and reused for all 16 frames.
+- Fixed target: TRUNK_TARGET = [0.30, 0.75, 0.95] (not derived from the axe).
+- Impact pose solved iteratively so the ACTUAL tool_root cutting edge reaches the target.
+- Hands are set from the ACTUAL tool_root grip frames; wrists are read from SpriteKiln.
+- Negative test: moving the tree +90 px makes contact validation fail; correct position restored.
+
+VALIDATION (Validation/woodcut-validation.json)
+- ok true
+- tree_fixed true; tree_position constant across all frames
+- impact_edge_to_target ~1.7e-16
+- grip_error_actual_max ~2.5e-16
+- tree_contact visible true
+- negative_test_fails true; restored true
+
+OUTPUTS
+- woodcut_chopping_rev05.gif (enlarged, complete chop)
+- woodcut_impact_rev05.png (enlarged impact)
+- bench_woodcut_rev05.py
+- Visual Review/impact_rev05.json (advisory Qwen3-VL report)
+
+LIMITATION
+- Vision report is advisory only; acceptance is based on actual SpriteKiln frames and source.
