@@ -35,14 +35,14 @@
       "support_anchors": {},
       "containment_anchor": null,
       "sprites": [
-        "Generated Assets/apple/apple_se.png",
-        "Generated Assets/apple/apple_s.png",
-        "Generated Assets/apple/apple_sw.png",
-        "Generated Assets/apple/apple_w.png",
-        "Generated Assets/apple/apple_nw.png",
-        "Generated Assets/apple/apple_n.png",
-        "Generated Assets/apple/apple_ne.png",
-        "Generated Assets/apple/apple_e.png"
+        "sprites/apple_se.png",
+        "sprites/apple_s.png",
+        "sprites/apple_sw.png",
+        "sprites/apple_w.png",
+        "sprites/apple_nw.png",
+        "sprites/apple_n.png",
+        "sprites/apple_ne.png",
+        "sprites/apple_e.png"
       ]
     },
     {
@@ -69,14 +69,14 @@
       "support_anchors": {},
       "containment_anchor": null,
       "sprites": [
-        "Generated Assets/axe/axe_se.png",
-        "Generated Assets/axe/axe_s.png",
-        "Generated Assets/axe/axe_sw.png",
-        "Generated Assets/axe/axe_w.png",
-        "Generated Assets/axe/axe_nw.png",
-        "Generated Assets/axe/axe_n.png",
-        "Generated Assets/axe/axe_ne.png",
-        "Generated Assets/axe/axe_e.png"
+        "sprites/axe_se.png",
+        "sprites/axe_s.png",
+        "sprites/axe_sw.png",
+        "sprites/axe_w.png",
+        "sprites/axe_nw.png",
+        "sprites/axe_n.png",
+        "sprites/axe_ne.png",
+        "sprites/axe_e.png"
       ]
     },
     {
@@ -96,14 +96,14 @@
         0
       ],
       "sprites": [
-        "Generated Assets/barrel/barrel_se.png",
-        "Generated Assets/barrel/barrel_s.png",
-        "Generated Assets/barrel/barrel_sw.png",
-        "Generated Assets/barrel/barrel_w.png",
-        "Generated Assets/barrel/barrel_nw.png",
-        "Generated Assets/barrel/barrel_n.png",
-        "Generated Assets/barrel/barrel_ne.png",
-        "Generated Assets/barrel/barrel_e.png"
+        "sprites/barrel_se.png",
+        "sprites/barrel_s.png",
+        "sprites/barrel_sw.png",
+        "sprites/barrel_w.png",
+        "sprites/barrel_nw.png",
+        "sprites/barrel_n.png",
+        "sprites/barrel_ne.png",
+        "sprites/barrel_e.png"
       ]
     },
     {
@@ -123,14 +123,14 @@
         0
       ],
       "sprites": [
-        "Generated Assets/basket/basket_se.png",
-        "Generated Assets/basket/basket_s.png",
-        "Generated Assets/basket/basket_sw.png",
-        "Generated Assets/basket/basket_w.png",
-        "Generated Assets/basket/basket_nw.png",
-        "Generated Assets/basket/basket_n.png",
-        "Generated Assets/basket/basket_ne.png",
-        "Generated Assets/basket/basket_e.png"
+        "sprites/basket_se.png",
+        "sprites/basket_s.png",
+        "sprites/basket_sw.png",
+        "sprites/basket_w.png",
+        "sprites/basket_nw.png",
+        "sprites/basket_n.png",
+        "sprites/basket_ne.png",
+        "sprites/basket_e.png"
       ]
     },
     {
@@ -146,14 +146,14 @@
       "support_anchors": {},
       "containment_anchor": null,
       "sprites": [
-        "Generated Assets/bottle/bottle_se.png",
-        "Generated Assets/bottle/bottle_s.png",
-        "Generated Assets/bottle/bottle_sw.png",
-        "Generated Assets/bottle/bottle_w.png",
-        "Generated Assets/bottle/bottle_nw.png",
-        "Generated Assets/bottle/bottle_n.png",
-        "Generated Assets/bottle/bottle_ne.png",
-        "Generated Assets/bottle/bottle_e.png"
+        "sprites/bottle_se.png",
+        "sprites/bottle_s.png",
+        "sprites/bottle_sw.png",
+        "sprites/bottle_w.png",
+        "sprites/bottle_nw.png",
+        "sprites/bottle_n.png",
+        "sprites/bottle_ne.png",
+        "sprites/bottle_e.png"
       ]
     },
     {
@@ -175,14 +175,14 @@
       "support_anchors": {},
       "containment_anchor": null,
       "sprites": [
-        "Generated Assets/bow/bow_se.png",
-        "Generated Assets/bow/bow_s.png",
-        "Generated Assets/bow/bow_sw.png",
-        "Generated Assets/bow/bow_w.png",
-        "Generated Assets/bow/bow_nw.png",
-        "Generated Assets/bow/bow_n.png",
-        "Generated Assets/bow/bow_ne.png",
-        "Generated Assets/bow/bow_e.png"
+        "sprites/bow_se.png",
+        "sprites/bow_s.png",
+        "sprites/bow_sw.png",
+        "sprites/bow_w.png",
+        "sprites/bow_nw.png",
+        "sprites/bow_n.png",
+        "sprites/bow_ne.png",
+        "sprites/bow_e.png"
       ]
     },
     {
@@ -202,14 +202,14 @@
         0
       ],
       "sprites": [
-        "Generated Assets/bowl/bowl_se.png",
-        "Generated Assets/bowl/bowl_s.png",
-        "Generated Assets/bowl/bowl_sw.png",
-        "Generated Assets/bowl/bowl_w.png",
-        "Generated Assets/bowl/bowl_nw.png",
-        "Generated Assets/bowl/bowl_n.png",
-        "Generated Assets/bowl/bowl_ne.png",
-        "Generated Assets/bowl/bowl_e.png"
+        "sprites/bowl_se.png",
+        "sprites/bowl_s.png",
+        "sprites/bowl_sw.png",
+        "sprites/bowl_w.png",
+        "sprites/bowl_nw.png",
+        "sprites/bowl_n.png",
+        "sprites/bowl_ne.png",
+        "sprites/bowl_e.png"
       ]
     },
     {
@@ -225,14 +225,14 @@
       "support_anchors": {},
       "containment_anchor": null,
       "sprites": [
-        "Generated Assets/branch/branch_se.png",
-        "Generated Assets/branch/branch_s.png",
-        "Generated Assets/branch/branch_sw.png",
-        "Generated Assets/branch/branch_w.png",
-        "Generated Assets/branch/branch_nw.png",
-        "Generated Assets/branch/branch_n.png",
-        "Generated Assets/branch/branch_ne.png",
-        "Generated Assets/branch/branch_e.png"
+        "sprites/branch_se.png",
+        "sprites/branch_s.png",
+        "sprites/branch_sw.png",
+        "sprites/branch_w.png",
+        "sprites/branch_nw.png",
+        "sprites/branch_n.png",
+        "sprites/branch_ne.png",
+        "sprites/branch_e.png"
       ]
     },
     {
@@ -248,14 +248,14 @@
       "support_anchors": {},
       "containment_anchor": null,
       "sprites": [
-        "Generated Assets/bread/bread_se.png",
-        "Generated Assets/bread/bread_s.png",
-        "Generated Assets/bread/bread_sw.png",
-        "Generated Assets/bread/bread_w.png",
-        "Generated Assets/bread/bread_nw.png",
-        "Generated Assets/bread/bread_n.png",
-        "Generated Assets/bread/bread_ne.png",
-        "Generated Assets/bread/bread_e.png"
+        "sprites/bread_se.png",
+        "sprites/bread_s.png",
+        "sprites/bread_sw.png",
+        "sprites/bread_w.png",
+        "sprites/bread_nw.png",
+        "sprites/bread_n.png",
+        "sprites/bread_ne.png",
+        "sprites/bread_e.png"
       ]
     },
     {
@@ -275,14 +275,14 @@
         0
       ],
       "sprites": [
-        "Generated Assets/bucket/bucket_se.png",
-        "Generated Assets/bucket/bucket_s.png",
-        "Generated Assets/bucket/bucket_sw.png",
-        "Generated Assets/bucket/bucket_w.png",
-        "Generated Assets/bucket/bucket_nw.png",
-        "Generated Assets/bucket/bucket_n.png",
-        "Generated Assets/bucket/bucket_ne.png",
-        "Generated Assets/bucket/bucket_e.png"
+        "sprites/bucket_se.png",
+        "sprites/bucket_s.png",
+        "sprites/bucket_sw.png",
+        "sprites/bucket_w.png",
+        "sprites/bucket_nw.png",
+        "sprites/bucket_n.png",
+        "sprites/bucket_ne.png",
+        "sprites/bucket_e.png"
       ]
     },
     {
@@ -298,14 +298,14 @@
       "support_anchors": {},
       "containment_anchor": null,
       "sprites": [
-        "Generated Assets/carrot/carrot_se.png",
-        "Generated Assets/carrot/carrot_s.png",
-        "Generated Assets/carrot/carrot_sw.png",
-        "Generated Assets/carrot/carrot_w.png",
-        "Generated Assets/carrot/carrot_nw.png",
-        "Generated Assets/carrot/carrot_n.png",
-        "Generated Assets/carrot/carrot_ne.png",
-        "Generated Assets/carrot/carrot_e.png"
+        "sprites/carrot_se.png",
+        "sprites/carrot_s.png",
+        "sprites/carrot_sw.png",
+        "sprites/carrot_w.png",
+        "sprites/carrot_nw.png",
+        "sprites/carrot_n.png",
+        "sprites/carrot_ne.png",
+        "sprites/carrot_e.png"
       ]
     },
     {
@@ -325,14 +325,14 @@
         0
       ],
       "sprites": [
-        "Generated Assets/chest/chest_se.png",
-        "Generated Assets/chest/chest_s.png",
-        "Generated Assets/chest/chest_sw.png",
-        "Generated Assets/chest/chest_w.png",
-        "Generated Assets/chest/chest_nw.png",
-        "Generated Assets/chest/chest_n.png",
-        "Generated Assets/chest/chest_ne.png",
-        "Generated Assets/chest/chest_e.png"
+        "sprites/chest_se.png",
+        "sprites/chest_s.png",
+        "sprites/chest_sw.png",
+        "sprites/chest_w.png",
+        "sprites/chest_nw.png",
+        "sprites/chest_n.png",
+        "sprites/chest_ne.png",
+        "sprites/chest_e.png"
       ]
     },
     {
@@ -348,14 +348,14 @@
       "support_anchors": {},
       "containment_anchor": null,
       "sprites": [
-        "Generated Assets/coal/coal_se.png",
-        "Generated Assets/coal/coal_s.png",
-        "Generated Assets/coal/coal_sw.png",
-        "Generated Assets/coal/coal_w.png",
-        "Generated Assets/coal/coal_nw.png",
-        "Generated Assets/coal/coal_n.png",
-        "Generated Assets/coal/coal_ne.png",
-        "Generated Assets/coal/coal_e.png"
+        "sprites/coal_se.png",
+        "sprites/coal_s.png",
+        "sprites/coal_sw.png",
+        "sprites/coal_w.png",
+        "sprites/coal_nw.png",
+        "sprites/coal_n.png",
+        "sprites/coal_ne.png",
+        "sprites/coal_e.png"
       ]
     },
     {
@@ -371,14 +371,14 @@
       "support_anchors": {},
       "containment_anchor": null,
       "sprites": [
-        "Generated Assets/copper_ore/copper_ore_se.png",
-        "Generated Assets/copper_ore/copper_ore_s.png",
-        "Generated Assets/copper_ore/copper_ore_sw.png",
-        "Generated Assets/copper_ore/copper_ore_w.png",
-        "Generated Assets/copper_ore/copper_ore_nw.png",
-        "Generated Assets/copper_ore/copper_ore_n.png",
-        "Generated Assets/copper_ore/copper_ore_ne.png",
-        "Generated Assets/copper_ore/copper_ore_e.png"
+        "sprites/copper_ore_se.png",
+        "sprites/copper_ore_s.png",
+        "sprites/copper_ore_sw.png",
+        "sprites/copper_ore_w.png",
+        "sprites/copper_ore_nw.png",
+        "sprites/copper_ore_n.png",
+        "sprites/copper_ore_ne.png",
+        "sprites/copper_ore_e.png"
       ]
     },
     {
@@ -398,14 +398,14 @@
         0
       ],
       "sprites": [
-        "Generated Assets/crate/crate_se.png",
-        "Generated Assets/crate/crate_s.png",
-        "Generated Assets/crate/crate_sw.png",
-        "Generated Assets/crate/crate_w.png",
-        "Generated Assets/crate/crate_nw.png",
-        "Generated Assets/crate/crate_n.png",
-        "Generated Assets/crate/crate_ne.png",
-        "Generated Assets/crate/crate_e.png"
+        "sprites/crate_se.png",
+        "sprites/crate_s.png",
+        "sprites/crate_sw.png",
+        "sprites/crate_w.png",
+        "sprites/crate_nw.png",
+        "sprites/crate_n.png",
+        "sprites/crate_ne.png",
+        "sprites/crate_e.png"
       ]
     },
     {
@@ -427,14 +427,14 @@
       "support_anchors": {},
       "containment_anchor": null,
       "sprites": [
-        "Generated Assets/dagger/dagger_se.png",
-        "Generated Assets/dagger/dagger_s.png",
-        "Generated Assets/dagger/dagger_sw.png",
-        "Generated Assets/dagger/dagger_w.png",
-        "Generated Assets/dagger/dagger_nw.png",
-        "Generated Assets/dagger/dagger_n.png",
-        "Generated Assets/dagger/dagger_ne.png",
-        "Generated Assets/dagger/dagger_e.png"
+        "sprites/dagger_se.png",
+        "sprites/dagger_s.png",
+        "sprites/dagger_sw.png",
+        "sprites/dagger_w.png",
+        "sprites/dagger_nw.png",
+        "sprites/dagger_n.png",
+        "sprites/dagger_ne.png",
+        "sprites/dagger_e.png"
       ]
     },
     {
@@ -450,14 +450,14 @@
       "support_anchors": {},
       "containment_anchor": null,
       "sprites": [
-        "Generated Assets/fish/fish_se.png",
-        "Generated Assets/fish/fish_s.png",
-        "Generated Assets/fish/fish_sw.png",
-        "Generated Assets/fish/fish_w.png",
-        "Generated Assets/fish/fish_nw.png",
-        "Generated Assets/fish/fish_n.png",
-        "Generated Assets/fish/fish_ne.png",
-        "Generated Assets/fish/fish_e.png"
+        "sprites/fish_se.png",
+        "sprites/fish_s.png",
+        "sprites/fish_sw.png",
+        "sprites/fish_w.png",
+        "sprites/fish_nw.png",
+        "sprites/fish_n.png",
+        "sprites/fish_ne.png",
+        "sprites/fish_e.png"
       ]
     },
     {
@@ -479,14 +479,14 @@
       "support_anchors": {},
       "containment_anchor": null,
       "sprites": [
-        "Generated Assets/fishing_rod/fishing_rod_se.png",
-        "Generated Assets/fishing_rod/fishing_rod_s.png",
-        "Generated Assets/fishing_rod/fishing_rod_sw.png",
-        "Generated Assets/fishing_rod/fishing_rod_w.png",
-        "Generated Assets/fishing_rod/fishing_rod_nw.png",
-        "Generated Assets/fishing_rod/fishing_rod_n.png",
-        "Generated Assets/fishing_rod/fishing_rod_ne.png",
-        "Generated Assets/fishing_rod/fishing_rod_e.png"
+        "sprites/fishing_rod_se.png",
+        "sprites/fishing_rod_s.png",
+        "sprites/fishing_rod_sw.png",
+        "sprites/fishing_rod_w.png",
+        "sprites/fishing_rod_nw.png",
+        "sprites/fishing_rod_n.png",
+        "sprites/fishing_rod_ne.png",
+        "sprites/fishing_rod_e.png"
       ]
     },
     {
@@ -508,14 +508,14 @@
       "support_anchors": {},
       "containment_anchor": null,
       "sprites": [
-        "Generated Assets/hammer/hammer_se.png",
-        "Generated Assets/hammer/hammer_s.png",
-        "Generated Assets/hammer/hammer_sw.png",
-        "Generated Assets/hammer/hammer_w.png",
-        "Generated Assets/hammer/hammer_nw.png",
-        "Generated Assets/hammer/hammer_n.png",
-        "Generated Assets/hammer/hammer_ne.png",
-        "Generated Assets/hammer/hammer_e.png"
+        "sprites/hammer_se.png",
+        "sprites/hammer_s.png",
+        "sprites/hammer_sw.png",
+        "sprites/hammer_w.png",
+        "sprites/hammer_nw.png",
+        "sprites/hammer_n.png",
+        "sprites/hammer_ne.png",
+        "sprites/hammer_e.png"
       ]
     },
     {
@@ -542,14 +542,14 @@
       "support_anchors": {},
       "containment_anchor": null,
       "sprites": [
-        "Generated Assets/hoe/hoe_se.png",
-        "Generated Assets/hoe/hoe_s.png",
-        "Generated Assets/hoe/hoe_sw.png",
-        "Generated Assets/hoe/hoe_w.png",
-        "Generated Assets/hoe/hoe_nw.png",
-        "Generated Assets/hoe/hoe_n.png",
-        "Generated Assets/hoe/hoe_ne.png",
-        "Generated Assets/hoe/hoe_e.png"
+        "sprites/hoe_se.png",
+        "sprites/hoe_s.png",
+        "sprites/hoe_sw.png",
+        "sprites/hoe_w.png",
+        "sprites/hoe_nw.png",
+        "sprites/hoe_n.png",
+        "sprites/hoe_ne.png",
+        "sprites/hoe_e.png"
       ]
     },
     {
@@ -565,14 +565,14 @@
       "support_anchors": {},
       "containment_anchor": null,
       "sprites": [
-        "Generated Assets/iron_ore/iron_ore_se.png",
-        "Generated Assets/iron_ore/iron_ore_s.png",
-        "Generated Assets/iron_ore/iron_ore_sw.png",
-        "Generated Assets/iron_ore/iron_ore_w.png",
-        "Generated Assets/iron_ore/iron_ore_nw.png",
-        "Generated Assets/iron_ore/iron_ore_n.png",
-        "Generated Assets/iron_ore/iron_ore_ne.png",
-        "Generated Assets/iron_ore/iron_ore_e.png"
+        "sprites/iron_ore_se.png",
+        "sprites/iron_ore_s.png",
+        "sprites/iron_ore_sw.png",
+        "sprites/iron_ore_w.png",
+        "sprites/iron_ore_nw.png",
+        "sprites/iron_ore_n.png",
+        "sprites/iron_ore_ne.png",
+        "sprites/iron_ore_e.png"
       ]
     },
     {
@@ -588,14 +588,14 @@
       "support_anchors": {},
       "containment_anchor": null,
       "sprites": [
-        "Generated Assets/lantern/lantern_se.png",
-        "Generated Assets/lantern/lantern_s.png",
-        "Generated Assets/lantern/lantern_sw.png",
-        "Generated Assets/lantern/lantern_w.png",
-        "Generated Assets/lantern/lantern_nw.png",
-        "Generated Assets/lantern/lantern_n.png",
-        "Generated Assets/lantern/lantern_ne.png",
-        "Generated Assets/lantern/lantern_e.png"
+        "sprites/lantern_se.png",
+        "sprites/lantern_s.png",
+        "sprites/lantern_sw.png",
+        "sprites/lantern_w.png",
+        "sprites/lantern_nw.png",
+        "sprites/lantern_n.png",
+        "sprites/lantern_ne.png",
+        "sprites/lantern_e.png"
       ]
     },
     {
@@ -617,14 +617,14 @@
       },
       "containment_anchor": null,
       "sprites": [
-        "Generated Assets/log/log_se.png",
-        "Generated Assets/log/log_s.png",
-        "Generated Assets/log/log_sw.png",
-        "Generated Assets/log/log_w.png",
-        "Generated Assets/log/log_nw.png",
-        "Generated Assets/log/log_n.png",
-        "Generated Assets/log/log_ne.png",
-        "Generated Assets/log/log_e.png"
+        "sprites/log_se.png",
+        "sprites/log_s.png",
+        "sprites/log_sw.png",
+        "sprites/log_w.png",
+        "sprites/log_nw.png",
+        "sprites/log_n.png",
+        "sprites/log_ne.png",
+        "sprites/log_e.png"
       ]
     },
     {
@@ -646,14 +646,14 @@
       "support_anchors": {},
       "containment_anchor": null,
       "sprites": [
-        "Generated Assets/mace/mace_se.png",
-        "Generated Assets/mace/mace_s.png",
-        "Generated Assets/mace/mace_sw.png",
-        "Generated Assets/mace/mace_w.png",
-        "Generated Assets/mace/mace_nw.png",
-        "Generated Assets/mace/mace_n.png",
-        "Generated Assets/mace/mace_ne.png",
-        "Generated Assets/mace/mace_e.png"
+        "sprites/mace_se.png",
+        "sprites/mace_s.png",
+        "sprites/mace_sw.png",
+        "sprites/mace_w.png",
+        "sprites/mace_nw.png",
+        "sprites/mace_n.png",
+        "sprites/mace_ne.png",
+        "sprites/mace_e.png"
       ]
     },
     {
@@ -669,14 +669,14 @@
       "support_anchors": {},
       "containment_anchor": null,
       "sprites": [
-        "Generated Assets/meat/meat_se.png",
-        "Generated Assets/meat/meat_s.png",
-        "Generated Assets/meat/meat_sw.png",
-        "Generated Assets/meat/meat_w.png",
-        "Generated Assets/meat/meat_nw.png",
-        "Generated Assets/meat/meat_n.png",
-        "Generated Assets/meat/meat_ne.png",
-        "Generated Assets/meat/meat_e.png"
+        "sprites/meat_se.png",
+        "sprites/meat_s.png",
+        "sprites/meat_sw.png",
+        "sprites/meat_w.png",
+        "sprites/meat_nw.png",
+        "sprites/meat_n.png",
+        "sprites/meat_ne.png",
+        "sprites/meat_e.png"
       ]
     },
     {
@@ -698,14 +698,14 @@
       "support_anchors": {},
       "containment_anchor": null,
       "sprites": [
-        "Generated Assets/mug/mug_se.png",
-        "Generated Assets/mug/mug_s.png",
-        "Generated Assets/mug/mug_sw.png",
-        "Generated Assets/mug/mug_w.png",
-        "Generated Assets/mug/mug_nw.png",
-        "Generated Assets/mug/mug_n.png",
-        "Generated Assets/mug/mug_ne.png",
-        "Generated Assets/mug/mug_e.png"
+        "sprites/mug_se.png",
+        "sprites/mug_s.png",
+        "sprites/mug_sw.png",
+        "sprites/mug_w.png",
+        "sprites/mug_nw.png",
+        "sprites/mug_n.png",
+        "sprites/mug_ne.png",
+        "sprites/mug_e.png"
       ]
     },
     {
@@ -732,14 +732,14 @@
       "support_anchors": {},
       "containment_anchor": null,
       "sprites": [
-        "Generated Assets/pickaxe/pickaxe_se.png",
-        "Generated Assets/pickaxe/pickaxe_s.png",
-        "Generated Assets/pickaxe/pickaxe_sw.png",
-        "Generated Assets/pickaxe/pickaxe_w.png",
-        "Generated Assets/pickaxe/pickaxe_nw.png",
-        "Generated Assets/pickaxe/pickaxe_n.png",
-        "Generated Assets/pickaxe/pickaxe_ne.png",
-        "Generated Assets/pickaxe/pickaxe_e.png"
+        "sprites/pickaxe_se.png",
+        "sprites/pickaxe_s.png",
+        "sprites/pickaxe_sw.png",
+        "sprites/pickaxe_w.png",
+        "sprites/pickaxe_nw.png",
+        "sprites/pickaxe_n.png",
+        "sprites/pickaxe_ne.png",
+        "sprites/pickaxe_e.png"
       ]
     },
     {
@@ -761,14 +761,14 @@
       },
       "containment_anchor": null,
       "sprites": [
-        "Generated Assets/plate/plate_se.png",
-        "Generated Assets/plate/plate_s.png",
-        "Generated Assets/plate/plate_sw.png",
-        "Generated Assets/plate/plate_w.png",
-        "Generated Assets/plate/plate_nw.png",
-        "Generated Assets/plate/plate_n.png",
-        "Generated Assets/plate/plate_ne.png",
-        "Generated Assets/plate/plate_e.png"
+        "sprites/plate_se.png",
+        "sprites/plate_s.png",
+        "sprites/plate_sw.png",
+        "sprites/plate_w.png",
+        "sprites/plate_nw.png",
+        "sprites/plate_n.png",
+        "sprites/plate_ne.png",
+        "sprites/plate_e.png"
       ]
     },
     {
@@ -784,14 +784,14 @@
       "support_anchors": {},
       "containment_anchor": null,
       "sprites": [
-        "Generated Assets/potato/potato_se.png",
-        "Generated Assets/potato/potato_s.png",
-        "Generated Assets/potato/potato_sw.png",
-        "Generated Assets/potato/potato_w.png",
-        "Generated Assets/potato/potato_nw.png",
-        "Generated Assets/potato/potato_n.png",
-        "Generated Assets/potato/potato_ne.png",
-        "Generated Assets/potato/potato_e.png"
+        "sprites/potato_se.png",
+        "sprites/potato_s.png",
+        "sprites/potato_sw.png",
+        "sprites/potato_w.png",
+        "sprites/potato_nw.png",
+        "sprites/potato_n.png",
+        "sprites/potato_ne.png",
+        "sprites/potato_e.png"
       ]
     },
     {
@@ -811,14 +811,14 @@
         0
       ],
       "sprites": [
-        "Generated Assets/sack/sack_se.png",
-        "Generated Assets/sack/sack_s.png",
-        "Generated Assets/sack/sack_sw.png",
-        "Generated Assets/sack/sack_w.png",
-        "Generated Assets/sack/sack_nw.png",
-        "Generated Assets/sack/sack_n.png",
-        "Generated Assets/sack/sack_ne.png",
-        "Generated Assets/sack/sack_e.png"
+        "sprites/sack_se.png",
+        "sprites/sack_s.png",
+        "sprites/sack_sw.png",
+        "sprites/sack_w.png",
+        "sprites/sack_nw.png",
+        "sprites/sack_n.png",
+        "sprites/sack_ne.png",
+        "sprites/sack_e.png"
       ]
     },
     {
@@ -840,14 +840,14 @@
       "support_anchors": {},
       "containment_anchor": null,
       "sprites": [
-        "Generated Assets/shield/shield_se.png",
-        "Generated Assets/shield/shield_s.png",
-        "Generated Assets/shield/shield_sw.png",
-        "Generated Assets/shield/shield_w.png",
-        "Generated Assets/shield/shield_nw.png",
-        "Generated Assets/shield/shield_n.png",
-        "Generated Assets/shield/shield_ne.png",
-        "Generated Assets/shield/shield_e.png"
+        "sprites/shield_se.png",
+        "sprites/shield_s.png",
+        "sprites/shield_sw.png",
+        "sprites/shield_w.png",
+        "sprites/shield_nw.png",
+        "sprites/shield_n.png",
+        "sprites/shield_ne.png",
+        "sprites/shield_e.png"
       ]
     },
     {
@@ -874,14 +874,14 @@
       "support_anchors": {},
       "containment_anchor": null,
       "sprites": [
-        "Generated Assets/shovel/shovel_se.png",
-        "Generated Assets/shovel/shovel_s.png",
-        "Generated Assets/shovel/shovel_sw.png",
-        "Generated Assets/shovel/shovel_w.png",
-        "Generated Assets/shovel/shovel_nw.png",
-        "Generated Assets/shovel/shovel_n.png",
-        "Generated Assets/shovel/shovel_ne.png",
-        "Generated Assets/shovel/shovel_e.png"
+        "sprites/shovel_se.png",
+        "sprites/shovel_s.png",
+        "sprites/shovel_sw.png",
+        "sprites/shovel_w.png",
+        "sprites/shovel_nw.png",
+        "sprites/shovel_n.png",
+        "sprites/shovel_ne.png",
+        "sprites/shovel_e.png"
       ]
     },
     {
@@ -903,14 +903,14 @@
       "support_anchors": {},
       "containment_anchor": null,
       "sprites": [
-        "Generated Assets/sickle/sickle_se.png",
-        "Generated Assets/sickle/sickle_s.png",
-        "Generated Assets/sickle/sickle_sw.png",
-        "Generated Assets/sickle/sickle_w.png",
-        "Generated Assets/sickle/sickle_nw.png",
-        "Generated Assets/sickle/sickle_n.png",
-        "Generated Assets/sickle/sickle_ne.png",
-        "Generated Assets/sickle/sickle_e.png"
+        "sprites/sickle_se.png",
+        "sprites/sickle_s.png",
+        "sprites/sickle_sw.png",
+        "sprites/sickle_w.png",
+        "sprites/sickle_nw.png",
+        "sprites/sickle_n.png",
+        "sprites/sickle_ne.png",
+        "sprites/sickle_e.png"
       ]
     },
     {
@@ -937,14 +937,14 @@
       "support_anchors": {},
       "containment_anchor": null,
       "sprites": [
-        "Generated Assets/spear/spear_se.png",
-        "Generated Assets/spear/spear_s.png",
-        "Generated Assets/spear/spear_sw.png",
-        "Generated Assets/spear/spear_w.png",
-        "Generated Assets/spear/spear_nw.png",
-        "Generated Assets/spear/spear_n.png",
-        "Generated Assets/spear/spear_ne.png",
-        "Generated Assets/spear/spear_e.png"
+        "sprites/spear_se.png",
+        "sprites/spear_s.png",
+        "sprites/spear_sw.png",
+        "sprites/spear_w.png",
+        "sprites/spear_nw.png",
+        "sprites/spear_n.png",
+        "sprites/spear_ne.png",
+        "sprites/spear_e.png"
       ]
     },
     {
@@ -966,14 +966,14 @@
       "support_anchors": {},
       "containment_anchor": null,
       "sprites": [
-        "Generated Assets/spoon/spoon_se.png",
-        "Generated Assets/spoon/spoon_s.png",
-        "Generated Assets/spoon/spoon_sw.png",
-        "Generated Assets/spoon/spoon_w.png",
-        "Generated Assets/spoon/spoon_nw.png",
-        "Generated Assets/spoon/spoon_n.png",
-        "Generated Assets/spoon/spoon_ne.png",
-        "Generated Assets/spoon/spoon_e.png"
+        "sprites/spoon_se.png",
+        "sprites/spoon_s.png",
+        "sprites/spoon_sw.png",
+        "sprites/spoon_w.png",
+        "sprites/spoon_nw.png",
+        "sprites/spoon_n.png",
+        "sprites/spoon_ne.png",
+        "sprites/spoon_e.png"
       ]
     },
     {
@@ -989,14 +989,14 @@
       "support_anchors": {},
       "containment_anchor": null,
       "sprites": [
-        "Generated Assets/stone/stone_se.png",
-        "Generated Assets/stone/stone_s.png",
-        "Generated Assets/stone/stone_sw.png",
-        "Generated Assets/stone/stone_w.png",
-        "Generated Assets/stone/stone_nw.png",
-        "Generated Assets/stone/stone_n.png",
-        "Generated Assets/stone/stone_ne.png",
-        "Generated Assets/stone/stone_e.png"
+        "sprites/stone_se.png",
+        "sprites/stone_s.png",
+        "sprites/stone_sw.png",
+        "sprites/stone_w.png",
+        "sprites/stone_nw.png",
+        "sprites/stone_n.png",
+        "sprites/stone_ne.png",
+        "sprites/stone_e.png"
       ]
     },
     {
@@ -1018,14 +1018,14 @@
       "support_anchors": {},
       "containment_anchor": null,
       "sprites": [
-        "Generated Assets/sword/sword_se.png",
-        "Generated Assets/sword/sword_s.png",
-        "Generated Assets/sword/sword_sw.png",
-        "Generated Assets/sword/sword_w.png",
-        "Generated Assets/sword/sword_nw.png",
-        "Generated Assets/sword/sword_n.png",
-        "Generated Assets/sword/sword_ne.png",
-        "Generated Assets/sword/sword_e.png"
+        "sprites/sword_se.png",
+        "sprites/sword_s.png",
+        "sprites/sword_sw.png",
+        "sprites/sword_w.png",
+        "sprites/sword_nw.png",
+        "sprites/sword_n.png",
+        "sprites/sword_ne.png",
+        "sprites/sword_e.png"
       ]
     }
   ]
