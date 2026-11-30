@@ -1,0 +1,18 @@
+PIXEL ART LAB 0.5.4A — UNIVERSAL OBJECT LIBRARY
+
+37 independent procedural objects, 8 directions each (296 transparent PNGs).
+Built with the existing SpriteKiln renderer, approved camera (pitch 38, scale 0.04),
+palette ramps and lighting. No character, skeleton, animation or external image model.
+
+Categories: 7 tools, 6 weapons, 6 resources, 6 food, 6 household, 6 containers.
+Each object has an editable pallab/object@2 spec, local origin, ground anchor,
+dimensions, bounding volume, grips/support/containment anchors and category metadata.
+
+Validation: 37/37 objects, 296/296 directions nonempty, no skeleton data,
+no negative scales, anchors present, dimensions authored consistently.
+Vision (Qwen3-VL, advisory): no model-flagged defects after one fish-tail correction.
+Human visual review is still required before production use.
+
+Do not attach these objects to approved humanoid bones. This collection is isolated
+from production assets. Re-render: venv/bin/python scripts/render.py
+Rebuild package: venv/bin/python scripts/package.py && venv/bin/python scripts/make_package.py

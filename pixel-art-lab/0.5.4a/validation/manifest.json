@@ -1,0 +1,1032 @@
+{
+  "schema": "pixel-art-lab/object-library@1",
+  "experiment": "0.5.4a",
+  "objects": 37,
+  "directions": [
+    "se",
+    "s",
+    "sw",
+    "w",
+    "nw",
+    "n",
+    "ne",
+    "e"
+  ],
+  "sprites": 296,
+  "categories": {
+    "tool": 7,
+    "weapon": 6,
+    "resource": 6,
+    "food": 6,
+    "household": 6,
+    "container": 6
+  },
+  "items": [
+    {
+      "id": "apple",
+      "name": "Apple",
+      "category": "food",
+      "dimensions": [
+        0.22,
+        0.26,
+        0.22
+      ],
+      "grips": {},
+      "support_anchors": {},
+      "containment_anchor": null,
+      "sprites": [
+        "Generated Assets/apple/apple_se.png",
+        "Generated Assets/apple/apple_s.png",
+        "Generated Assets/apple/apple_sw.png",
+        "Generated Assets/apple/apple_w.png",
+        "Generated Assets/apple/apple_nw.png",
+        "Generated Assets/apple/apple_n.png",
+        "Generated Assets/apple/apple_ne.png",
+        "Generated Assets/apple/apple_e.png"
+      ]
+    },
+    {
+      "id": "axe",
+      "name": "Axe",
+      "category": "tool",
+      "dimensions": [
+        0.35,
+        1.0,
+        0.35
+      ],
+      "grips": {
+        "primary": [
+          0,
+          0.1,
+          0
+        ],
+        "secondary": [
+          0,
+          0.34,
+          0
+        ]
+      },
+      "support_anchors": {},
+      "containment_anchor": null,
+      "sprites": [
+        "Generated Assets/axe/axe_se.png",
+        "Generated Assets/axe/axe_s.png",
+        "Generated Assets/axe/axe_sw.png",
+        "Generated Assets/axe/axe_w.png",
+        "Generated Assets/axe/axe_nw.png",
+        "Generated Assets/axe/axe_n.png",
+        "Generated Assets/axe/axe_ne.png",
+        "Generated Assets/axe/axe_e.png"
+      ]
+    },
+    {
+      "id": "barrel",
+      "name": "Barrel",
+      "category": "container",
+      "dimensions": [
+        0.32,
+        0.32,
+        0.32
+      ],
+      "grips": {},
+      "support_anchors": {},
+      "containment_anchor": [
+        0,
+        0.3,
+        0
+      ],
+      "sprites": [
+        "Generated Assets/barrel/barrel_se.png",
+        "Generated Assets/barrel/barrel_s.png",
+        "Generated Assets/barrel/barrel_sw.png",
+        "Generated Assets/barrel/barrel_w.png",
+        "Generated Assets/barrel/barrel_nw.png",
+        "Generated Assets/barrel/barrel_n.png",
+        "Generated Assets/barrel/barrel_ne.png",
+        "Generated Assets/barrel/barrel_e.png"
+      ]
+    },
+    {
+      "id": "basket",
+      "name": "Basket",
+      "category": "container",
+      "dimensions": [
+        0.32,
+        0.34,
+        0.32
+      ],
+      "grips": {},
+      "support_anchors": {},
+      "containment_anchor": [
+        0,
+        0.18,
+        0
+      ],
+      "sprites": [
+        "Generated Assets/basket/basket_se.png",
+        "Generated Assets/basket/basket_s.png",
+        "Generated Assets/basket/basket_sw.png",
+        "Generated Assets/basket/basket_w.png",
+        "Generated Assets/basket/basket_nw.png",
+        "Generated Assets/basket/basket_n.png",
+        "Generated Assets/basket/basket_ne.png",
+        "Generated Assets/basket/basket_e.png"
+      ]
+    },
+    {
+      "id": "bottle",
+      "name": "Bottle",
+      "category": "household",
+      "dimensions": [
+        0.12,
+        0.32,
+        0.12
+      ],
+      "grips": {},
+      "support_anchors": {},
+      "containment_anchor": null,
+      "sprites": [
+        "Generated Assets/bottle/bottle_se.png",
+        "Generated Assets/bottle/bottle_s.png",
+        "Generated Assets/bottle/bottle_sw.png",
+        "Generated Assets/bottle/bottle_w.png",
+        "Generated Assets/bottle/bottle_nw.png",
+        "Generated Assets/bottle/bottle_n.png",
+        "Generated Assets/bottle/bottle_ne.png",
+        "Generated Assets/bottle/bottle_e.png"
+      ]
+    },
+    {
+      "id": "bow",
+      "name": "Bow",
+      "category": "weapon",
+      "dimensions": [
+        0.2,
+        1.1,
+        0.1
+      ],
+      "grips": {
+        "primary": [
+          0.04,
+          0.55,
+          0
+        ]
+      },
+      "support_anchors": {},
+      "containment_anchor": null,
+      "sprites": [
+        "Generated Assets/bow/bow_se.png",
+        "Generated Assets/bow/bow_s.png",
+        "Generated Assets/bow/bow_sw.png",
+        "Generated Assets/bow/bow_w.png",
+        "Generated Assets/bow/bow_nw.png",
+        "Generated Assets/bow/bow_n.png",
+        "Generated Assets/bow/bow_ne.png",
+        "Generated Assets/bow/bow_e.png"
+      ]
+    },
+    {
+      "id": "bowl",
+      "name": "Bowl",
+      "category": "household",
+      "dimensions": [
+        0.32,
+        0.2,
+        0.32
+      ],
+      "grips": {},
+      "support_anchors": {},
+      "containment_anchor": [
+        0,
+        0.12,
+        0
+      ],
+      "sprites": [
+        "Generated Assets/bowl/bowl_se.png",
+        "Generated Assets/bowl/bowl_s.png",
+        "Generated Assets/bowl/bowl_sw.png",
+        "Generated Assets/bowl/bowl_w.png",
+        "Generated Assets/bowl/bowl_nw.png",
+        "Generated Assets/bowl/bowl_n.png",
+        "Generated Assets/bowl/bowl_ne.png",
+        "Generated Assets/bowl/bowl_e.png"
+      ]
+    },
+    {
+      "id": "branch",
+      "name": "Branch",
+      "category": "resource",
+      "dimensions": [
+        0.6,
+        0.25,
+        0.1
+      ],
+      "grips": {},
+      "support_anchors": {},
+      "containment_anchor": null,
+      "sprites": [
+        "Generated Assets/branch/branch_se.png",
+        "Generated Assets/branch/branch_s.png",
+        "Generated Assets/branch/branch_sw.png",
+        "Generated Assets/branch/branch_w.png",
+        "Generated Assets/branch/branch_nw.png",
+        "Generated Assets/branch/branch_n.png",
+        "Generated Assets/branch/branch_ne.png",
+        "Generated Assets/branch/branch_e.png"
+      ]
+    },
+    {
+      "id": "bread",
+      "name": "Bread",
+      "category": "food",
+      "dimensions": [
+        0.4,
+        0.16,
+        0.22
+      ],
+      "grips": {},
+      "support_anchors": {},
+      "containment_anchor": null,
+      "sprites": [
+        "Generated Assets/bread/bread_se.png",
+        "Generated Assets/bread/bread_s.png",
+        "Generated Assets/bread/bread_sw.png",
+        "Generated Assets/bread/bread_w.png",
+        "Generated Assets/bread/bread_nw.png",
+        "Generated Assets/bread/bread_n.png",
+        "Generated Assets/bread/bread_ne.png",
+        "Generated Assets/bread/bread_e.png"
+      ]
+    },
+    {
+      "id": "bucket",
+      "name": "Bucket",
+      "category": "container",
+      "dimensions": [
+        0.24,
+        0.3,
+        0.24
+      ],
+      "grips": {},
+      "support_anchors": {},
+      "containment_anchor": [
+        0,
+        0.18,
+        0
+      ],
+      "sprites": [
+        "Generated Assets/bucket/bucket_se.png",
+        "Generated Assets/bucket/bucket_s.png",
+        "Generated Assets/bucket/bucket_sw.png",
+        "Generated Assets/bucket/bucket_w.png",
+        "Generated Assets/bucket/bucket_nw.png",
+        "Generated Assets/bucket/bucket_n.png",
+        "Generated Assets/bucket/bucket_ne.png",
+        "Generated Assets/bucket/bucket_e.png"
+      ]
+    },
+    {
+      "id": "carrot",
+      "name": "Carrot",
+      "category": "food",
+      "dimensions": [
+        0.12,
+        0.3,
+        0.1
+      ],
+      "grips": {},
+      "support_anchors": {},
+      "containment_anchor": null,
+      "sprites": [
+        "Generated Assets/carrot/carrot_se.png",
+        "Generated Assets/carrot/carrot_s.png",
+        "Generated Assets/carrot/carrot_sw.png",
+        "Generated Assets/carrot/carrot_w.png",
+        "Generated Assets/carrot/carrot_nw.png",
+        "Generated Assets/carrot/carrot_n.png",
+        "Generated Assets/carrot/carrot_ne.png",
+        "Generated Assets/carrot/carrot_e.png"
+      ]
+    },
+    {
+      "id": "chest",
+      "name": "Chest",
+      "category": "container",
+      "dimensions": [
+        0.44,
+        0.32,
+        0.32
+      ],
+      "grips": {},
+      "support_anchors": {},
+      "containment_anchor": [
+        0,
+        0.24,
+        0
+      ],
+      "sprites": [
+        "Generated Assets/chest/chest_se.png",
+        "Generated Assets/chest/chest_s.png",
+        "Generated Assets/chest/chest_sw.png",
+        "Generated Assets/chest/chest_w.png",
+        "Generated Assets/chest/chest_nw.png",
+        "Generated Assets/chest/chest_n.png",
+        "Generated Assets/chest/chest_ne.png",
+        "Generated Assets/chest/chest_e.png"
+      ]
+    },
+    {
+      "id": "coal",
+      "name": "Coal",
+      "category": "resource",
+      "dimensions": [
+        0.35,
+        0.2,
+        0.3
+      ],
+      "grips": {},
+      "support_anchors": {},
+      "containment_anchor": null,
+      "sprites": [
+        "Generated Assets/coal/coal_se.png",
+        "Generated Assets/coal/coal_s.png",
+        "Generated Assets/coal/coal_sw.png",
+        "Generated Assets/coal/coal_w.png",
+        "Generated Assets/coal/coal_nw.png",
+        "Generated Assets/coal/coal_n.png",
+        "Generated Assets/coal/coal_ne.png",
+        "Generated Assets/coal/coal_e.png"
+      ]
+    },
+    {
+      "id": "copper_ore",
+      "name": "Copper Ore",
+      "category": "resource",
+      "dimensions": [
+        0.4,
+        0.2,
+        0.3
+      ],
+      "grips": {},
+      "support_anchors": {},
+      "containment_anchor": null,
+      "sprites": [
+        "Generated Assets/copper_ore/copper_ore_se.png",
+        "Generated Assets/copper_ore/copper_ore_s.png",
+        "Generated Assets/copper_ore/copper_ore_sw.png",
+        "Generated Assets/copper_ore/copper_ore_w.png",
+        "Generated Assets/copper_ore/copper_ore_nw.png",
+        "Generated Assets/copper_ore/copper_ore_n.png",
+        "Generated Assets/copper_ore/copper_ore_ne.png",
+        "Generated Assets/copper_ore/copper_ore_e.png"
+      ]
+    },
+    {
+      "id": "crate",
+      "name": "Crate",
+      "category": "container",
+      "dimensions": [
+        0.4,
+        0.3,
+        0.4
+      ],
+      "grips": {},
+      "support_anchors": {},
+      "containment_anchor": [
+        0,
+        0.28,
+        0
+      ],
+      "sprites": [
+        "Generated Assets/crate/crate_se.png",
+        "Generated Assets/crate/crate_s.png",
+        "Generated Assets/crate/crate_sw.png",
+        "Generated Assets/crate/crate_w.png",
+        "Generated Assets/crate/crate_nw.png",
+        "Generated Assets/crate/crate_n.png",
+        "Generated Assets/crate/crate_ne.png",
+        "Generated Assets/crate/crate_e.png"
+      ]
+    },
+    {
+      "id": "dagger",
+      "name": "Dagger",
+      "category": "weapon",
+      "dimensions": [
+        0.2,
+        0.6,
+        0.08
+      ],
+      "grips": {
+        "primary": [
+          0,
+          0.04,
+          0
+        ]
+      },
+      "support_anchors": {},
+      "containment_anchor": null,
+      "sprites": [
+        "Generated Assets/dagger/dagger_se.png",
+        "Generated Assets/dagger/dagger_s.png",
+        "Generated Assets/dagger/dagger_sw.png",
+        "Generated Assets/dagger/dagger_w.png",
+        "Generated Assets/dagger/dagger_nw.png",
+        "Generated Assets/dagger/dagger_n.png",
+        "Generated Assets/dagger/dagger_ne.png",
+        "Generated Assets/dagger/dagger_e.png"
+      ]
+    },
+    {
+      "id": "fish",
+      "name": "Fish",
+      "category": "food",
+      "dimensions": [
+        0.4,
+        0.16,
+        0.1
+      ],
+      "grips": {},
+      "support_anchors": {},
+      "containment_anchor": null,
+      "sprites": [
+        "Generated Assets/fish/fish_se.png",
+        "Generated Assets/fish/fish_s.png",
+        "Generated Assets/fish/fish_sw.png",
+        "Generated Assets/fish/fish_w.png",
+        "Generated Assets/fish/fish_nw.png",
+        "Generated Assets/fish/fish_n.png",
+        "Generated Assets/fish/fish_ne.png",
+        "Generated Assets/fish/fish_e.png"
+      ]
+    },
+    {
+      "id": "fishing_rod",
+      "name": "Fishing Rod",
+      "category": "tool",
+      "dimensions": [
+        0.2,
+        1.3,
+        0.2
+      ],
+      "grips": {
+        "primary": [
+          0,
+          0.1,
+          0
+        ]
+      },
+      "support_anchors": {},
+      "containment_anchor": null,
+      "sprites": [
+        "Generated Assets/fishing_rod/fishing_rod_se.png",
+        "Generated Assets/fishing_rod/fishing_rod_s.png",
+        "Generated Assets/fishing_rod/fishing_rod_sw.png",
+        "Generated Assets/fishing_rod/fishing_rod_w.png",
+        "Generated Assets/fishing_rod/fishing_rod_nw.png",
+        "Generated Assets/fishing_rod/fishing_rod_n.png",
+        "Generated Assets/fishing_rod/fishing_rod_ne.png",
+        "Generated Assets/fishing_rod/fishing_rod_e.png"
+      ]
+    },
+    {
+      "id": "hammer",
+      "name": "Hammer",
+      "category": "tool",
+      "dimensions": [
+        0.4,
+        0.9,
+        0.25
+      ],
+      "grips": {
+        "primary": [
+          0,
+          0.1,
+          0
+        ]
+      },
+      "support_anchors": {},
+      "containment_anchor": null,
+      "sprites": [
+        "Generated Assets/hammer/hammer_se.png",
+        "Generated Assets/hammer/hammer_s.png",
+        "Generated Assets/hammer/hammer_sw.png",
+        "Generated Assets/hammer/hammer_w.png",
+        "Generated Assets/hammer/hammer_nw.png",
+        "Generated Assets/hammer/hammer_n.png",
+        "Generated Assets/hammer/hammer_ne.png",
+        "Generated Assets/hammer/hammer_e.png"
+      ]
+    },
+    {
+      "id": "hoe",
+      "name": "Hoe",
+      "category": "tool",
+      "dimensions": [
+        0.3,
+        1.0,
+        0.3
+      ],
+      "grips": {
+        "primary": [
+          0,
+          0.15,
+          0
+        ],
+        "secondary": [
+          0,
+          0.5,
+          0
+        ]
+      },
+      "support_anchors": {},
+      "containment_anchor": null,
+      "sprites": [
+        "Generated Assets/hoe/hoe_se.png",
+        "Generated Assets/hoe/hoe_s.png",
+        "Generated Assets/hoe/hoe_sw.png",
+        "Generated Assets/hoe/hoe_w.png",
+        "Generated Assets/hoe/hoe_nw.png",
+        "Generated Assets/hoe/hoe_n.png",
+        "Generated Assets/hoe/hoe_ne.png",
+        "Generated Assets/hoe/hoe_e.png"
+      ]
+    },
+    {
+      "id": "iron_ore",
+      "name": "Iron Ore",
+      "category": "resource",
+      "dimensions": [
+        0.4,
+        0.2,
+        0.3
+      ],
+      "grips": {},
+      "support_anchors": {},
+      "containment_anchor": null,
+      "sprites": [
+        "Generated Assets/iron_ore/iron_ore_se.png",
+        "Generated Assets/iron_ore/iron_ore_s.png",
+        "Generated Assets/iron_ore/iron_ore_sw.png",
+        "Generated Assets/iron_ore/iron_ore_w.png",
+        "Generated Assets/iron_ore/iron_ore_nw.png",
+        "Generated Assets/iron_ore/iron_ore_n.png",
+        "Generated Assets/iron_ore/iron_ore_ne.png",
+        "Generated Assets/iron_ore/iron_ore_e.png"
+      ]
+    },
+    {
+      "id": "lantern",
+      "name": "Lantern",
+      "category": "household",
+      "dimensions": [
+        0.2,
+        0.36,
+        0.2
+      ],
+      "grips": {},
+      "support_anchors": {},
+      "containment_anchor": null,
+      "sprites": [
+        "Generated Assets/lantern/lantern_se.png",
+        "Generated Assets/lantern/lantern_s.png",
+        "Generated Assets/lantern/lantern_sw.png",
+        "Generated Assets/lantern/lantern_w.png",
+        "Generated Assets/lantern/lantern_nw.png",
+        "Generated Assets/lantern/lantern_n.png",
+        "Generated Assets/lantern/lantern_ne.png",
+        "Generated Assets/lantern/lantern_e.png"
+      ]
+    },
+    {
+      "id": "log",
+      "name": "Log",
+      "category": "resource",
+      "dimensions": [
+        0.7,
+        0.25,
+        0.25
+      ],
+      "grips": {},
+      "support_anchors": {
+        "ground": [
+          0,
+          0,
+          0
+        ]
+      },
+      "containment_anchor": null,
+      "sprites": [
+        "Generated Assets/log/log_se.png",
+        "Generated Assets/log/log_s.png",
+        "Generated Assets/log/log_sw.png",
+        "Generated Assets/log/log_w.png",
+        "Generated Assets/log/log_nw.png",
+        "Generated Assets/log/log_n.png",
+        "Generated Assets/log/log_ne.png",
+        "Generated Assets/log/log_e.png"
+      ]
+    },
+    {
+      "id": "mace",
+      "name": "Mace",
+      "category": "weapon",
+      "dimensions": [
+        0.3,
+        0.95,
+        0.3
+      ],
+      "grips": {
+        "primary": [
+          0,
+          0.1,
+          0
+        ]
+      },
+      "support_anchors": {},
+      "containment_anchor": null,
+      "sprites": [
+        "Generated Assets/mace/mace_se.png",
+        "Generated Assets/mace/mace_s.png",
+        "Generated Assets/mace/mace_sw.png",
+        "Generated Assets/mace/mace_w.png",
+        "Generated Assets/mace/mace_nw.png",
+        "Generated Assets/mace/mace_n.png",
+        "Generated Assets/mace/mace_ne.png",
+        "Generated Assets/mace/mace_e.png"
+      ]
+    },
+    {
+      "id": "meat",
+      "name": "Meat",
+      "category": "food",
+      "dimensions": [
+        0.35,
+        0.16,
+        0.2
+      ],
+      "grips": {},
+      "support_anchors": {},
+      "containment_anchor": null,
+      "sprites": [
+        "Generated Assets/meat/meat_se.png",
+        "Generated Assets/meat/meat_s.png",
+        "Generated Assets/meat/meat_sw.png",
+        "Generated Assets/meat/meat_w.png",
+        "Generated Assets/meat/meat_nw.png",
+        "Generated Assets/meat/meat_n.png",
+        "Generated Assets/meat/meat_ne.png",
+        "Generated Assets/meat/meat_e.png"
+      ]
+    },
+    {
+      "id": "mug",
+      "name": "Mug",
+      "category": "household",
+      "dimensions": [
+        0.18,
+        0.18,
+        0.14
+      ],
+      "grips": {
+        "primary": [
+          0.08,
+          0.1,
+          0
+        ]
+      },
+      "support_anchors": {},
+      "containment_anchor": null,
+      "sprites": [
+        "Generated Assets/mug/mug_se.png",
+        "Generated Assets/mug/mug_s.png",
+        "Generated Assets/mug/mug_sw.png",
+        "Generated Assets/mug/mug_w.png",
+        "Generated Assets/mug/mug_nw.png",
+        "Generated Assets/mug/mug_n.png",
+        "Generated Assets/mug/mug_ne.png",
+        "Generated Assets/mug/mug_e.png"
+      ]
+    },
+    {
+      "id": "pickaxe",
+      "name": "Pickaxe",
+      "category": "tool",
+      "dimensions": [
+        0.7,
+        1.0,
+        0.3
+      ],
+      "grips": {
+        "primary": [
+          0,
+          0.1,
+          0
+        ],
+        "secondary": [
+          0,
+          0.34,
+          0
+        ]
+      },
+      "support_anchors": {},
+      "containment_anchor": null,
+      "sprites": [
+        "Generated Assets/pickaxe/pickaxe_se.png",
+        "Generated Assets/pickaxe/pickaxe_s.png",
+        "Generated Assets/pickaxe/pickaxe_sw.png",
+        "Generated Assets/pickaxe/pickaxe_w.png",
+        "Generated Assets/pickaxe/pickaxe_nw.png",
+        "Generated Assets/pickaxe/pickaxe_n.png",
+        "Generated Assets/pickaxe/pickaxe_ne.png",
+        "Generated Assets/pickaxe/pickaxe_e.png"
+      ]
+    },
+    {
+      "id": "plate",
+      "name": "Plate",
+      "category": "household",
+      "dimensions": [
+        0.36,
+        0.06,
+        0.36
+      ],
+      "grips": {},
+      "support_anchors": {
+        "primary": [
+          0,
+          0.05,
+          0
+        ]
+      },
+      "containment_anchor": null,
+      "sprites": [
+        "Generated Assets/plate/plate_se.png",
+        "Generated Assets/plate/plate_s.png",
+        "Generated Assets/plate/plate_sw.png",
+        "Generated Assets/plate/plate_w.png",
+        "Generated Assets/plate/plate_nw.png",
+        "Generated Assets/plate/plate_n.png",
+        "Generated Assets/plate/plate_ne.png",
+        "Generated Assets/plate/plate_e.png"
+      ]
+    },
+    {
+      "id": "potato",
+      "name": "Potato",
+      "category": "food",
+      "dimensions": [
+        0.28,
+        0.16,
+        0.22
+      ],
+      "grips": {},
+      "support_anchors": {},
+      "containment_anchor": null,
+      "sprites": [
+        "Generated Assets/potato/potato_se.png",
+        "Generated Assets/potato/potato_s.png",
+        "Generated Assets/potato/potato_sw.png",
+        "Generated Assets/potato/potato_w.png",
+        "Generated Assets/potato/potato_nw.png",
+        "Generated Assets/potato/potato_n.png",
+        "Generated Assets/potato/potato_ne.png",
+        "Generated Assets/potato/potato_e.png"
+      ]
+    },
+    {
+      "id": "sack",
+      "name": "Sack",
+      "category": "container",
+      "dimensions": [
+        0.3,
+        0.34,
+        0.26
+      ],
+      "grips": {},
+      "support_anchors": {},
+      "containment_anchor": [
+        0,
+        0.3,
+        0
+      ],
+      "sprites": [
+        "Generated Assets/sack/sack_se.png",
+        "Generated Assets/sack/sack_s.png",
+        "Generated Assets/sack/sack_sw.png",
+        "Generated Assets/sack/sack_w.png",
+        "Generated Assets/sack/sack_nw.png",
+        "Generated Assets/sack/sack_n.png",
+        "Generated Assets/sack/sack_ne.png",
+        "Generated Assets/sack/sack_e.png"
+      ]
+    },
+    {
+      "id": "shield",
+      "name": "Shield",
+      "category": "weapon",
+      "dimensions": [
+        0.55,
+        0.7,
+        0.1
+      ],
+      "grips": {
+        "primary": [
+          0,
+          0.45,
+          -0.04
+        ]
+      },
+      "support_anchors": {},
+      "containment_anchor": null,
+      "sprites": [
+        "Generated Assets/shield/shield_se.png",
+        "Generated Assets/shield/shield_s.png",
+        "Generated Assets/shield/shield_sw.png",
+        "Generated Assets/shield/shield_w.png",
+        "Generated Assets/shield/shield_nw.png",
+        "Generated Assets/shield/shield_n.png",
+        "Generated Assets/shield/shield_ne.png",
+        "Generated Assets/shield/shield_e.png"
+      ]
+    },
+    {
+      "id": "shovel",
+      "name": "Shovel",
+      "category": "tool",
+      "dimensions": [
+        0.3,
+        1.0,
+        0.3
+      ],
+      "grips": {
+        "primary": [
+          0,
+          0.2,
+          0
+        ],
+        "secondary": [
+          0,
+          0.55,
+          0
+        ]
+      },
+      "support_anchors": {},
+      "containment_anchor": null,
+      "sprites": [
+        "Generated Assets/shovel/shovel_se.png",
+        "Generated Assets/shovel/shovel_s.png",
+        "Generated Assets/shovel/shovel_sw.png",
+        "Generated Assets/shovel/shovel_w.png",
+        "Generated Assets/shovel/shovel_nw.png",
+        "Generated Assets/shovel/shovel_n.png",
+        "Generated Assets/shovel/shovel_ne.png",
+        "Generated Assets/shovel/shovel_e.png"
+      ]
+    },
+    {
+      "id": "sickle",
+      "name": "Sickle",
+      "category": "tool",
+      "dimensions": [
+        0.4,
+        0.8,
+        0.2
+      ],
+      "grips": {
+        "primary": [
+          0,
+          0.1,
+          0
+        ]
+      },
+      "support_anchors": {},
+      "containment_anchor": null,
+      "sprites": [
+        "Generated Assets/sickle/sickle_se.png",
+        "Generated Assets/sickle/sickle_s.png",
+        "Generated Assets/sickle/sickle_sw.png",
+        "Generated Assets/sickle/sickle_w.png",
+        "Generated Assets/sickle/sickle_nw.png",
+        "Generated Assets/sickle/sickle_n.png",
+        "Generated Assets/sickle/sickle_ne.png",
+        "Generated Assets/sickle/sickle_e.png"
+      ]
+    },
+    {
+      "id": "spear",
+      "name": "Spear",
+      "category": "weapon",
+      "dimensions": [
+        0.15,
+        1.55,
+        0.15
+      ],
+      "grips": {
+        "primary": [
+          0,
+          0.15,
+          0
+        ],
+        "secondary": [
+          0,
+          0.55,
+          0
+        ]
+      },
+      "support_anchors": {},
+      "containment_anchor": null,
+      "sprites": [
+        "Generated Assets/spear/spear_se.png",
+        "Generated Assets/spear/spear_s.png",
+        "Generated Assets/spear/spear_sw.png",
+        "Generated Assets/spear/spear_w.png",
+        "Generated Assets/spear/spear_nw.png",
+        "Generated Assets/spear/spear_n.png",
+        "Generated Assets/spear/spear_ne.png",
+        "Generated Assets/spear/spear_e.png"
+      ]
+    },
+    {
+      "id": "spoon",
+      "name": "Spoon",
+      "category": "household",
+      "dimensions": [
+        0.1,
+        0.26,
+        0.08
+      ],
+      "grips": {
+        "primary": [
+          0,
+          0.06,
+          0
+        ]
+      },
+      "support_anchors": {},
+      "containment_anchor": null,
+      "sprites": [
+        "Generated Assets/spoon/spoon_se.png",
+        "Generated Assets/spoon/spoon_s.png",
+        "Generated Assets/spoon/spoon_sw.png",
+        "Generated Assets/spoon/spoon_w.png",
+        "Generated Assets/spoon/spoon_nw.png",
+        "Generated Assets/spoon/spoon_n.png",
+        "Generated Assets/spoon/spoon_ne.png",
+        "Generated Assets/spoon/spoon_e.png"
+      ]
+    },
+    {
+      "id": "stone",
+      "name": "Stone",
+      "category": "resource",
+      "dimensions": [
+        0.4,
+        0.2,
+        0.3
+      ],
+      "grips": {},
+      "support_anchors": {},
+      "containment_anchor": null,
+      "sprites": [
+        "Generated Assets/stone/stone_se.png",
+        "Generated Assets/stone/stone_s.png",
+        "Generated Assets/stone/stone_sw.png",
+        "Generated Assets/stone/stone_w.png",
+        "Generated Assets/stone/stone_nw.png",
+        "Generated Assets/stone/stone_n.png",
+        "Generated Assets/stone/stone_ne.png",
+        "Generated Assets/stone/stone_e.png"
+      ]
+    },
+    {
+      "id": "sword",
+      "name": "Sword",
+      "category": "weapon",
+      "dimensions": [
+        0.3,
+        1.1,
+        0.1
+      ],
+      "grips": {
+        "primary": [
+          0,
+          0.08,
+          0
+        ]
+      },
+      "support_anchors": {},
+      "containment_anchor": null,
+      "sprites": [
+        "Generated Assets/sword/sword_se.png",
+        "Generated Assets/sword/sword_s.png",
+        "Generated Assets/sword/sword_sw.png",
+        "Generated Assets/sword/sword_w.png",
+        "Generated Assets/sword/sword_nw.png",
+        "Generated Assets/sword/sword_n.png",
+        "Generated Assets/sword/sword_ne.png",
+        "Generated Assets/sword/sword_e.png"
+      ]
+    }
+  ]
+}

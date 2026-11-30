@@ -1,0 +1,29 @@
+{
+  "visible_objects": [
+    "stylus",
+    "dark gray top",
+    "brown body",
+    {
+      "object": "stick",
+      "description": "A vertical, pixelated stick-like object with a dark gray top, brown middle, and dark brown base."
+    }
+  ],
+  "anatomical_defects": [],
+  "floating_or_disconnected_geometry": [],
+  "incorrect_equipment_placement": [],
+  "duplicate_objects": [],
+  "clipping": [],
+  "incorrect_orientation": [],
+  "differences_from_reference": [],
+  "recommended_corrections": [],
+  "uncertainty": [],
+  "_raw": "{\n  \"visible_objects\": [\"stylus\", \"dark gray top\", \"brown body\"],\n  \"anatomical_defects\": [],\n  \"floating_or_disconnected_geometry\": [],\n  \"incorrect_equipment_placement\": [],\n  \"duplicate_objects\": [],\n  \"clipping\": [],\n  \"incorrect_orientation\": [],\n  \"differences_from_reference\": [],\n  \"recommended_corrections\": [],\n  \"uncertainty\": []\n}",
+  "_description": "A pixelated, vertically-oriented object resembling a stylus or pen with a dark gray top and brown body stands centered against a plain gray background, with no hands or other items visible.",
+  "_raw_pass2": "{\n  \"visible_objects\": [\n    {\n      \"object\": \"stick\",\n      \"description\": \"A vertical, pixelated stick-like object with a dark gray top, brown middle, and dark brown base.\"\n    }\n  ],\n  \"anatomical_defects\": [],\n  \"floating_or_disconnected_geometry\": [],\n  \"incorrect_equipment_placement\": [],\n  \"duplicate_objects\": [],\n  \"clipping\": [],\n  \"incorrect_orientation\": [],\n  \"recommended_corrections\": [],\n  \"uncertainty\": false\n}",
+  "_meta": {
+    "model": "qwen3-vl:8b-instruct",
+    "image": "/Users/mac/Desktop/Pixel Art Lab/Universal Object Library 0.5.4a/Generated Assets/spear/spear_s.png",
+    "reference": null,
+    "raw_chars": 342
+  }
+}

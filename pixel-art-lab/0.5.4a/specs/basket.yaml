@@ -1,0 +1,319 @@
+schema: pallab/object@2
+id: basket
+name: Basket
+category: container
+geometry:
+  body:
+    material: wood
+    prims:
+    - cylinder:
+        a:
+        - 0
+        - 0.0
+        - 0
+        b:
+        - 0
+        - 0.16
+        - 0
+        r: 0.14
+  rim:
+    material: wood_dark
+    prims:
+    - cylinder:
+        a:
+        - 0
+        - 0.16
+        - 0
+        b:
+        - 0
+        - 0.18
+        - 0
+        r: 0.15
+  handle:
+    material: wood
+    prims:
+    - extrude:
+        c:
+        - 0
+        - 0.18
+        - 0
+        depth: 0.02
+        profile:
+          polygon:
+          - - -0.12
+            - 0.0
+          - - 0.12
+            - 0.0
+          - - 0.0
+            - 0.14
+materials:
+  wood:
+    ramp: wood
+    finish: matte
+  wood_dark:
+    ramp: wood_dark
+    finish: matte
+  steel:
+    ramp: steel
+    finish: metal
+  steel_dark:
+    ramp: steel_dark
+    finish: metal
+  edge:
+    ramp: edge
+    finish: metal
+  stone:
+    ramp: stone
+    finish: matte
+  stone_dark:
+    ramp: stone_dark
+    finish: matte
+  copper:
+    ramp: copper
+    finish: metal
+  gold:
+    ramp: gold
+    finish: metal
+  coal:
+    ramp: coal
+    finish: matte
+  red:
+    ramp: red
+    finish: matte
+  green:
+    ramp: green
+    finish: matte
+  orange:
+    ramp: orange
+    finish: matte
+  bread:
+    ramp: bread
+    finish: matte
+  meat:
+    ramp: meat
+    finish: matte
+  fish:
+    ramp: fish
+    finish: matte
+  clay:
+    ramp: clay
+    finish: matte
+  glass:
+    ramp: glass
+    finish: matte
+  flame:
+    ramp: flame
+    finish: matte
+    emissive: true
+  cloth:
+    ramp: cloth
+    finish: matte
+  leather:
+    ramp: leather
+    finish: matte
+  white:
+    ramp: white
+    finish: matte
+  dark:
+    ramp: dark
+    finish: matte
+  iron:
+    ramp: iron
+    finish: metal
+palette:
+  ramps:
+    wood:
+    - '#140c08'
+    - '#2f1d13'
+    - '#4d3120'
+    - '#6d4a2e'
+    - '#91683f'
+    - '#b88f5c'
+    wood_dark:
+    - '#0d0907'
+    - '#1b120d'
+    - '#2a1b12'
+    - '#3a2618'
+    - '#4a3220'
+    - '#5c402a'
+    steel:
+    - '#1b1e24'
+    - '#2c313a'
+    - '#3d4650'
+    - '#525d68'
+    - '#6b7883'
+    - '#8a97a0'
+    steel_dark:
+    - '#101317'
+    - '#1a1e24'
+    - '#262b33'
+    - '#333941'
+    - '#404852'
+    - '#4d5662'
+    edge:
+    - '#5a6771'
+    - '#77868c'
+    - '#98abae'
+    - '#c6d2c9'
+    - '#e6efe6'
+    - '#ffffff'
+    stone:
+    - '#1a1c27'
+    - '#2b2b3a'
+    - '#3c3b4d'
+    - '#514c62'
+    - '#615d79'
+    - '#716d8e'
+    stone_dark:
+    - '#101116'
+    - '#1a1b22'
+    - '#25262f'
+    - '#31333d'
+    - '#3e404b'
+    - '#4b4d59'
+    copper:
+    - '#2a1408'
+    - '#4a2410'
+    - '#6e3518'
+    - '#8f4a22'
+    - '#b06230'
+    - '#d07a42'
+    gold:
+    - '#3a2a08'
+    - '#5c4210'
+    - '#7e5c18'
+    - '#a07820'
+    - '#c2942c'
+    - '#e0b440'
+    coal:
+    - '#08090b'
+    - '#111318'
+    - '#1a1d23'
+    - '#24272e'
+    - '#2e323a'
+    - '#383d46'
+    red:
+    - '#2a0808'
+    - '#4a0e0e'
+    - '#6e1414'
+    - '#921c1c'
+    - '#b62424'
+    - '#d83232'
+    green:
+    - '#0a1a08'
+    - '#122a10'
+    - '#1a3a18'
+    - '#244c20'
+    - '#2e5e28'
+    - '#387030'
+    orange:
+    - '#2a1204'
+    - '#4a2008'
+    - '#6e300c'
+    - '#924010'
+    - '#b65414'
+    - '#d86818'
+    bread:
+    - '#2a1a08'
+    - '#4a2e10'
+    - '#6e4418'
+    - '#925c20'
+    - '#b67428'
+    - '#d88c30'
+    meat:
+    - '#2a0a0a'
+    - '#4a1010'
+    - '#6e1616'
+    - '#921c1c'
+    - '#b62222'
+    - '#d82828'
+    fish:
+    - '#18262d'
+    - '#283a42'
+    - '#395059'
+    - '#4c6872'
+    - '#5b7f8c'
+    - '#6a95a4'
+    clay:
+    - '#2a1610'
+    - '#4a2618'
+    - '#6e3a20'
+    - '#924e28'
+    - '#b66230'
+    - '#d87638'
+    glass:
+    - '#0a1a1a'
+    - '#123030'
+    - '#1a4646'
+    - '#225c5c'
+    - '#2a7272'
+    - '#328888'
+    flame:
+    - '#3a1a00'
+    - '#5c2a00'
+    - '#7e3a00'
+    - '#a04a00'
+    - '#c25a00'
+    - '#e86a00'
+    cloth:
+    - '#1a1a1a'
+    - '#2a2a2a'
+    - '#3a3a3a'
+    - '#4a4a4a'
+    - '#5a5a5a'
+    - '#6a6a6a'
+    leather:
+    - '#1a0e08'
+    - '#2a180e'
+    - '#3a2214'
+    - '#4a2c1a'
+    - '#5a3620'
+    - '#6a4026'
+    white:
+    - '#3a3a3a'
+    - '#5a5a5a'
+    - '#7a7a7a'
+    - '#9a9a9a'
+    - '#bababa'
+    - '#dadada'
+    dark:
+    - '#050506'
+    - '#0a0a0c'
+    - '#0f0f12'
+    - '#141418'
+    - '#19191e'
+    - '#1e1e24'
+    iron:
+    - '#1a1c20'
+    - '#2a2d32'
+    - '#3a3d44'
+    - '#4a4d56'
+    - '#5a5d68'
+    - '#6a6d78'
+dimensions:
+- 0.32
+- 0.34
+- 0.32
+origin:
+- 0
+- 0
+- 0
+ground_anchor:
+- 0
+- 0
+- 0
+grips: {}
+support_anchors: {}
+containment_anchor:
+- 0
+- 0.18
+- 0
+interactions: []
+sockets: []
+occlusion: depth
+render:
+  size: 64
+  camera_center:
+  - 0
+  - 0.45
+  - 0

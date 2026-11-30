@@ -1,0 +1,27 @@
+{
+  "visible_objects": [
+    "stylus",
+    "brown section",
+    "gray section"
+  ],
+  "anatomical_defects": [],
+  "floating_or_disconnected_geometry": [],
+  "incorrect_equipment_placement": [],
+  "duplicate_objects": [],
+  "clipping": [],
+  "incorrect_orientation": [],
+  "differences_from_reference": [],
+  "recommended_corrections": [],
+  "uncertainty": [
+    "The image contains only a single pixel-art object (a stylized pen or tool) centered on a gray background. There are no hands or other objects to hold or interact with the item. Therefore, no defects related to holding, placement, or orientation can be assessed. The object itself appears complete and correctly oriented within its context."
+  ],
+  "_raw": "{\n  \"visible_objects\": [\"stylus\", \"brown section\", \"gray section\"],\n  \"anatomical_defects\": [],\n  \"floating_or_disconnected_geometry\": [],\n  \"incorrect_equipment_placement\": [],\n  \"duplicate_objects\": [],\n  \"clipping\": [],\n  \"incorrect_orientation\": [],\n  \"differences_from_reference\": [],\n  \"recommended_corrections\": [],\n  \"uncertainty\": []\n}",
+  "_description": "A pixelated, vertically oriented object resembling a stylus or pen with a brown upper section, a gray lower section, and a black tip, held in the center of a plain gray background.",
+  "_raw_pass2": "{\n  \"visible_objects\": [],\n  \"anatomical_defects\": [],\n  \"floating_or_disconnected_geometry\": [],\n  \"incorrect_equipment_placement\": [],\n  \"duplicate_objects\": [],\n  \"clipping\": [],\n  \"incorrect_orientation\": [],\n  \"recommended_corrections\": [],\n  \"uncertainty\": \"The image contains only a single pixel-art object (a stylized pen or tool) centered on a gray background. There are no hands or other objects to hold or interact with the item. Therefore, no defects related to holding, placement, or orientation can be assessed. The object itself appears complete and correctly oriented within its context.\"\n}",
+  "_meta": {
+    "model": "qwen3-vl:8b-instruct",
+    "image": "/Users/mac/Desktop/Pixel Art Lab/Universal Object Library 0.5.4a/Generated Assets/shovel/shovel_s.png",
+    "reference": null,
+    "raw_chars": 344
+  }
+}

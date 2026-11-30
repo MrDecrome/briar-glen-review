@@ -1,0 +1,26 @@
+{
+  "visible_objects": [
+    "pixelated orange-brown object",
+    "gray background"
+  ],
+  "anatomical_defects": [],
+  "floating_or_disconnected_geometry": [],
+  "incorrect_equipment_placement": [],
+  "duplicate_objects": [],
+  "clipping": [],
+  "incorrect_orientation": [],
+  "differences_from_reference": [],
+  "recommended_corrections": [],
+  "uncertainty": [
+    "The image contains only a single pixelated object (possibly a food item like a sausage or a piece of meat) centered on a gray background. There are no hands, no equipment, and no anatomical structures visible. Therefore, no corrections are needed for the listed criteria."
+  ],
+  "_raw": "{\n  \"visible_objects\": [\"pixelated orange-brown object\", \"gray background\"],\n  \"anatomical_defects\": [],\n  \"floating_or_disconnected_geometry\": [],\n  \"incorrect_equipment_placement\": [],\n  \"duplicate_objects\": [],\n  \"clipping\": [],\n  \"incorrect_orientation\": [],\n  \"differences_from_reference\": [],\n  \"recommended_corrections\": [],\n  \"uncertainty\": []\n}",
+  "_description": "A pixelated, orange-brown object resembling a small, rounded item or possibly a piece of food is centered against a plain gray background, with no hands or other objects visible.",
+  "_raw_pass2": "{\n  \"visible_objects\": [],\n  \"anatomical_defects\": [],\n  \"floating_or_disconnected_geometry\": [],\n  \"incorrect_equipment_placement\": [],\n  \"duplicate_objects\": [],\n  \"clipping\": [],\n  \"incorrect_orientation\": [],\n  \"recommended_corrections\": [],\n  \"uncertainty\": \"The image contains only a single pixelated object (possibly a food item like a sausage or a piece of meat) centered on a gray background. There are no hands, no equipment, and no anatomical structures visible. Therefore, no corrections are needed for the listed criteria.\"\n}",
+  "_meta": {
+    "model": "qwen3-vl:8b-instruct",
+    "image": "/Users/mac/Desktop/Pixel Art Lab/Universal Object Library 0.5.4a/Generated Assets/bread/bread_s.png",
+    "reference": null,
+    "raw_chars": 353
+  }
+}

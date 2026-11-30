@@ -1,0 +1,29 @@
+{
+  "visible_objects": [
+    "pickaxe head",
+    "wooden handle",
+    "hand holding pickaxe",
+    {
+      "object": "Pickaxe",
+      "description": "A pixelated pickaxe with a dark gray head and a brown wooden handle, centered in the image."
+    }
+  ],
+  "anatomical_defects": [],
+  "floating_or_disconnected_geometry": [],
+  "incorrect_equipment_placement": [],
+  "duplicate_objects": [],
+  "clipping": [],
+  "incorrect_orientation": [],
+  "differences_from_reference": [],
+  "recommended_corrections": [],
+  "uncertainty": [],
+  "_raw": "{\n  \"visible_objects\": [\"pickaxe head\", \"wooden handle\", \"hand holding pickaxe\"],\n  \"anatomical_defects\": [],\n  \"floating_or_disconnected_geometry\": [],\n  \"incorrect_equipment_placement\": [],\n  \"duplicate_objects\": [],\n  \"clipping\": [],\n  \"incorrect_orientation\": [],\n  \"differences_from_reference\": [],\n  \"recommended_corrections\": [],\n  \"uncertainty\": []\n}",
+  "_description": "A pixelated pickaxe with a dark gray head and a brown wooden handle, held in one hand against a plain gray background.",
+  "_raw_pass2": "{\n  \"visible_objects\": [\n    {\n      \"object\": \"Pickaxe\",\n      \"description\": \"A pixelated pickaxe with a dark gray head and a brown wooden handle, centered in the image.\"\n    }\n  ],\n  \"anatomical_defects\": [],\n  \"floating_or_disconnected_geometry\": [],\n  \"incorrect_equipment_placement\": [],\n  \"duplicate_objects\": [],\n  \"clipping\": [],\n  \"incorrect_orientation\": [],\n  \"recommended_corrections\": [],\n  \"uncertainty\": false\n}",
+  "_meta": {
+    "model": "qwen3-vl:8b-instruct",
+    "image": "/Users/mac/Desktop/Pixel Art Lab/Universal Object Library 0.5.4a/Generated Assets/mace/mace_s.png",
+    "reference": null,
+    "raw_chars": 358
+  }
+}

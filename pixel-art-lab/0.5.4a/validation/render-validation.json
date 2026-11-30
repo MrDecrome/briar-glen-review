@@ -1,0 +1,4975 @@
+{
+  "objects": 37,
+  "directions": [
+    "se",
+    "s",
+    "sw",
+    "w",
+    "nw",
+    "n",
+    "ne",
+    "e"
+  ],
+  "results": [
+    {
+      "id": "axe",
+      "name": "Axe",
+      "category": "tool",
+      "size": 96,
+      "dimensions": [
+        0.35,
+        1.0,
+        0.35
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "axe_se.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            38,
+            54,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "axe_s.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            45,
+            38,
+            51,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "axe_sw.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            42,
+            38,
+            52,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "axe_w.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            41,
+            38,
+            51,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "axe_nw.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            42,
+            36,
+            52,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "axe_n.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            45,
+            36,
+            51,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "axe_ne.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            36,
+            54,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "axe_e.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            45,
+            38,
+            55,
+            60
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "pickaxe",
+      "name": "Pickaxe",
+      "category": "tool",
+      "size": 96,
+      "dimensions": [
+        0.7,
+        1.0,
+        0.3
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "pickaxe_se.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            40,
+            35,
+            56,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "pickaxe_s.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            40,
+            34,
+            56,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "pickaxe_sw.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            40,
+            35,
+            56,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "pickaxe_w.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            40,
+            35,
+            56,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "pickaxe_nw.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            40,
+            35,
+            56,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "pickaxe_n.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            40,
+            34,
+            56,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "pickaxe_ne.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            40,
+            35,
+            56,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "pickaxe_e.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            40,
+            35,
+            56,
+            60
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "hammer",
+      "name": "Hammer",
+      "category": "tool",
+      "size": 64,
+      "dimensions": [
+        0.4,
+        0.9,
+        0.25
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "hammer_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            19,
+            38,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "hammer_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            21,
+            38,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "hammer_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            20,
+            38,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "hammer_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            20,
+            36,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "hammer_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            20,
+            37,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "hammer_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            21,
+            37,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "hammer_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            19,
+            37,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "hammer_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            19,
+            36,
+            42
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "shovel",
+      "name": "Shovel",
+      "category": "tool",
+      "size": 96,
+      "dimensions": [
+        0.3,
+        1.0,
+        0.3
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "shovel_se.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            45,
+            37,
+            52,
+            62
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "shovel_s.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            45,
+            38,
+            51,
+            62
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "shovel_sw.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            37,
+            51,
+            62
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "shovel_w.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            43,
+            37,
+            52,
+            61
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "shovel_nw.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            37,
+            51,
+            61
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "shovel_n.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            45,
+            38,
+            51,
+            61
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "shovel_ne.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            45,
+            37,
+            52,
+            61
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "shovel_e.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            37,
+            53,
+            61
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "hoe",
+      "name": "Hoe",
+      "category": "tool",
+      "size": 96,
+      "dimensions": [
+        0.3,
+        1.0,
+        0.3
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "hoe_se.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            39,
+            54,
+            62
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "hoe_s.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            39,
+            52,
+            62
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "hoe_sw.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            42,
+            39,
+            50,
+            62
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "hoe_w.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            43,
+            39,
+            50,
+            61
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "hoe_nw.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            42,
+            39,
+            50,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "hoe_n.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            39,
+            52,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "hoe_ne.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            39,
+            54,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "hoe_e.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            39,
+            53,
+            61
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "sickle",
+      "name": "Sickle",
+      "category": "tool",
+      "size": 64,
+      "dimensions": [
+        0.4,
+        0.8,
+        0.2
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "sickle_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            25,
+            21,
+            34,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "sickle_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            30,
+            21,
+            34,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "sickle_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            30,
+            21,
+            39,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "sickle_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            30,
+            24,
+            41,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "sickle_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            30,
+            26,
+            39,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "sickle_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            30,
+            27,
+            34,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "sickle_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            25,
+            26,
+            34,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "sickle_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            23,
+            24,
+            34,
+            42
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "fishing_rod",
+      "name": "Fishing Rod",
+      "category": "tool",
+      "size": 96,
+      "dimensions": [
+        0.2,
+        1.3,
+        0.2
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "fishing_rod_se.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            36,
+            51,
+            62
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "fishing_rod_s.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            36,
+            52,
+            62
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "fishing_rod_sw.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            36,
+            51,
+            62
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "fishing_rod_w.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            36,
+            50,
+            62
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "fishing_rod_nw.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            45,
+            36,
+            50,
+            62
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "fishing_rod_n.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            36,
+            50,
+            62
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "fishing_rod_ne.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            45,
+            36,
+            50,
+            62
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "fishing_rod_e.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            36,
+            50,
+            62
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "sword",
+      "name": "Sword",
+      "category": "weapon",
+      "size": 96,
+      "dimensions": [
+        0.3,
+        1.1,
+        0.1
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "sword_se.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            37,
+            52,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "sword_s.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            43,
+            37,
+            53,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "sword_sw.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            37,
+            52,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "sword_w.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            37,
+            50,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "sword_nw.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            37,
+            52,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "sword_n.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            43,
+            37,
+            53,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "sword_ne.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            37,
+            52,
+            60
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "sword_e.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            37,
+            50,
+            60
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "dagger",
+      "name": "Dagger",
+      "category": "weapon",
+      "size": 64,
+      "dimensions": [
+        0.2,
+        0.6,
+        0.08
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "dagger_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            28,
+            35,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "dagger_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            29,
+            36,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "dagger_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            28,
+            35,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "dagger_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            30,
+            28,
+            34,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "dagger_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            28,
+            35,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "dagger_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            29,
+            36,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "dagger_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            28,
+            35,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "dagger_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            30,
+            28,
+            34,
+            42
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "spear",
+      "name": "Spear",
+      "category": "weapon",
+      "size": 96,
+      "dimensions": [
+        0.15,
+        1.55,
+        0.15
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "spear_se.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            32,
+            50,
+            64
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "spear_s.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            32,
+            50,
+            64
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "spear_sw.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            32,
+            50,
+            64
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "spear_w.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            32,
+            50,
+            64
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "spear_nw.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            32,
+            50,
+            64
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "spear_n.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            32,
+            50,
+            64
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "spear_ne.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            32,
+            50,
+            64
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "spear_e.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            32,
+            50,
+            64
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "mace",
+      "name": "Mace",
+      "category": "weapon",
+      "size": 64,
+      "dimensions": [
+        0.3,
+        0.95,
+        0.3
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "mace_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            21,
+            36,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "mace_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            21,
+            36,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "mace_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            21,
+            36,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "mace_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            21,
+            36,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "mace_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            21,
+            36,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "mace_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            21,
+            36,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "mace_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            21,
+            36,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "mace_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            21,
+            36,
+            42
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "bow",
+      "name": "Bow",
+      "category": "weapon",
+      "size": 96,
+      "dimensions": [
+        0.2,
+        1.1,
+        0.1
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "bow_se.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            38,
+            50,
+            58
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "bow_s.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            39,
+            50,
+            58
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "bow_sw.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            39,
+            52,
+            58
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "bow_w.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            38,
+            53,
+            58
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "bow_nw.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            38,
+            52,
+            58
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "bow_n.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            46,
+            38,
+            50,
+            57
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "bow_ne.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            44,
+            38,
+            50,
+            57
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "bow_e.png",
+          "size": [
+            96,
+            96
+          ],
+          "bbox": [
+            43,
+            38,
+            50,
+            58
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "shield",
+      "name": "Shield",
+      "category": "weapon",
+      "size": 64,
+      "dimensions": [
+        0.55,
+        0.7,
+        0.1
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "shield_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            25,
+            22,
+            39,
+            40
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "shield_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            24,
+            40,
+            40
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "shield_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            25,
+            22,
+            39,
+            40
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "shield_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            21,
+            34,
+            40
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "shield_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            25,
+            22,
+            39,
+            40
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "shield_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            24,
+            40,
+            40
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "shield_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            25,
+            22,
+            39,
+            40
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "shield_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            30,
+            21,
+            36,
+            40
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "log",
+      "name": "Log",
+      "category": "resource",
+      "size": 64,
+      "dimensions": [
+        0.7,
+        0.25,
+        0.25
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "log_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            23,
+            31,
+            41,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "log_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            23,
+            34,
+            41,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "log_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            23,
+            31,
+            41,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "log_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            30,
+            36,
+            47
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "log_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            23,
+            31,
+            41,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "log_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            23,
+            34,
+            41,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "log_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            23,
+            31,
+            41,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "log_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            30,
+            36,
+            47
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "branch",
+      "name": "Branch",
+      "category": "resource",
+      "size": 64,
+      "dimensions": [
+        0.6,
+        0.25,
+        0.1
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "branch_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            34,
+            38,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "branch_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            36,
+            40,
+            41
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "branch_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            35,
+            38,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "branch_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            30,
+            35,
+            34,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "branch_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            35,
+            38,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "branch_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            36,
+            40,
+            41
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "branch_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            34,
+            38,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "branch_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            30,
+            33,
+            34,
+            45
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "stone",
+      "name": "Stone",
+      "category": "resource",
+      "size": 64,
+      "dimensions": [
+        0.4,
+        0.2,
+        0.3
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "stone_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "stone_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            35,
+            38,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "stone_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "stone_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "stone_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "stone_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            35,
+            38,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "stone_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "stone_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            44
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "iron_ore",
+      "name": "Iron Ore",
+      "category": "resource",
+      "size": 64,
+      "dimensions": [
+        0.4,
+        0.2,
+        0.3
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "iron_ore_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "iron_ore_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            35,
+            38,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "iron_ore_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "iron_ore_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "iron_ore_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "iron_ore_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            34,
+            38,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "iron_ore_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "iron_ore_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            44
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "copper_ore",
+      "name": "Copper Ore",
+      "category": "resource",
+      "size": 64,
+      "dimensions": [
+        0.4,
+        0.2,
+        0.3
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "copper_ore_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "copper_ore_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            35,
+            38,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "copper_ore_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "copper_ore_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "copper_ore_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "copper_ore_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            34,
+            38,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "copper_ore_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "copper_ore_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            44
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "coal",
+      "name": "Coal",
+      "category": "resource",
+      "size": 64,
+      "dimensions": [
+        0.35,
+        0.2,
+        0.3
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "coal_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            35,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "coal_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            35,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "coal_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            35,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "coal_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "coal_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            35,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "coal_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            35,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "coal_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            35,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "coal_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "name": "Apple",
+      "category": "food",
+      "size": 64,
+      "dimensions": [
+        0.22,
+        0.26,
+        0.22
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "apple_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "apple_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "apple_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "apple_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "apple_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "apple_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "apple_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "apple_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            43
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "bread",
+      "name": "Bread",
+      "category": "food",
+      "size": 64,
+      "dimensions": [
+        0.4,
+        0.16,
+        0.22
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "bread_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            35,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "bread_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            36,
+            38,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "bread_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            35,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "bread_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "bread_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            35,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "bread_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            36,
+            38,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "bread_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            35,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "bread_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            44
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "fish",
+      "name": "Fish",
+      "category": "food",
+      "size": 64,
+      "dimensions": [
+        0.4,
+        0.16,
+        0.1
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "fish_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "fish_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            36,
+            38,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "fish_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            36,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "fish_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "fish_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "fish_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            35,
+            38,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "fish_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            38,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "fish_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            35,
+            36,
+            44
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "meat",
+      "name": "Meat",
+      "category": "food",
+      "size": 64,
+      "dimensions": [
+        0.35,
+        0.16,
+        0.2
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "meat_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "meat_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "meat_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "meat_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "meat_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "meat_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "meat_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "meat_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            43
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "carrot",
+      "name": "Carrot",
+      "category": "food",
+      "size": 64,
+      "dimensions": [
+        0.12,
+        0.3,
+        0.1
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "carrot_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            30,
+            35,
+            34,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "carrot_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            30,
+            35,
+            34,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "carrot_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            30,
+            35,
+            34,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "carrot_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            35,
+            35,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "carrot_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            30,
+            35,
+            34,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "carrot_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            30,
+            35,
+            34,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "carrot_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            30,
+            35,
+            34,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "carrot_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            35,
+            35,
+            42
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "potato",
+      "name": "Potato",
+      "category": "food",
+      "size": 64,
+      "dimensions": [
+        0.28,
+        0.16,
+        0.22
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "potato_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "potato_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "potato_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "potato_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "potato_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "potato_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "potato_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "potato_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            36,
+            36,
+            43
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "mug",
+      "name": "Mug",
+      "category": "household",
+      "size": 64,
+      "dimensions": [
+        0.18,
+        0.18,
+        0.14
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "mug_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            35,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "mug_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            34,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "mug_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "mug_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "mug_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "mug_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            36,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "mug_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "mug_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            35,
+            35,
+            43
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "plate",
+      "name": "Plate",
+      "category": "household",
+      "size": 64,
+      "dimensions": [
+        0.36,
+        0.06,
+        0.36
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "plate_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "plate_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "plate_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "plate_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "plate_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "plate_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "plate_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "plate_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            36,
+            37,
+            44
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "bowl",
+      "name": "Bowl",
+      "category": "household",
+      "size": 64,
+      "dimensions": [
+        0.32,
+        0.2,
+        0.32
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "bowl_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            35,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "bowl_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            35,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "bowl_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            35,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "bowl_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            35,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "bowl_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            35,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "bowl_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            35,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "bowl_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            35,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "bowl_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            35,
+            37,
+            44
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "bottle",
+      "name": "Bottle",
+      "category": "household",
+      "size": 64,
+      "dimensions": [
+        0.12,
+        0.32,
+        0.12
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "bottle_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            34,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "bottle_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            34,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "bottle_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            34,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "bottle_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            34,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "bottle_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            34,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "bottle_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            34,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "bottle_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            34,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "bottle_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            34,
+            35,
+            43
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "spoon",
+      "name": "Spoon",
+      "category": "household",
+      "size": 64,
+      "dimensions": [
+        0.1,
+        0.26,
+        0.08
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "spoon_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            30,
+            34,
+            34,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "spoon_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            35,
+            35,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "spoon_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            30,
+            34,
+            34,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "spoon_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            30,
+            35,
+            34,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "spoon_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            30,
+            34,
+            34,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "spoon_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            35,
+            35,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "spoon_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            30,
+            34,
+            34,
+            42
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "spoon_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            30,
+            35,
+            34,
+            42
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "lantern",
+      "name": "Lantern",
+      "category": "household",
+      "size": 64,
+      "dimensions": [
+        0.2,
+        0.36,
+        0.2
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "lantern_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "lantern_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            33,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "lantern_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "lantern_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            33,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "lantern_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "lantern_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            33,
+            35,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "lantern_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "lantern_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            29,
+            33,
+            35,
+            43
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "chest",
+      "name": "Chest",
+      "category": "container",
+      "size": 64,
+      "dimensions": [
+        0.44,
+        0.32,
+        0.32
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "chest_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            30,
+            40,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "chest_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            25,
+            31,
+            39,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "chest_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            30,
+            40,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "chest_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            30,
+            37,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "chest_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            30,
+            40,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "chest_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            25,
+            31,
+            39,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "chest_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            30,
+            40,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "chest_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            30,
+            38,
+            45
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "crate",
+      "name": "Crate",
+      "category": "container",
+      "size": 64,
+      "dimensions": [
+        0.4,
+        0.3,
+        0.4
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "crate_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            31,
+            40,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "crate_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            31,
+            38,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "crate_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            31,
+            40,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "crate_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            31,
+            38,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "crate_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            31,
+            40,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "crate_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            31,
+            38,
+            45
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "crate_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            24,
+            31,
+            40,
+            46
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "crate_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            26,
+            31,
+            38,
+            45
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "barrel",
+      "name": "Barrel",
+      "category": "container",
+      "size": 64,
+      "dimensions": [
+        0.32,
+        0.32,
+        0.32
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "barrel_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "barrel_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "barrel_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "barrel_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "barrel_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "barrel_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "barrel_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "barrel_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            32,
+            37,
+            44
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "bucket",
+      "name": "Bucket",
+      "category": "container",
+      "size": 64,
+      "dimensions": [
+        0.24,
+        0.3,
+        0.24
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "bucket_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "bucket_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "bucket_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "bucket_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "bucket_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "bucket_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "bucket_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            34,
+            36,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "bucket_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            35,
+            36,
+            44
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "sack",
+      "name": "Sack",
+      "category": "container",
+      "size": 64,
+      "dimensions": [
+        0.3,
+        0.34,
+        0.26
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "sack_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            33,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "sack_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "sack_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            33,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "sack_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "sack_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            33,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "sack_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "sack_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            33,
+            37,
+            43
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "sack_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            28,
+            33,
+            36,
+            43
+          ],
+          "nonempty": true
+        }
+      ]
+    },
+    {
+      "id": "basket",
+      "name": "Basket",
+      "category": "container",
+      "size": 64,
+      "dimensions": [
+        0.32,
+        0.34,
+        0.32
+      ],
+      "qa_errors": 0,
+      "directions": [
+        {
+          "direction": "se",
+          "file": "basket_se.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "s",
+          "file": "basket_s.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "sw",
+          "file": "basket_sw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "w",
+          "file": "basket_w.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "nw",
+          "file": "basket_nw.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "n",
+          "file": "basket_n.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "ne",
+          "file": "basket_ne.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            44
+          ],
+          "nonempty": true
+        },
+        {
+          "direction": "e",
+          "file": "basket_e.png",
+          "size": [
+            64,
+            64
+          ],
+          "bbox": [
+            27,
+            34,
+            37,
+            44
+          ],
+          "nonempty": true
+        }
+      ]
+    }
+  ],
+  "all_rendered": true,
+  "sprite_count": 296
+}

@@ -1,0 +1,27 @@
+{
+  "visible_objects": [
+    "pixelated purple orb",
+    "dark outline",
+    "gray background"
+  ],
+  "anatomical_defects": [],
+  "floating_or_disconnected_geometry": [],
+  "incorrect_equipment_placement": [],
+  "duplicate_objects": [],
+  "clipping": [],
+  "incorrect_orientation": [],
+  "differences_from_reference": [],
+  "recommended_corrections": [],
+  "uncertainty": [
+    "The image contains only a single pixelated object against a plain background. There are no hands, no equipment, and no anatomical structures visible. Therefore, no defects or corrections can be assessed."
+  ],
+  "_raw": "{\n  \"visible_objects\": [\"pixelated purple orb\", \"dark outline\", \"gray background\"],\n  \"anatomical_defects\": [],\n  \"floating_or_disconnected_geometry\": [],\n  \"incorrect_equipment_placement\": [],\n  \"duplicate_objects\": [],\n  \"clipping\": [],\n  \"incorrect_orientation\": [],\n  \"differences_from_reference\": [],\n  \"recommended_corrections\": [],\n  \"uncertainty\": []\n}",
+  "_description": "A small, pixelated purple orb with a dark outline floats alone in a plain gray background, holding nothing in either hand.",
+  "_raw_pass2": "{\n  \"visible_objects\": [],\n  \"anatomical_defects\": [],\n  \"floating_or_disconnected_geometry\": [],\n  \"incorrect_equipment_placement\": [],\n  \"duplicate_objects\": [],\n  \"clipping\": [],\n  \"incorrect_orientation\": [],\n  \"recommended_corrections\": [],\n  \"uncertainty\": \"The image contains only a single pixelated object against a plain background. There are no hands, no equipment, and no anatomical structures visible. Therefore, no defects or corrections can be assessed.\"\n}",
+  "_meta": {
+    "model": "qwen3-vl:8b-instruct",
+    "image": "/Users/mac/Desktop/Pixel Art Lab/Universal Object Library 0.5.4a/Generated Assets/stone/stone_s.png",
+    "reference": null,
+    "raw_chars": 360
+  }
+}
