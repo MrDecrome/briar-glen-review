@@ -1,0 +1,24 @@
+{
+  "name": "Agent Sprint Package",
+  "revision": "1.0-alpha-agent-sprint-01",
+  "date": "2026-11-30",
+  "status": "draft",
+  "categories": {
+    "Reports": [
+      "HANDOFF.txt",
+      "CODEX_REPAIR_QUEUE.md",
+      "CODEX_START_HERE.md",
+      "CR-002.txt",
+      "CR-005.txt",
+      "CR-023.txt",
+      "EXPORT_CONTRACT.md",
+      "PROGRESS.md",
+      "PROVIDER_STATUS.md",
+      "README.md",
+      "VERSION_MATRIX.md"
+    ],
+    "Validation": [
+      "sprint.json"
+    ]
+  }
+}

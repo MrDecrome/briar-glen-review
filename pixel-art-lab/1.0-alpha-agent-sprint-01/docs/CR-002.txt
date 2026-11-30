@@ -1,0 +1,6 @@
+Task CR-002 (MEDIUM): NL adapter has no model availability/schema-repair loop
+Area: ai
+Files: ["pallab/ai.py"]
+
+Work only in the assigned git worktree. Preserve approved assets. Run technical validation. Do not claim production readiness. Record changes, tests and errors in the shared queue.
+Assigned agent: manual

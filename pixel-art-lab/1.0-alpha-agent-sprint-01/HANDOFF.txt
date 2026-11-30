@@ -1,0 +1,4 @@
+Pixel Art Lab multi-agent sprint 01.
+Start with docs/README.md and docs/PROGRESS.md.
+CR-032 is done and reviewed; merge is blocked by the dirty main worktree.
+No paid provider fallback is configured.

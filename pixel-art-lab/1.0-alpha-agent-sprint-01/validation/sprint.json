@@ -1,0 +1,23 @@
+{
+  "sprint": "agent-sprint-01",
+  "date": "2026-11-30",
+  "done": [
+    "CR-032"
+  ],
+  "manual": [
+    "CR-001"
+  ],
+  "queued": 32,
+  "providers": {
+    "ollama": "ok",
+    "openrouter": "auth_required",
+    "opencode": "unavailable",
+    "cline": "unavailable",
+    "copilot": "unavailable",
+    "aider": "unavailable",
+    "goose": "unavailable",
+    "qwen": "unavailable",
+    "antigravity": "manual",
+    "kilo": "manual"
+  }
+}
