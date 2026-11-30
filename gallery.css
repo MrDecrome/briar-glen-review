@@ -1,0 +1,29 @@
+:root{color-scheme:dark;--bg:#18201c;--surface:#242e27;--line:#435044;--ink:#f1e7d0;--muted:#adb9a7;--gold:#d9b378;font:16px/1.5 system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink)}
+a{color:inherit;text-underline-offset:.23em}
+a:hover{color:var(--gold)}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.masthead,main{width:min(1120px,calc(100% - 40px));margin:auto}
+.masthead{display:flex;gap:20px;justify-content:space-between;align-items:end;padding:32px 0 23px;border-bottom:1px solid var(--line)}
+.edition{color:var(--gold);font-size:.78rem;letter-spacing:.08em}
+h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.05}
+h1{font-size:clamp(3.25rem,8vw,6.25rem);letter-spacing:-.05em;margin:.1em 0 0}
+nav{display:flex;flex-wrap:wrap;gap:18px;padding-bottom:6px;font-size:.9rem;color:var(--muted)}
+main{padding-bottom:60px}
+section{padding:30px 0;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(1.7rem,4vw,2.4rem);margin:0 0 18px}
+h3{font-size:1rem;font-weight:650;margin:24px 0 9px}
+h3 span{color:var(--muted);font-weight:400;margin-left:.55em}
+.pair,.motion{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.motion{grid-template-columns:repeat(3,minmax(0,1fr))}
+figure{margin:0;border:1px solid var(--line);background:var(--surface)}
+img,video{display:block;width:100%;height:auto;background:#121815}
+img{image-rendering:pixelated}
+video{aspect-ratio:13/8;object-fit:contain}
+.motion img{aspect-ratio:16/7;object-fit:contain;background:#252632}
+.wolf img{aspect-ratio:16/7;width:100%;object-fit:contain}
+figcaption{padding:8px 11px;font-size:.85rem;display:flex;gap:10px;justify-content:space-between}
+figcaption span,.report span{color:var(--muted)}
+.report{border:1px solid var(--line);background:var(--surface);padding:15px;text-decoration:none;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+@media(max-width:650px){.masthead{display:block}.masthead nav{margin-top:16px}.pair{grid-template-columns:1fr}.motion{gap:8px}.masthead,main{width:calc(100% - 28px)}}

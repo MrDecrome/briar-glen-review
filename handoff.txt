@@ -1,0 +1,53 @@
+BRIAR GLEN • RPG PROTOTYPE 0.1
+
+Open project.godot in Godot 4.3 and press F5. See README.md for command-line
+launch, controls and map editing. All runtime textures and SpriteFrames are
+local. The wider Pixel Art Lab and prior RPG projects were left untouched.
+
+PLAYABLE
+  Start, resume and quit through the title menu. Explore a hand-authored
+  village square and an adjoining woodland. Follow the eastern village road
+  to Alderwood and return through its west trail. The eight-direction knight
+  has idle, walk and run animation, physical movement, depth sorting and a
+  smoothing camera with two native integer zoom levels. Two wolves roam
+  limited territories around the pond, with directional walks and pauses.
+  The village torches use the existing animated effect and warm point lights.
+  The pond uses 16 approved current frames and its own collision shoreline.
+
+ASSETS
+  Knight and wolf exports came from Experiments 0.2–0.3 and 0.5.1a. The
+  upstream 0.5.1a Godot verification passed for all 480 directional
+  animations. The two local coats each retain their complete 120-animation
+  SpriteFrames libraries and metadata. No missing upstream wolf resource was
+  found. The game uses walk, idle and alert idle. Other clips remain available.
+  Architecture came from 0.4.4c, props and foliage from 0.4.2, grass and
+  routes from 0.4.3a/b, pond and current frames from 0.4.3c, and torch art
+  and effects from 0.4. The project follows 0.4.6 for native rendering,
+  ground anchors, collision and Y sorting.
+
+VALIDATION
+  Godot 4.3 ran with and without a graphical renderer. The runtime check
+  drives movement actions through live physics and exercises both map
+  crossings, player animation changes, wolf movement and playback, façade
+  and bank collisions, the camera and zoom. Graphical captures were inspected
+  for scale, texture filtering, terrain joins, presentation and depth.
+  A fresh extraction passed the runtime check with its own local assets.
+  Test logs and screenshots are included. Visual revisions moved a tree
+  out of the pond, restored roof framing, trimmed torches to the live
+  flame portion of the existing atlas and capped paths that lead to edges.
+
+SCOPE AND LIMITS
+  This prototype has exterior areas only. Wolves use a simple leash and
+  choose another point when blocked. No suitable local village or woodland
+  audio was found, so this build is silent. Collision uses editable
+  ground-plane footprints. No combat, inventory, quests or progression.
+
+PLAYTEST REVISION
+  Walk pace fell from 62 to 36 native px/s on the horizontal axis and run
+  pace fell from 109 to 66. Animation playback follows the new movement pace.
+  The new road warden has a closed helm, weathered metal and moss cloak.
+  SpriteKiln generated 176 frames across 24 directional animations. The
+  editable spec and palette are in tools/warden. The original knight is
+  retained separately. The oak templates used a directional trunk sweep and
+  similar camera headings. Five prototype-local oaks have subtler trunk
+  sweeps and varied viewpoints. The original bent oak provides contrast.

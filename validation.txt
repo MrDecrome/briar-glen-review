@@ -1,0 +1,104 @@
+Briar Glen — Playtest Revision
+
+Graphical Godot gameplay checks
+
+PASS  Title and paused player on launch
+PASS  Start and quit menu actions
+PASS  Rendered Title
+PASS  Start game reveals HUD
+PASS  Knight idle_s
+PASS  Knight idle_se
+PASS  Knight idle_e
+PASS  Knight idle_ne
+PASS  Knight idle_n
+PASS  Knight idle_nw
+PASS  Knight idle_w
+PASS  Knight idle_sw
+PASS  Knight walk_s
+PASS  Knight walk_se
+PASS  Knight walk_e
+PASS  Knight walk_ne
+PASS  Knight walk_n
+PASS  Knight walk_nw
+PASS  Knight walk_w
+PASS  Knight walk_sw
+PASS  Knight run_s
+PASS  Knight run_se
+PASS  Knight run_e
+PASS  Knight run_ne
+PASS  Knight run_n
+PASS  Knight run_nw
+PASS  Knight run_w
+PASS  Knight run_sw
+PASS  Slower walk advances the Warden and east animation
+PASS  Camera tracks with smoothing
+PASS  Running uses the north-east key
+PASS  Idle preserves facing
+PASS  Integer 2× zoom
+PASS  Rendered Village Zoom
+PASS  Native zoom and nearest filtering
+PASS  Tavern façade blocks the knight
+PASS  Rendered Village
+PASS  Rendered Village Occlusion
+PASS  Live gate crossing to forest
+PASS  Two wolves share the depth-sorted actor layer
+PASS  Wolf library, animation counts and anchor
+PASS  Wolf library, animation counts and anchor
+PASS  Wolf wanders under live physics with a directional walk
+PASS  Wandering remains inside its leash
+PASS  Approved pond animation is active
+PASS  Pond collision stops movement at the bank
+PASS  Rendered Woodland
+PASS  Live gate crossing to village
+PASS  Return spawn clears the entrance trigger
+
+Standalone archive checks
+
+PASS  Title and paused player on launch
+PASS  Start and quit menu actions
+PASS  Start game reveals HUD
+PASS  Knight idle_s
+PASS  Knight idle_se
+PASS  Knight idle_e
+PASS  Knight idle_ne
+PASS  Knight idle_n
+PASS  Knight idle_nw
+PASS  Knight idle_w
+PASS  Knight idle_sw
+PASS  Knight walk_s
+PASS  Knight walk_se
+PASS  Knight walk_e
+PASS  Knight walk_ne
+PASS  Knight walk_n
+PASS  Knight walk_nw
+PASS  Knight walk_w
+PASS  Knight walk_sw
+PASS  Knight run_s
+PASS  Knight run_se
+PASS  Knight run_e
+PASS  Knight run_ne
+PASS  Knight run_n
+PASS  Knight run_nw
+PASS  Knight run_w
+PASS  Knight run_sw
+PASS  Slower walk advances the Warden and east animation
+PASS  Camera tracks with smoothing
+PASS  Running uses the north-east key
+PASS  Idle preserves facing
+PASS  Integer 2× zoom
+PASS  Native zoom and nearest filtering
+PASS  Tavern façade blocks the knight
+PASS  Live gate crossing to forest
+PASS  Two wolves share the depth-sorted actor layer
+PASS  Wolf library, animation counts and anchor
+PASS  Wolf library, animation counts and anchor
+PASS  Wolf wanders under live physics with a directional walk
+PASS  Wandering remains inside its leash
+PASS  Approved pond animation is active
+PASS  Pond collision stops movement at the bank
+PASS  Live gate crossing to village
+PASS  Return spawn clears the entrance trigger
+
+Source wolf verification
+
+Verified Godot playback, 480 directional animations, frame timing, atlas resources, impact, direction, native scale and depth configuration.
